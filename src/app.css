@@ -1,0 +1,101 @@
+@import "tailwindcss";
+@import "./lib/styles/creindia-design-tokens.css";
+@import "./lib/styles/motion-and-layout.css";
+
+@theme inline {
+	/* Navy & Header Blue scale */
+	--color-cre-navy-50: var(--cre-navy-50);
+	--color-cre-navy-100: var(--cre-navy-100);
+	--color-cre-navy-200: var(--cre-navy-200);
+	--color-cre-navy-300: var(--cre-navy-300);
+	--color-cre-navy-400: var(--cre-navy-400);
+	--color-cre-navy-500: var(--cre-navy-500);
+	--color-cre-navy-600: var(--cre-navy-600);
+	--color-cre-navy-700: var(--cre-navy-700);
+	--color-cre-navy-800: var(--cre-navy-800);
+	--color-cre-navy-900: var(--cre-navy-900);
+	--color-cre-navy-950: var(--cre-navy-950);
+	--color-cre-header-blue: var(--cre-header-blue-800);
+
+	/* Field Green scale */
+	--color-cre-green-50: var(--cre-green-50);
+	--color-cre-green-100: var(--cre-green-100);
+	--color-cre-green-200: var(--cre-green-200);
+	--color-cre-green-300: var(--cre-green-300);
+	--color-cre-green-400: var(--cre-green-400);
+	--color-cre-green-500: var(--cre-green-500);
+	--color-cre-green-600: var(--cre-green-600);
+	--color-cre-green-700: var(--cre-green-700);
+	--color-cre-green-800: var(--cre-green-800);
+	--color-cre-green-900: var(--cre-green-900);
+	--color-cre-green-950: var(--cre-green-950);
+
+	/* Action Saffron scale */
+	--color-cre-saffron-50: var(--cre-saffron-50);
+	--color-cre-saffron-100: var(--cre-saffron-100);
+	--color-cre-saffron-200: var(--cre-saffron-200);
+	--color-cre-saffron-300: var(--cre-saffron-300);
+	--color-cre-saffron-400: var(--cre-saffron-400);
+	--color-cre-saffron-500: var(--cre-saffron-500);
+	--color-cre-saffron-600: var(--cre-saffron-600);
+	--color-cre-saffron-700: var(--cre-saffron-700);
+	--color-cre-saffron-800: var(--cre-saffron-800);
+	--color-cre-saffron-900: var(--cre-saffron-900);
+
+	/* One Health Teal scale */
+	--color-cre-teal-50: var(--cre-teal-50);
+	--color-cre-teal-100: var(--cre-teal-100);
+	--color-cre-teal-200: var(--cre-teal-200);
+	--color-cre-teal-500: var(--cre-teal-500);
+	--color-cre-teal-600: var(--cre-teal-600);
+	--color-cre-teal-700: var(--cre-teal-700);
+	--color-cre-teal-800: var(--cre-teal-800);
+	--color-cre-teal-900: var(--cre-teal-900);
+
+	/* Warm Sand scale */
+	--color-cre-sand-50: var(--cre-sand-50);
+	--color-cre-sand-100: var(--cre-sand-100);
+	--color-cre-sand-200: var(--cre-sand-200);
+	--color-cre-sand-600: var(--cre-sand-600);
+	--color-cre-sand-700: var(--cre-sand-700);
+
+	/* Mist & Core Neutral anchors */
+	--color-cre-mist-100: var(--cre-mist-100);
+	--color-cre-mist-200: var(--cre-mist-200);
+	--color-cre-ink-900: var(--cre-ink-900);
+	--color-cre-slate-700: var(--cre-slate-700);
+	--color-cre-error-700: var(--cre-error-700);
+
+	/* Semantic surface, text & border aliases (runtime dark-mode reactive) */
+	--color-canvas: var(--cre-bg-canvas);
+	--color-subtle: var(--cre-bg-subtle);
+	--color-muted: var(--cre-bg-muted);
+	--color-surface: var(--cre-bg-surface);
+	--color-elevated: var(--cre-bg-elevated);
+	--color-inverse: var(--cre-bg-inverse);
+
+	--color-ink: var(--cre-text-primary);
+	--color-ink-secondary: var(--cre-text-secondary);
+	--color-ink-muted: var(--cre-text-muted);
+	--color-brand: var(--cre-text-brand);
+	--color-link: var(--cre-text-link);
+
+	--color-border-subtle: var(--cre-border-subtle);
+	--color-border-default: var(--cre-border-default);
+	--color-border-strong: var(--cre-border-strong);
+
+	/* Fonts */
+	--font-sans: var(--cre-font-sans);
+	--font-display: var(--cre-font-display);
+	--font-mono: var(--cre-font-mono);
+
+	/* Radii */
+	--radius-cre-sm: var(--cre-radius-sm);
+	--radius-cre-md: var(--cre-radius-md);
+	--radius-cre-lg: var(--cre-radius-lg);
+
+	/* Shadows */
+	--shadow-cre-sm: var(--cre-shadow-sm);
+	--shadow-cre-card: var(--cre-shadow-card);
+	--shadow-cre-lg: var(--cre-shadow-lg);
+}

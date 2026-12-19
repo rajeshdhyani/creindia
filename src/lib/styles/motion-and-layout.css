@@ -1,0 +1,240 @@
+/**
+ * CRE India — Motion & Layout Layer (v2.0 + design-taste-frontend rules)
+ *
+ * Layer discipline for Tailwind CSS v4:
+ * - Resets, element defaults, and :focus-visible live in @layer base.
+ * - Reusable surface, layout, and tactile motion helpers live in @layer components.
+ * - Unlayered overrides are reserved strictly for @media (prefers-reduced-motion: reduce).
+ */
+
+:root {
+	--m-in: 150ms;
+	--m-out: 120ms;
+	--m-press: 90ms;
+	--m-panel: 200ms;
+	--m-close: 120ms;
+	--m-image: 600ms;
+	--m-image-out: 400ms;
+	--m-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+	--m-ease-enter: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+	html {
+		scroll-behavior: auto;
+	}
+
+	body {
+		font-family: var(--cre-font-sans);
+		color: var(--cre-text-primary);
+		background-color: var(--cre-bg-canvas);
+		-webkit-font-smoothing: antialiased;
+	}
+
+	:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+		outline: 2px solid var(--cre-saffron-500);
+		outline-offset: 2px;
+		box-shadow: var(--cre-focus-ring);
+	}
+}
+
+@layer components {
+	/* Equal container edges across all sections */
+	.cre-container {
+		width: min(100% - 2rem, var(--cre-container-max));
+		margin-inline: auto;
+	}
+
+	/* Full-viewport hero framing */
+	.cre-hero-frame {
+		min-height: 100svh;
+	}
+
+	/* Flat brand surface grounds (zero gradients) */
+	.surface-canvas {
+		background-color: var(--cre-bg-canvas);
+		color: var(--cre-text-primary);
+	}
+
+	.surface-mist {
+		background-color: var(--cre-bg-subtle);
+		color: var(--cre-text-primary);
+	}
+
+	.surface-sand {
+		background-color: var(--cre-sand-100);
+		color: var(--cre-ink-900);
+	}
+
+	[data-theme='dark'] .surface-sand {
+		background-color: #162235;
+		color: var(--cre-text-primary);
+	}
+
+	.surface-navy {
+		background-color: var(--cre-navy-900);
+		color: var(--cre-white);
+	}
+
+	/* Interactive card link: 2px hover/focus lift */
+	.cre-card-link {
+		transition:
+			transform 120ms var(--m-ease),
+			border-color 120ms var(--m-ease),
+			box-shadow 120ms var(--m-ease);
+	}
+
+	@media (hover: hover) and (pointer: fine) {
+		.cre-card-link:hover {
+			transform: translateY(-2px);
+			border-color: var(--cre-border-strong);
+			box-shadow: var(--cre-shadow-card);
+			transition:
+				transform 180ms var(--m-ease),
+				border-color 180ms var(--m-ease),
+				box-shadow 180ms var(--m-ease);
+		}
+	}
+
+	.cre-card-link:focus-visible {
+		transform: translateY(-2px);
+		border-color: var(--cre-border-strong);
+		box-shadow: var(--cre-shadow-card);
+		transition:
+			transform 180ms var(--m-ease),
+			border-color 180ms var(--m-ease),
+			box-shadow 180ms var(--m-ease);
+	}
+
+	/* Editorial photo frame: quiet 1.025 zoom inside clipped bounds */
+	.cre-zoom-frame {
+		overflow: hidden;
+	}
+
+	.cre-zoom-frame img {
+		transition: transform var(--m-image-out) var(--m-ease);
+	}
+
+	@media (hover: hover) and (pointer: fine) {
+		.cre-card-link:hover .cre-zoom-frame img,
+		a.cre-zoom-frame:hover img {
+			transform: scale(1.025);
+			transition: transform var(--m-image) var(--m-ease);
+		}
+	}
+
+	.cre-card-link:focus-visible .cre-zoom-frame img,
+	a.cre-zoom-frame:focus-visible img {
+		transform: scale(1.025);
+		transition: transform var(--m-image) var(--m-ease);
+	}
+
+	/* Tactile button step & press (44px WCAG 2.2 AA minimum height) */
+	.cre-btn {
+		min-height: var(--cre-touch-min);
+		transition:
+			background-color var(--m-out) var(--m-ease),
+			border-color var(--m-out) var(--m-ease),
+			color var(--m-out) var(--m-ease),
+			transform var(--m-out) var(--m-ease);
+	}
+
+	@media (hover: hover) and (pointer: fine) {
+		.cre-btn:hover:not(:disabled):not([aria-disabled='true']) {
+			transform: translateY(-1px);
+			transition:
+				background-color var(--m-in) var(--m-ease),
+				border-color var(--m-in) var(--m-ease),
+				color var(--m-in) var(--m-ease),
+				transform var(--m-in) var(--m-ease);
+		}
+	}
+
+	.cre-btn:active:not(:disabled):not([aria-disabled='true']) {
+		transform: translateY(1px) scale(0.985);
+		transition-duration: var(--m-press);
+	}
+
+	/* Hairline editorial underline drawing left-to-right */
+	.cre-link {
+		position: relative;
+		display: inline-block;
+		text-decoration: none;
+	}
+
+	.cre-link::after {
+		content: '';
+		position: absolute;
+		left: 0;
+		right: 0;
+		bottom: -1px;
+		height: 1px;
+		background-color: currentColor;
+		transform: scaleX(0);
+		transform-origin: left center;
+		transition: transform var(--m-out) var(--m-ease);
+	}
+
+	@media (hover: hover) and (pointer: fine) {
+		.cre-link:hover::after {
+			transform: scaleX(1);
+			transition-duration: var(--m-in);
+		}
+	}
+
+	.cre-link:focus-visible::after {
+		transform: scaleX(1);
+		transition-duration: var(--m-in);
+	}
+
+	/* Hero load-only entrance (always readable without JS or after timeout) */
+	[data-enter] {
+		opacity: 1;
+		transform: none;
+	}
+
+	.m-enter:not(.m-enter-done) [data-enter] {
+		animation: cre-enter 420ms var(--m-ease-enter) both;
+		animation-delay: var(--enter-delay, 0ms);
+	}
+
+	.m-enter-done [data-enter] {
+		opacity: 1;
+		transform: none;
+		animation: none;
+	}
+}
+
+@keyframes cre-enter {
+	from {
+		opacity: 0;
+		transform: translateY(10px);
+	}
+	to {
+		opacity: 1;
+		transform: none;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+
+	.cre-card-link:hover,
+	.cre-card-link:focus-visible,
+	.cre-card-link:hover .cre-zoom-frame img,
+	.cre-card-link:focus-visible .cre-zoom-frame img,
+	a.cre-zoom-frame:hover img,
+	a.cre-zoom-frame:focus-visible img,
+	.cre-btn:hover:not(:disabled),
+	.cre-btn:active:not(:disabled),
+	.m-enter:not(.m-enter-done) [data-enter] {
+		transform: none !important;
+	}
+}

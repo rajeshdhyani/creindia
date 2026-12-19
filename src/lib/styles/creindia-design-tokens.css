@@ -1,0 +1,221 @@
+/**
+ * CRE India — Design System Tokens (v2.0)
+ * Applies to: Web applications, mobile apps, and digital properties
+ * Sources of truth: brand/CREINDIA_BRAND_GUIDELINES.md, brand/CREINDIA_ONLINE_GUIDELINES.md
+ * WCAG 2.2 AA compliant pairings; 4 px base spacing grid; 44 px minimum touch targets.
+ */
+:root {
+  /* ==========================================================================
+     1. Core Brand Anchors (preserved for backward compatibility)
+     ========================================================================== */
+  --cre-navy-900: #06356f;
+  --cre-header-blue-800: #0b4a93;
+  --cre-green-700: #087a38;
+  --cre-saffron-500: #f58220;
+  --cre-ink-900: #1e293b;
+  --cre-slate-700: #46566b;
+  --cre-mist-100: #eef5f1;
+  --cre-white: #ffffff;
+  --cre-error-700: #b42318;
+
+  /* ==========================================================================
+     2. Extended Tonal Scales (50–950)
+     ========================================================================== */
+  /* Navy & Header Blue Scale */
+  --cre-navy-50: #eff5fc;
+  --cre-navy-100: #dbe9f8;
+  --cre-navy-200: #bdd6f2;
+  --cre-navy-300: #90bae8;
+  --cre-navy-400: #5b96db;
+  --cre-navy-500: #3575ca;
+  --cre-navy-600: #225bb0;
+  --cre-navy-700: #144d98;
+  --cre-navy-800: #0b4a93; /* Header Blue */
+  --cre-navy-950: #042147;
+
+  /* Field Green Scale */
+  --cre-green-50: #eef8f2;
+  --cre-green-100: #d5efe0;
+  --cre-green-200: #aee0c3;
+  --cre-green-300: #79ca9c;
+  --cre-green-400: #42ad71;
+  --cre-green-500: #1e9151;
+  --cre-green-600: #0f8240;
+  --cre-green-800: #06612c;
+  --cre-green-900: #054c23;
+  --cre-green-950: #022b13;
+
+  /* Action Saffron Scale (use 800/900 for text on light backgrounds; never 500 on white) */
+  --cre-saffron-50: #fff7ed;
+  --cre-saffron-100: #ffedd5;
+  --cre-saffron-200: #fed7aa;
+  --cre-saffron-300: #fdb973;
+  --cre-saffron-400: #fa983d;
+  --cre-saffron-600: #dc680a;
+  --cre-saffron-700: #b84d06;
+  --cre-saffron-800: #9a3412;
+  --cre-saffron-900: #7c2d12;
+
+  /* Complementary Hue: One Health Teal (surveillance, environment, data viz) */
+  --cre-teal-50: #ecfeff;
+  --cre-teal-100: #cffafe;
+  --cre-teal-200: #a5f3fc;
+  --cre-teal-500: #06b6d4;
+  --cre-teal-600: #0891b2;
+  --cre-teal-700: #0e7490;
+  --cre-teal-800: #155e75;
+  --cre-teal-900: #164e63;
+
+  /* Complementary Hue: Warm Sand (community & field storytelling surfaces) */
+  --cre-sand-50: #fdfbf7;
+  --cre-sand-100: #f7f1e6;
+  --cre-sand-200: #eadec8;
+  --cre-sand-600: #8c6a43;
+  --cre-sand-700: #6f5232;
+
+  /* Neutral & Mist Scale */
+  --cre-neutral-0: #ffffff;
+  --cre-neutral-50: #f8fafc;
+  --cre-neutral-100: #f1f5f9;
+  --cre-neutral-200: #e2e8f0;
+  --cre-neutral-300: #cbd5e1;
+  --cre-neutral-400: #94a3b8;
+  --cre-neutral-500: #64748b;
+  --cre-neutral-600: #475569;
+  --cre-neutral-700: #46566b;
+  --cre-neutral-800: #334155;
+  --cre-neutral-900: #1e293b;
+  --cre-neutral-950: #0f172a;
+  --cre-mist-200: #d6e3dc;
+
+  /* Semantic Status Palettes */
+  --cre-success-50: #eef8f2;
+  --cre-success-200: #aee0c3;
+  --cre-success-700: #087a38;
+  --cre-success-800: #06612c;
+
+  --cre-info-50: #eff5fc;
+  --cre-info-200: #bdd6f2;
+  --cre-info-700: #0b4a93;
+  --cre-info-800: #06356f;
+
+  --cre-warning-50: #fffbeb;
+  --cre-warning-200: #fde68a;
+  --cre-warning-600: #d97706;
+  --cre-warning-800: #92400e;
+
+  --cre-error-50: #fef2f2;
+  --cre-error-200: #fecaca;
+  --cre-error-600: #dc2626;
+  --cre-error-800: #991b1b;
+
+  /* ==========================================================================
+     3. Semantic Surface, Text & Border Tokens (Light Mode Default)
+     ========================================================================== */
+  --cre-bg-canvas: var(--cre-neutral-0);
+  --cre-bg-subtle: var(--cre-mist-100);
+  --cre-bg-muted: var(--cre-neutral-100);
+  --cre-bg-surface: var(--cre-neutral-0);
+  --cre-bg-elevated: var(--cre-neutral-0);
+  --cre-bg-inverse: var(--cre-navy-900);
+
+  --cre-text-primary: var(--cre-ink-900);
+  --cre-text-secondary: var(--cre-slate-700);
+  --cre-text-muted: var(--cre-neutral-600);
+  --cre-text-inverse: var(--cre-white);
+  --cre-text-brand: var(--cre-navy-900);
+  --cre-text-link: var(--cre-header-blue-800);
+
+  --cre-border-subtle: var(--cre-mist-200);
+  --cre-border-default: var(--cre-neutral-300);
+  --cre-border-strong: var(--cre-navy-900);
+
+  /* Data Visualization Accessible 6-Color Categorical Palette */
+  --cre-viz-1: #06356f; /* CRE Navy */
+  --cre-viz-2: #087a38; /* Field Green */
+  --cre-viz-3: #f58220; /* Action Saffron */
+  --cre-viz-4: #0e7490; /* One Health Teal */
+  --cre-viz-5: #3575ca; /* Mid Blue */
+  --cre-viz-6: #6f5232; /* Warm Earth */
+
+  /* ==========================================================================
+     4. Typography Scale
+     ========================================================================== */
+  --cre-font-sans: "Google Sans Flex", Arial, sans-serif;
+  --cre-font-display: "Google Sans Flex", Arial, sans-serif;
+  --cre-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --cre-text-xs: 0.75rem;      /* 12 px */
+  --cre-text-sm: 0.875rem;     /* 14 px */
+  --cre-text-base: 1rem;       /* 16 px */
+  --cre-text-lg: 1.125rem;     /* 18 px */
+  --cre-text-xl: 1.25rem;      /* 20 px */
+  --cre-text-2xl: 1.5rem;      /* 24 px */
+  --cre-text-3xl: 1.875rem;    /* 30 px */
+  --cre-text-4xl: 2.25rem;     /* 36 px */
+  --cre-text-display: 2.75rem; /* 44 px */
+
+  --cre-leading-tight: 1.2;
+  --cre-leading-snug: 1.35;
+  --cre-leading-normal: 1.55;
+  --cre-leading-relaxed: 1.65;
+
+  /* ==========================================================================
+     5. Spacing, Radii, Elevation, Z-Index & Motion
+     ========================================================================== */
+  --cre-space-1: 0.25rem;  /* 4 px */
+  --cre-space-2: 0.5rem;   /* 8 px */
+  --cre-space-3: 0.75rem;  /* 12 px */
+  --cre-space-4: 1rem;     /* 16 px */
+  --cre-space-5: 1.25rem;  /* 20 px */
+  --cre-space-6: 1.5rem;   /* 24 px */
+  --cre-space-8: 2rem;     /* 32 px */
+  --cre-space-10: 2.5rem;  /* 40 px */
+  --cre-space-12: 3rem;    /* 48 px */
+  --cre-space-16: 4rem;    /* 64 px */
+
+  --cre-radius-sm: 0.25rem;   /* 4 px */
+  --cre-radius-md: 0.5rem;    /* 8 px - standard cards & controls */
+  --cre-radius-lg: 1rem;      /* 16 px - featured panels & sheets */
+  --cre-radius-full: 9999px;  /* pills & avatars */
+
+  --cre-shadow-sm: 0 1px 2px rgb(6 53 111 / 6%);
+  --cre-shadow-card: 0 8px 24px rgb(6 53 111 / 12%);
+  --cre-shadow-lg: 0 16px 40px rgb(6 53 111 / 18%);
+  --cre-focus-ring: 0 0 0 3px rgb(245 130 32 / 42%);
+
+  --cre-touch-min: 2.75rem; /* 44 px WCAG 2.2 AA minimum target */
+  --cre-container-max: 75rem; /* 1200 px */
+  --cre-measure: 68ch;
+
+  --cre-z-sticky: 20;
+  --cre-z-drawer: 40;
+  --cre-z-modal: 60;
+  --cre-z-toast: 80;
+
+  --cre-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --cre-duration-fast: 140ms;
+  --cre-duration-base: 220ms;
+}
+
+/* Optional Dark Theme for Low-Light Field & Mobile Apps */
+[data-theme="dark"] {
+  --cre-bg-canvas: #0b1526;
+  --cre-bg-subtle: #111f36;
+  --cre-bg-muted: #172742;
+  --cre-bg-surface: #122038;
+  --cre-bg-elevated: #192b49;
+  --cre-bg-inverse: #06356f;
+
+  --cre-text-primary: #f1f5f9;
+  --cre-text-secondary: #cbd5e1;
+  --cre-text-muted: #94a3b8;
+  --cre-text-brand: #90bae8;
+  --cre-text-link: #90bae8;
+
+  --cre-border-subtle: #23385c;
+  --cre-border-default: #334d7a;
+  --cre-border-strong: #5b96db;
+
+  --cre-shadow-card: 0 10px 28px rgb(0 0 0 / 40%);
+}
