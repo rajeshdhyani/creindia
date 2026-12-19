@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import { Button } from '$lib/components/ui';
-	import { DONATE_CTA, PRIMARY_NAV, SITE_INFO } from '$lib/config/site';
+	import { DONATE_CTA, HEADER_NAV, SITE_INFO } from '$lib/config/site';
 
 	let drawerOpen = $state(false);
 	let toggleBtnEl = $state<HTMLButtonElement | null>(null);
@@ -69,7 +69,7 @@
 </script>
 
 <header
-	class="sticky top-0 z-[var(--cre-z-sticky)] border-b-[3px] border-[var(--cre-saffron-500)] bg-[var(--cre-header-blue-800)] text-white"
+	class="sticky top-0 z-[var(--cre-z-sticky)] border-b-[3px] border-[var(--cre-green-400)] bg-[var(--cre-header-blue-800)] text-white"
 >
 	<div class="cre-container flex min-h-[4.25rem] items-center justify-between gap-2 sm:gap-3">
 		<a
@@ -87,7 +87,7 @@
 		</a>
 
 		<nav aria-label="Primary navigation" class="hidden items-center gap-1 lg:flex">
-			{#each PRIMARY_NAV as item (item.href)}
+			{#each HEADER_NAV as item (item.href)}
 				{@const active = isActive(item.href)}
 				<a
 					href={item.href}
@@ -190,7 +190,7 @@
 			</div>
 
 			<nav aria-label="Mobile navigation" class="mt-6 flex flex-1 flex-col gap-1">
-				{#each PRIMARY_NAV as item (item.href)}
+				{#each HEADER_NAV as item (item.href)}
 					{@const active = isActive(item.href)}
 					<a
 						href={item.href}
@@ -203,21 +203,6 @@
 						{item.label}
 					</a>
 				{/each}
-
-				<div class="mt-3 border-t border-white/15 pt-3">
-					<a
-						href="/contact"
-						aria-current={isActive('/contact') ? 'page' : undefined}
-						onclick={closeDrawer}
-						class="flex min-h-[var(--cre-touch-min)] items-center rounded-[var(--cre-radius-md)] border-l-[3px] px-3 text-base font-semibold no-underline transition-colors hover:bg-white/10 hover:text-white {isActive(
-							'/contact'
-						)
-							? 'border-[var(--cre-saffron-500)] bg-white/12 text-white'
-							: 'border-transparent text-[var(--cre-navy-100)]'}"
-					>
-						Contact Us
-					</a>
-				</div>
 			</nav>
 
 			<div class="mt-8 border-t border-white/15 pt-5">

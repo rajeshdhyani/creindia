@@ -10,7 +10,7 @@
 	const exploreLinks = [...PRIMARY_NAV, DONATE_CTA, { label: 'Contact Us', href: '/contact' }];
 </script>
 
-<footer class="surface-navy border-t-4 border-[var(--cre-saffron-500)] text-white">
+<footer class="surface-navy border-t-4 border-[var(--cre-green-400)] text-white">
 	<div class="cre-container grid grid-cols-1 gap-10 py-14 md:grid-cols-2 lg:grid-cols-4">
 		<!-- Column 1: Identity & Trust -->
 		<div class="space-y-4">

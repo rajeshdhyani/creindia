@@ -28,6 +28,12 @@ describe('Header', () => {
 		document.body.style.overflow = '';
 	});
 
+	it('uses the green 400 token for the header bottom border', () => {
+		const { container } = render(Header);
+
+		expect(container.querySelector('header')).toHaveClass('border-[var(--cre-green-400)]');
+	});
+
 	it('renders the v2.0 horizontal logo on a white plate with descriptive alt text', () => {
 		render(Header);
 
@@ -37,19 +43,21 @@ describe('Header', () => {
 		expect(logo.closest('a')).toHaveClass('bg-white');
 	});
 
-	it('renders the exact 6 primary IA links inside the primary navigation landmark', () => {
+	it('renders Home and Contact Us with the primary IA links in the desktop header', () => {
 		render(Header);
 
 		const nav = screen.getByRole('navigation', { name: 'Primary navigation' });
 		const links = within(nav).getAllByRole('link');
 
 		expect(links.map((link) => [link.textContent?.trim(), link.getAttribute('href')])).toEqual([
+			['Home', '/'],
 			['About', '/about'],
 			['Our Work', '/work'],
 			['Resources', '/resources'],
 			['Impact', '/impact'],
 			['Get Involved', '/get-involved'],
-			['News', '/news']
+			['News', '/news'],
+			['Contact Us', '/contact']
 		]);
 	});
 
@@ -154,6 +162,12 @@ describe('Header', () => {
 });
 
 describe('Footer', () => {
+	it('uses the green 400 token for the footer top border', () => {
+		const { container } = render(Footer);
+
+		expect(container.querySelector('footer')).toHaveClass('border-[var(--cre-green-400)]');
+	});
+
 	it('renders v2.0 dark-surface symbol and Section 8 / tax-exemption disclosures', () => {
 		const { container } = render(Footer);
 

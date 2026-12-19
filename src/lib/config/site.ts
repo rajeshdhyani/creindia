@@ -38,6 +38,12 @@ export const PRIMARY_NAV: readonly NavItem[] = [
 	{ label: 'News', href: '/news' }
 ] as const;
 
+export const HEADER_NAV: readonly NavItem[] = [
+	{ label: 'Home', href: '/' },
+	...PRIMARY_NAV,
+	{ label: 'Contact Us', href: '/contact' }
+] as const;
+
 export const DONATE_CTA: NavItem = {
 	label: 'Donate',
 	href: '/donate'
