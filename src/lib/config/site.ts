@@ -32,8 +32,8 @@ export const SITE_INFO = {
 export const PRIMARY_NAV: readonly NavItem[] = [
 	{ label: 'About', href: '/about' },
 	{ label: 'Our Work', href: '/work' },
-	{ label: 'Resources', href: '/resources' },
 	{ label: 'Impact', href: '/impact' },
+	{ label: 'Resources', href: '/resources' },
 	{ label: 'Get Involved', href: '/get-involved' },
 	{ label: 'News', href: '/news' }
 ] as const;
