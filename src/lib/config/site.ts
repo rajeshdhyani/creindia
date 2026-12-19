@@ -23,6 +23,8 @@ export const SITE_INFO = {
 	phoneHref: 'tel:+919181936406',
 	email: 'info@creindia.org',
 	emailHref: 'mailto:info@creindia.org',
+	// email: 'creindia.org@gmail.com',
+	// emailHref: 'mailto:creindia.org@gmail.com',
 	domain: 'creindia.org',
 	copyrightYear: 2026
 } as const;

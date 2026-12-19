@@ -242,26 +242,26 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
 		photoAlt: 'Portrait of Darshana Padmapati, One Health Intern at CRE India',
 		isCurrent: true
 	},
-	{
-		slug: 'alakesh-bezbaruah',
-		name: 'Alakesh Bezbaruah',
-		initials: 'AB',
-		group: 'digital-editorial',
-		role: 'IT Consultant',
-		specialty: 'Full-Stack & Cloud Architect',
-		bio: 'Software engineer and cloud architect with more than eight years building full-stack platforms and AWS infrastructure. Supports CRE India’s digital systems, field-data tools, and publication design alongside work with the Program Management Unit at JBMSHST, IIT Guwahati.',
-		highlights: [
-			'8+ years in full-stack software engineering, AWS cloud architecture, and digital platforms',
-			'Associated with the Program Management Unit (PMU) at JBMSHST, IIT Guwahati (Mehta Family Foundation)',
-			'Supports CRE India web engineering and quarterly newsletter publication design'
-		],
-		photoUrl: '/media/people/Team/Alakesh.jpg',
-		photoAlt: 'Portrait of Alakesh Bezbaruah, IT Consultant at CRE India',
-		email: 'alakesh@creindia.org',
-		linkedinUrl: 'https://www.linkedin.com/in/alakesh-bezbaruah/',
-		twitterUrl: 'https://x.com/AlakeshBez',
-		isCurrent: true
-	},
+	// {
+	// 	slug: 'alakesh-bezbaruah',
+	// 	name: 'Alakesh Bezbaruah',
+	// 	initials: 'AB',
+	// 	group: 'digital-editorial',
+	// 	role: 'IT Consultant',
+	// 	specialty: 'Full-Stack & Cloud Architect',
+	// 	bio: 'Software engineer and cloud architect with more than eight years building full-stack platforms and AWS infrastructure. Supports CRE India’s digital systems, field-data tools, and publication design alongside work with the Program Management Unit at JBMSHST, IIT Guwahati.',
+	// 	highlights: [
+	// 		'8+ years in full-stack software engineering, AWS cloud architecture, and digital platforms',
+	// 		'Associated with the Program Management Unit (PMU) at JBMSHST, IIT Guwahati (Mehta Family Foundation)',
+	// 		'Supports CRE India web engineering and quarterly newsletter publication design'
+	// 	],
+	// 	photoUrl: '/media/people/Team/Alakesh.jpg',
+	// 	photoAlt: 'Portrait of Alakesh Bezbaruah, IT Consultant at CRE India',
+	// 	email: 'alakesh@creindia.org',
+	// 	linkedinUrl: 'https://www.linkedin.com/in/alakesh-bezbaruah/',
+	// 	twitterUrl: 'https://x.com/AlakeshBez',
+	// 	isCurrent: true
+	// },
 	{
 		slug: 'hridi-dutta',
 		name: 'Hridinayana (Hridi) Dutta',

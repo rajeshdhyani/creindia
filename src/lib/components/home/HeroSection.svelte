@@ -28,7 +28,7 @@
 
 	<div
 		aria-hidden="true"
-		class="absolute inset-0 -z-10 bg-[rgb(4_33_71_/_78%)] lg:bg-[linear-gradient(90deg,rgb(4_33_71_/_90%)_0%,rgb(6_53_111_/_72%)_58%,rgb(6_53_111_/_38%)_100%)]"
+		class="absolute inset-0 -z-10 bg-[color-mix(in_srgb,var(--cre-navy-900)_46.75%,transparent)] lg:bg-[linear-gradient(90deg,color-mix(in_srgb,var(--cre-navy-900)_61.2%,transparent)_0%,color-mix(in_srgb,var(--cre-navy-900)_42.5%,transparent)_58%,color-mix(in_srgb,var(--cre-navy-900)_21.25%,transparent)_100%)]"
 	></div>
 
 	<div class="cre-container py-14 sm:py-16 md:py-20">
