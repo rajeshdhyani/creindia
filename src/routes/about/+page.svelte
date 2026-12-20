@@ -65,7 +65,7 @@
 			</p>
 			<div class="mt-8 flex flex-wrap gap-3">
 				<Button href="#principles-and-approach" variant="secondary">Values &amp; Practice</Button>
-				<Button href="#team" variant="secondary">People Behind the Work</Button>
+				<Button href="#team" variant="secondary">Meet the Team</Button>
 			</div>
 		</div>
 
