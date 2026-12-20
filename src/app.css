@@ -1,5 +1,5 @@
 @import "tailwindcss";
-@import "./lib/styles/CREIndia-design-tokens.css";
+@import "./lib/styles/creindia-design-tokens.css";
 @import "./lib/styles/motion-and-layout.css";
 
 @theme inline {
