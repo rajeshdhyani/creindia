@@ -21,7 +21,7 @@
 	<title>News, Conferences &amp; Field Dispatches | CRE India</title>
 	<meta
 		name="description"
-		content="Chronological record of JH CreIndia Foundation's international scientific conferences, frontline veterinary and school workshops, partnerships, The Hindu coverage, and field dispatches across India."
+		content="Chronological record of JH CREIndia Foundation's international scientific conferences, frontline veterinary and school workshops, partnerships, The Hindu coverage, and field dispatches across India."
 	/>
 	<meta property="og:title" content="News, Conferences & Field Dispatches | CRE India" />
 	<meta
@@ -29,22 +29,22 @@
 		content="Verified milestones from Nature Conference 2026, IWEC 2026, RIB 2025, World Veterinary Congress 2026, The Hindu national feature, and One Health field essays."
 	/>
 	<meta property="og:type" content="website" />
-	<meta property="og:url" content="https://creindia.org/news" />
-	<link rel="canonical" href="https://creindia.org/news" />
+	<meta property="og:url" content="https://CREIndia.org/news" />
+	<link rel="canonical" href="https://CREIndia.org/news" />
 </svelte:head>
 
-<Section ground="navy" ariaLabelledby="news-hero-heading" padded={false} class="py-16 md:py-24">
+<Section ground="mist" ariaLabelledby="news-hero-heading" padded={false} class="py-16 md:py-24">
 	<div class="max-w-3xl" data-enter>
-		<p class="text-xs font-bold tracking-[0.12em] text-[#DBE9F8] uppercase sm:text-sm">
-			JH CreIndia Foundation · Updates &amp; Media
+		<p class="text-xs font-bold tracking-[0.12em] text-[var(--cre-text-brand)] uppercase sm:text-sm">
+			JH CREIndia Foundation · Updates &amp; Media
 		</p>
 		<h1
 			id="news-hero-heading"
-			class="mt-4 text-3xl leading-[1.08] font-bold tracking-[-0.025em] text-white sm:text-5xl"
+			class="mt-4 text-3xl leading-[1.08] font-bold text-[var(--cre-text-brand)] sm:text-5xl"
 		>
 			News &amp; Field Dispatches
 		</h1>
-		<p class="mt-5 max-w-[62ch] text-base leading-relaxed text-[#EFF5FC] sm:text-lg">
+		<p class="mt-5 max-w-[62ch] text-base leading-relaxed text-[var(--cre-text-secondary)] sm:text-lg">
 			International scientific conferences, frontline training workshops, institutional partnerships,
 			national media coverage, and reflections from field teams working across Assam, Meghalaya,
 			and partner districts.
@@ -56,7 +56,7 @@
 				variant="ghost"
 				target="_blank"
 				rel="noopener noreferrer"
-				class="border-white/60! text-white! hover:bg-white/10!"
+				class="border-[var(--cre-border-strong)]! text-[var(--cre-text-brand)]! hover:bg-[var(--cre-bg-muted)]!"
 			>
 				Read press PDF
 			</Button>
@@ -71,7 +71,7 @@
 		</p>
 		<h2
 			id="spotlights-heading"
-			class="mt-3 text-3xl leading-[1.15] font-bold tracking-tight text-[var(--cre-text-primary)] md:text-4xl"
+			class="mt-3 text-3xl leading-[1.15] font-bold text-[var(--cre-text-primary)] md:text-4xl"
 		>
 			National press &amp; international conferences
 		</h2>
@@ -174,7 +174,7 @@
 			</p>
 			<h2
 				id="featured-dispatch-heading"
-				class="mt-3 text-3xl leading-[1.15] font-bold tracking-tight text-[var(--cre-text-primary)] md:text-4xl"
+				class="mt-3 text-3xl leading-[1.15] font-bold text-[var(--cre-text-primary)] md:text-4xl"
 			>
 				{BRIJESH_SOLANKI_ARTICLE.title}
 			</h2>
@@ -211,7 +211,7 @@
 			</p>
 			<h2
 				id="resources-crosslinks-heading"
-				class="mt-3 text-3xl leading-[1.15] font-bold tracking-tight text-[var(--cre-text-primary)] md:text-4xl"
+				class="mt-3 text-3xl leading-[1.15] font-bold text-[var(--cre-text-primary)] md:text-4xl"
 			>
 				Newsletters, peer-reviewed research &amp; support
 			</h2>

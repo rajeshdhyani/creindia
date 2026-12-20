@@ -19,8 +19,8 @@
 				class="inline-flex min-h-[var(--cre-touch-min)] items-center gap-3 rounded-[var(--cre-radius-md)] text-white no-underline hover:opacity-95"
 			>
 				<img
-					src="/brand/logos/creindia-logo-symbol-on-blue.svg"
-					alt="CreIndia symbol"
+					src="/brand/logos/CREIndia-logo-symbol-on-blue.svg"
+					alt="CREIndia symbol"
 					width="48"
 					height="48"
 					class="h-12 w-12 shrink-0"

@@ -18,7 +18,7 @@
 		</p>
 		<h2
 			id="collaborators-heading"
-			class="mt-3 text-3xl font-bold leading-[1.15] tracking-tight text-[var(--cre-text-primary)] md:text-4xl"
+			class="mt-3 text-3xl font-bold leading-[1.15] text-[var(--cre-text-primary)] md:text-4xl"
 		>
 			Built with academic, clinical, and public-health institutions.
 		</h2>

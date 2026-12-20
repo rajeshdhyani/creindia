@@ -23,12 +23,12 @@ const REPO_ROOT = path.resolve(SCRIPT_DIR, '..', '..');
 const STATIC_ROOT = path.join(REPO_ROOT, 'new-site', 'static');
 
 const OFFICIAL_LOGOS = [
-	'creindia-logo-horizontal.svg',
-	'creindia-logo-primary.svg',
-	'creindia-logo-symbol.svg',
-	'creindia-logo-symbol-bw.svg',
-	'creindia-logo-symbol-on-blue.svg',
-	'creindia-logo-motion-endcard.svg'
+	'CREIndia-logo-horizontal.svg',
+	'CREIndia-logo-primary.svg',
+	'CREIndia-logo-symbol.svg',
+	'CREIndia-logo-symbol-bw.svg',
+	'CREIndia-logo-symbol-on-blue.svg',
+	'CREIndia-logo-motion-endcard.svg'
 ];
 
 const EXCLUDED_IMAGE_DIRS = new Set(['logo', 'gif']);

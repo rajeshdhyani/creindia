@@ -89,7 +89,7 @@
 			</p>
 			<h2
 				id="spotlight-heading"
-				class="mt-3 text-3xl font-bold leading-[1.15] tracking-tight text-[var(--cre-text-primary)] md:text-4xl"
+				class="mt-3 text-3xl font-bold leading-[1.15] text-[var(--cre-text-primary)] md:text-4xl"
 			>
 				Recent findings, conferences, and national coverage.
 			</h2>
@@ -138,7 +138,7 @@
 									Press Feature
 								</span>
 								<img
-									src="/brand/logos/creindia-logo-symbol-on-blue.svg"
+									src="/brand/logos/CREIndia-logo-symbol-on-blue.svg"
 									alt=""
 									aria-hidden="true"
 									width="32"
@@ -162,7 +162,7 @@
 									Peer-Reviewed Journal
 								</span>
 								<img
-									src="/brand/logos/creindia-logo-symbol-on-blue.svg"
+									src="/brand/logos/CREIndia-logo-symbol-on-blue.svg"
 									alt=""
 									aria-hidden="true"
 									width="36"

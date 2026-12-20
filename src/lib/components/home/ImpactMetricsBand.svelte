@@ -20,7 +20,7 @@
 			</p>
 			<h2
 				id="impact-metrics-heading"
-				class="mt-3 text-3xl leading-[1.15] font-bold tracking-[-0.02em] text-white sm:text-4xl"
+				class="mt-3 text-3xl leading-[1.15] font-bold text-white sm:text-4xl"
 			>
 				Real numbers. Real lives protected.
 			</h2>

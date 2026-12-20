@@ -65,8 +65,8 @@ describe('conversion.ts integrity', () => {
 	it('exports official UPI metadata pointing to existing /media/official assets', () => {
 		const rootDir = (globalThis as unknown as { process: { cwd: () => string } }).process.cwd();
 
-		expect(UPI_DETAILS.accountName).toBe('JH CreIndia Foundation');
-		expect(UPI_DETAILS.upiId).toBe('creindia@sbi');
+		expect(UPI_DETAILS.accountName).toBe('JH CREIndia Foundation');
+		expect(UPI_DETAILS.upiId).toBe('CREIndia@sbi');
 		expect(UPI_DETAILS.qrImage).toMatch(/^\/media\/official\/.+\.png$/);
 		expect(UPI_DETAILS.upiBannerImage).toMatch(/^\/media\/official\/.+\.png$/);
 		expect(existsSync(resolve(rootDir, `static${UPI_DETAILS.qrImage}`))).toBe(true);
@@ -133,8 +133,8 @@ describe('forms.ts helpers and validators', () => {
 		expect(cleanText(null)).toBe('');
 		expect(cleanText('abcdef', 3)).toBe('abc');
 
-		expect(isValidEmail('info@creindia.org')).toBe(true);
-		expect(isValidEmail('bad email@creindia.org')).toBe(false);
+		expect(isValidEmail('info@CREIndia.org')).toBe(true);
+		expect(isValidEmail('bad email@CREIndia.org')).toBe(false);
 		expect(isValidEmail('missing@domain')).toBe(false);
 		expect(isValidEmail('.lead@domain.org')).toBe(false);
 
@@ -468,7 +468,7 @@ describe('Accessible form components', () => {
 		const onReset = vi.fn();
 		render(FormConfirmation, {
 			title: 'Receipt request received',
-			message: 'Thank you for supporting JH CreIndia Foundation.',
+			message: 'Thank you for supporting JH CREIndia Foundation.',
 			referenceId: 'DON-20261219-ABC123',
 			details: [
 				{ label: 'Donor', value: 'Ananya Das' },
@@ -488,22 +488,22 @@ describe('Accessible form components', () => {
 		expect(onReset).toHaveBeenCalledTimes(1);
 	});
 
-	it('UpiCopyBox copies creindia@sbi via Clipboard API and announces status', async () => {
+	it('UpiCopyBox copies CREIndia@sbi via Clipboard API and announces status', async () => {
 		const writeText = vi.fn().mockResolvedValue(undefined);
 		Object.defineProperty(navigator, 'clipboard', {
 			configurable: true,
 			value: { writeText }
 		});
 
-		render(UpiCopyBox, { upiId: 'creindia@sbi' });
-		expect(screen.getByText('creindia@sbi')).toBeInTheDocument();
+		render(UpiCopyBox, { upiId: 'CREIndia@sbi' });
+		expect(screen.getByText('CREIndia@sbi')).toBeInTheDocument();
 
 		await fireEvent.click(screen.getByRole('button', { name: 'Copy UPI ID' }));
 
 		await waitFor(() => {
-			expect(writeText).toHaveBeenCalledWith('creindia@sbi');
+			expect(writeText).toHaveBeenCalledWith('CREIndia@sbi');
 			expect(screen.getByRole('button', { name: 'UPI ID copied' })).toBeInTheDocument();
-			expect(screen.getByRole('status')).toHaveTextContent('Copied creindia@sbi to your clipboard.');
+			expect(screen.getByRole('status')).toHaveTextContent('Copied CREIndia@sbi to your clipboard.');
 		});
 	});
 
@@ -517,7 +517,7 @@ describe('Accessible form components', () => {
 			value: undefined
 		});
 
-		render(UpiCopyBox, { upiId: 'creindia@sbi' });
+		render(UpiCopyBox, { upiId: 'CREIndia@sbi' });
 		await fireEvent.click(screen.getByRole('button', { name: 'Copy UPI ID' }));
 
 		await waitFor(() => {
@@ -539,13 +539,13 @@ describe('Accessible form components', () => {
 			value: execCommand
 		});
 
-		render(UpiCopyBox, { upiId: 'creindia@sbi' });
+		render(UpiCopyBox, { upiId: 'CREIndia@sbi' });
 		await fireEvent.click(screen.getByRole('button', { name: 'Copy UPI ID' }));
 
 		await waitFor(() => {
 			expect(execCommand).toHaveBeenCalledWith('copy');
 			expect(screen.getByRole('button', { name: 'UPI ID copied' })).toBeInTheDocument();
-			expect(screen.getByRole('status')).toHaveTextContent('Copied creindia@sbi to your clipboard.');
+			expect(screen.getByRole('status')).toHaveTextContent('Copied CREIndia@sbi to your clipboard.');
 		});
 	});
 });

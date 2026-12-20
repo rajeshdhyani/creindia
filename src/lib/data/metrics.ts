@@ -304,7 +304,7 @@ export const SECONDARY_METRICS: readonly ImpactMetric[] = [
 		value: 100000,
 		displayValue: '₹1,00,000',
 		label: 'Meghalaya rabies elimination contribution',
-		context: 'Financial contribution by JH CreIndia Foundation supporting state-level efforts',
+		context: 'Financial contribution by JH CREIndia Foundation supporting state-level efforts',
 		sourceCitation: 'index.php:323, 792–794 (July 2026)',
 		asOf: 'July 2026',
 		group: 'secondary',

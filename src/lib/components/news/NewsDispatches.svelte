@@ -184,7 +184,7 @@
 			</p>
 			<h2
 				id="archive-heading"
-				class="text-3xl leading-[1.15] font-bold tracking-tight text-[var(--cre-text-primary)] md:text-4xl"
+				class="text-3xl leading-[1.15] font-bold text-[var(--cre-text-primary)] md:text-4xl"
 			>
 				Chronological timeline &amp; dispatches
 			</h2>
@@ -276,7 +276,7 @@
 					<div class="flex flex-wrap items-baseline justify-between gap-2">
 						<h3
 							id="events-timeline-heading"
-							class="text-2xl font-bold tracking-tight text-[var(--cre-text-primary)]"
+							class="text-2xl font-bold text-[var(--cre-text-primary)]"
 						>
 							Events, Conferences &amp; Media
 						</h3>
@@ -387,7 +387,7 @@
 					<div class="flex flex-wrap items-baseline justify-between gap-2">
 						<h3
 							id="field-dispatches-heading"
-							class="text-2xl font-bold tracking-tight text-[var(--cre-text-primary)]"
+							class="text-2xl font-bold text-[var(--cre-text-primary)]"
 						>
 							Field Dispatches &amp; Essays
 						</h3>

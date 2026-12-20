@@ -59,7 +59,7 @@ export const actions: Actions = {
 			track: result.data.track,
 			location: result.data.location,
 			availability: result.data.availability,
-			note: 'Save this reference ID. Because automated email dispatch is not enabled in this environment, please email info@creindia.org with your reference ID if you have a time-sensitive placement question.'
+			note: 'Save this reference ID. Because automated email dispatch is not enabled in this environment, please email info@CREIndia.org with your reference ID if you have a time-sensitive placement question.'
 		};
 	},
 
@@ -113,7 +113,7 @@ export const actions: Actions = {
 			organisation: result.data.organisation,
 			partnerType: result.data.partnerType,
 			focusArea: result.data.focusArea,
-			note: 'Save this reference ID. Because automated email dispatch is not enabled in this environment, please email info@creindia.org with your reference ID for urgent CSR or government coordination.'
+			note: 'Save this reference ID. Because automated email dispatch is not enabled in this environment, please email info@CREIndia.org with your reference ID for urgent CSR or government coordination.'
 		};
 	},
 

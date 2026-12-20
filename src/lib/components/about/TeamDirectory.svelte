@@ -81,7 +81,7 @@
 		if (!member.email) return undefined;
 		if (
 			member.slug === 'hridi-dutta' &&
-			member.email.trim().toLowerCase() === 'parimala@creindia.org'
+			member.email.trim().toLowerCase() === 'parimala@CREIndia.org'
 		) {
 			return undefined;
 		}

@@ -64,7 +64,7 @@ export const actions: Actions = {
 			utrReference: result.data.utrReference,
 			maskedPan: panStatus,
 			donorType: result.data.donorType,
-			note: 'Save this reference ID. Because automated email dispatch is not enabled in this environment, please forward your reference ID and payment screenshot to info@creindia.org if you need urgent receipt verification.'
+			note: 'Save this reference ID. Because automated email dispatch is not enabled in this environment, please forward your reference ID and payment screenshot to info@CREIndia.org if you need urgent receipt verification.'
 		};
 	}
 };

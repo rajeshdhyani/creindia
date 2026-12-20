@@ -125,22 +125,22 @@
 		content="Open-access peer-reviewed rabies and One Health research, newsletters, technical reports, Echoes field photo-stories, and multilingual IEC assets."
 	/>
 	<meta property="og:type" content="website" />
-	<meta property="og:url" content="https://creindia.org/resources" />
-	<link rel="canonical" href="https://creindia.org/resources" />
+	<meta property="og:url" content="https://CREIndia.org/resources" />
+	<link rel="canonical" href="https://CREIndia.org/resources" />
 </svelte:head>
 
-<Section ground="navy" ariaLabelledby="resources-heading" class="py-14 sm:py-16 md:py-20">
+<Section ground="mist" ariaLabelledby="resources-heading" class="py-14 sm:py-16 md:py-20">
 	<div class="max-w-3xl" data-enter>
-		<p class="text-xs font-semibold tracking-[0.12em] text-[#DBE9F8] uppercase sm:text-sm">
+		<p class="text-xs font-semibold tracking-[0.12em] text-[var(--cre-text-brand)] uppercase sm:text-sm">
 			Open-Access Knowledge Hub
 		</p>
 		<h1
 			id="resources-heading"
-			class="mt-3 text-3xl leading-[1.1] font-bold tracking-[-0.02em] text-white sm:text-5xl"
+			class="mt-3 text-3xl leading-[1.1] font-bold text-[var(--cre-text-brand)] sm:text-5xl"
 		>
 			Knowledge &amp; Resources
 		</h1>
-		<p class="mt-4 max-w-[62ch] text-base leading-relaxed text-[#EFF5FC] sm:text-lg">
+		<p class="mt-4 max-w-[62ch] text-base leading-relaxed text-[var(--cre-text-secondary)] sm:text-lg">
 			Explore {data.publications.length} peer-reviewed papers, {data.newsletters.length} official
 			newsletters, {data.reports.length} technical reports, <em>The Hindu</em> feature PDF,
 			{data.echoes.length} <em>Echoes</em> field photo-stories, and {data.iecAssets.length}
@@ -149,37 +149,37 @@
 	</div>
 
 	<dl
-		class="mt-10 grid grid-cols-2 gap-6 border-t border-white/20 pt-8 sm:grid-cols-4"
+		class="mt-10 grid grid-cols-2 gap-6 border-t border-[var(--cre-border-default)] pt-8 sm:grid-cols-4"
 	>
 		<div>
-			<dt class="text-xs font-semibold tracking-[0.08em] text-[#DBE9F8] uppercase">
+			<dt class="text-xs font-semibold tracking-[0.08em] text-[var(--cre-text-secondary)] uppercase">
 				Peer-Reviewed Papers
 			</dt>
-			<dd class="mt-1 text-3xl font-bold text-white tabular-nums">
+			<dd class="mt-1 text-3xl font-bold text-[var(--cre-text-brand)] tabular-nums">
 				{data.publications.length}
 			</dd>
 		</div>
 		<div>
-			<dt class="text-xs font-semibold tracking-[0.08em] text-[#DBE9F8] uppercase">
+			<dt class="text-xs font-semibold tracking-[0.08em] text-[var(--cre-text-secondary)] uppercase">
 				Newsletters, Reports &amp; Press
 			</dt>
-			<dd class="mt-1 text-3xl font-bold text-white tabular-nums">
+			<dd class="mt-1 text-3xl font-bold text-[var(--cre-text-brand)] tabular-nums">
 				{data.newsletters.length + data.reports.length + data.pressDocs.length}
 			</dd>
 		</div>
 		<div>
-			<dt class="text-xs font-semibold tracking-[0.08em] text-[#DBE9F8] uppercase">
+			<dt class="text-xs font-semibold tracking-[0.08em] text-[var(--cre-text-secondary)] uppercase">
 				Echoes Field Stories
 			</dt>
-			<dd class="mt-1 text-3xl font-bold text-white tabular-nums">
+			<dd class="mt-1 text-3xl font-bold text-[var(--cre-text-brand)] tabular-nums">
 				{data.echoes.length}
 			</dd>
 		</div>
 		<div>
-			<dt class="text-xs font-semibold tracking-[0.08em] text-[#DBE9F8] uppercase">
+			<dt class="text-xs font-semibold tracking-[0.08em] text-[var(--cre-text-secondary)] uppercase">
 				Downloadable IEC Assets
 			</dt>
-			<dd class="mt-1 text-3xl font-bold text-white tabular-nums">
+			<dd class="mt-1 text-3xl font-bold text-[var(--cre-text-brand)] tabular-nums">
 				{data.iecAssets.length}
 			</dd>
 		</div>
@@ -249,7 +249,7 @@
 		<div class="max-w-2xl">
 			<h2
 				id="support-open-science-heading"
-				class="text-2xl font-bold tracking-[-0.015em] text-[var(--cre-text-brand)] sm:text-3xl"
+				class="text-2xl font-bold text-[var(--cre-text-brand)] sm:text-3xl"
 			>
 				Support open-access One Health science
 			</h2>

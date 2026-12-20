@@ -40,7 +40,7 @@
 			<div class="max-w-3xl">
 				<h2
 					id="newsletters-heading"
-					class="text-2xl font-bold tracking-[-0.015em] text-[var(--cre-text-brand)] sm:text-3xl"
+					class="text-2xl font-bold text-[var(--cre-text-brand)] sm:text-3xl"
 				>
 					Views &amp; Voices &amp; News &amp; Views Newsletters
 				</h2>
@@ -109,7 +109,7 @@
 			<div class="max-w-3xl">
 				<h2
 					id="reports-heading"
-					class="text-2xl font-bold tracking-[-0.015em] text-[var(--cre-text-brand)] sm:text-3xl"
+					class="text-2xl font-bold text-[var(--cre-text-brand)] sm:text-3xl"
 				>
 					Technical Reports, Communiqués &amp; Featured Press
 				</h2>
@@ -211,7 +211,7 @@
 		<div class="max-w-3xl">
 			<h2
 				id="echoes-heading"
-				class="text-2xl font-bold tracking-[-0.015em] text-[var(--cre-text-brand)] sm:text-3xl"
+				class="text-2xl font-bold text-[var(--cre-text-brand)] sm:text-3xl"
 			>
 				Echoes — One Photo, One Story
 			</h2>

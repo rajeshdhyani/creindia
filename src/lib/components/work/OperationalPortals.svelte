@@ -17,28 +17,28 @@
 	}
 
 	const portalMetadata: Record<string, PortalMeta> = {
-		'https://superadmin.creindia.org/login': {
+		'https://superadmin.CREIndia.org/login': {
 			description:
 				'Full system governance, cross-organisation oversight, and platform-level administration for authorised leads.',
 			ctaLabel: 'Open Superadmin Portal',
 			badgeLabel: 'Governance',
 			badgeVariant: 'neutral'
 		},
-		'https://creadmin.creindia.org/login': {
+		'https://creadmin.CREIndia.org/login': {
 			description:
 				'Manage CRE India organisational field operations, district campaigns, survey tracks, and staff access.',
-			ctaLabel: 'Open CreIndia Admin',
+			ctaLabel: 'Open CREIndia Admin',
 			badgeLabel: 'Operations',
 			badgeVariant: 'success'
 		},
-		'https://orgadmin.creindia.org/login': {
+		'https://orgadmin.CREIndia.org/login': {
 			description:
 				'Administer partner organisation settings, local field team accounts, and assigned survey zones.',
 			ctaLabel: 'Open Org Admin',
 			badgeLabel: 'Partner Access',
 			badgeVariant: 'info'
 		},
-		'https://dataanalysis.creindia.org/login': {
+		'https://dataanalysis.CREIndia.org/login': {
 			description:
 				'Import KML/KMZ survey tracks, validate sightings, merge five-day capture histories, and review epidemiological reports.',
 			ctaLabel: 'Open Data Analysis',
@@ -77,13 +77,13 @@
 		<Badge variant="info">External Operational Systems</Badge>
 		<h2
 			id={headingId}
-			class="text-3xl font-bold tracking-tight text-[var(--cre-text-brand)] md:text-4xl"
+			class="text-3xl font-bold text-[var(--cre-text-brand)] md:text-4xl"
 		>
 			Operational Digital Portals
 		</h2>
 		<p class="text-base leading-relaxed text-[var(--cre-text-secondary)] md:text-lg">
 			Authorised field teams, partner organisations, and data analysts sign in through dedicated
-			external applications hosted on <code class="font-mono text-sm">*.creindia.org</code>
+			external applications hosted on <code class="font-mono text-sm">*.CREIndia.org</code>
 			subdomains. These operational systems run separately from this public information site.
 		</p>
 	</div>
@@ -145,7 +145,7 @@
 			<p class="max-w-[var(--cre-measure)] text-base leading-relaxed text-[var(--cre-text-secondary)]">
 				Citizens, dog-bite survivors, and clinicians can scan a registered free-roaming dog’s QR
 				tag using the external verification scanner at
-				<code class="font-mono text-sm">qr.scan.creindia.org</code> to inspect verified health
+				<code class="font-mono text-sm">qr.scan.CREIndia.org</code> to inspect verified health
 				records without signing in.
 			</p>
 			<ul class="space-y-2 text-sm text-[var(--cre-text-secondary)]">

@@ -45,24 +45,28 @@
 	<link rel="canonical" href={data.seo.canonical} />
 </svelte:head>
 
-<Section ground="navy" ariaLabelledby="about-hero-heading" padded={false} class="py-14 md:py-20">
+<Section ground="mist" ariaLabelledby="about-hero-heading" padded={false} class="py-14 md:py-20">
 	<div class="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
 		<div class="min-w-0 lg:col-span-7" data-enter>
-			<p class="text-xs font-bold uppercase tracking-[0.12em] text-[#DBE9F8] sm:text-sm">
+			<p class="text-xs font-bold uppercase tracking-[0.12em] text-[var(--cre-text-brand)] sm:text-sm">
 				{SITE_INFO.legalName} · Section 8 Non-Profit
 			</p>
 			<h1
 				id="about-hero-heading"
-				class="mt-4 text-3xl font-bold leading-[1.1] tracking-[-0.025em] text-white sm:text-5xl"
+				class="mt-4 text-3xl font-bold leading-[1.1] text-[var(--cre-text-brand)] sm:text-5xl"
 			>
 				{ORGANIZATION.promise}
 			</h1>
-			<p class="mt-5 max-w-[60ch] text-base leading-relaxed text-[#EFF5FC] sm:text-lg">
+			<p class="mt-5 max-w-[60ch] text-base leading-relaxed text-[var(--cre-text-secondary)] sm:text-lg">
 				CRE India ({ORGANIZATION.acronymExpansion}) is a public-health and One Health organisation
 				built around {ORGANIZATION.oneHealthDefinition}. We partner with governments, researchers,
 				veterinarians, and communities to prevent dog-mediated rabies and strengthen local health
 				systems across India.
 			</p>
+			<div class="mt-8 flex flex-wrap gap-3">
+				<Button href="#principles-and-approach" variant="secondary">Values &amp; Practice</Button>
+				<Button href="#team" variant="secondary">People Behind the Work</Button>
+			</div>
 		</div>
 
 		<div class="min-w-0 lg:col-span-5">
@@ -86,7 +90,7 @@
 			</p>
 			<h2
 				id="who-we-are-heading"
-				class="mt-3 text-3xl font-bold leading-[1.15] tracking-tight text-[var(--cre-text-primary)] md:text-4xl"
+				class="mt-3 text-3xl font-bold leading-[1.15] text-[var(--cre-text-primary)] md:text-4xl"
 			>
 				Connecting rigorous research with practical community action.
 			</h2>
@@ -137,7 +141,7 @@
 			</p>
 			<h2
 				id="drives-us-heading"
-				class="mt-3 text-3xl font-bold leading-[1.15] tracking-tight text-[var(--cre-text-primary)] md:text-4xl"
+				class="mt-3 text-3xl font-bold leading-[1.15] text-[var(--cre-text-primary)] md:text-4xl"
 			>
 				What Drives Us
 			</h2>
@@ -173,7 +177,7 @@
 		<div class="max-w-3xl">
 			<h2
 				id="our-approach-heading"
-				class="text-3xl font-bold leading-[1.15] tracking-tight text-[var(--cre-text-primary)] md:text-4xl"
+				class="text-3xl font-bold leading-[1.15] text-[var(--cre-text-primary)] md:text-4xl"
 			>
 				Our Approach
 			</h2>
@@ -279,7 +283,7 @@
 		</p>
 		<h2
 			id="credentials-heading"
-			class="mt-3 text-3xl font-bold leading-[1.15] tracking-tight text-[var(--cre-text-primary)] md:text-4xl"
+			class="mt-3 text-3xl font-bold leading-[1.15] text-[var(--cre-text-primary)] md:text-4xl"
 		>
 			Backed by peer-reviewed fellowships and global research consortia.
 		</h2>
@@ -393,7 +397,7 @@
 			Section 8 Non-Profit Transparency
 		</h3>
 		<p class="mt-3 max-w-[70ch] text-sm leading-relaxed text-[var(--cre-text-secondary)] sm:text-base">
-			JH CreIndia Foundation is a registered Section 8 non-profit organisation in India. Eligible
+			JH CREIndia Foundation is a registered Section 8 non-profit organisation in India. Eligible
 			donations qualify for tax-exemption documentation; contact
 			<a href={SITE_INFO.emailHref} class="cre-link font-semibold text-[var(--cre-text-link)]">
 				{SITE_INFO.email}
@@ -440,7 +444,7 @@
 		</p>
 		<h2
 			id="team-heading"
-			class="mt-3 text-3xl font-bold leading-[1.15] tracking-tight text-[var(--cre-text-primary)] md:text-4xl"
+			class="mt-3 text-3xl font-bold leading-[1.15] text-[var(--cre-text-primary)] md:text-4xl"
 		>
 			Leadership, Advisory Board, Core Team &amp; Alumni
 		</h2>
@@ -461,7 +465,7 @@
 			</p>
 			<h2
 				id="work-with-us-heading"
-				class="mt-3 text-3xl font-bold leading-[1.15] tracking-tight text-[var(--cre-text-primary)] md:text-4xl"
+				class="mt-3 text-3xl font-bold leading-[1.15] text-[var(--cre-text-primary)] md:text-4xl"
 			>
 				Join our effort to prevent rabies and strengthen One Health systems.
 			</h2>

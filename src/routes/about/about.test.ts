@@ -24,12 +24,12 @@ describe('/about route & TeamDirectory', () => {
 	it('renders unique SEO metadata, single h1, rewritten MoSCoW narrative, credentials, Section 8 transparency, and Work With Us CTAs', () => {
 		const { container } = render(AboutPage, { data: getPageData() });
 
-		expect(document.title).toBe('About Us — CRE India | JH CreIndia Foundation');
+		expect(document.title).toBe('About Us — CRE India | JH CREIndia Foundation');
 		expect(document.head.querySelector('meta[name="description"]')?.getAttribute('content')).toContain(
-			'JH CreIndia Foundation'
+			'JH CREIndia Foundation'
 		);
 		expect(document.head.querySelector('meta[property="og:title"]')?.getAttribute('content')).toBe(
-			'About Us — CRE India | JH CreIndia Foundation'
+			'About Us — CRE India | JH CREIndia Foundation'
 		);
 		expect(
 			document.head.querySelector('meta[property="og:description"]')?.getAttribute('content')
@@ -41,7 +41,7 @@ describe('/about route & TeamDirectory', () => {
 			'/media/banner/2.jpeg'
 		);
 		expect(document.head.querySelector('link[rel="canonical"]')?.getAttribute('href')).toBe(
-			'https://creindia.org/about'
+			'https://CREIndia.org/about'
 		);
 
 		const h1s = screen.getAllByRole('heading', { level: 1 });
@@ -53,6 +53,14 @@ describe('/about route & TeamDirectory', () => {
 		expect(bodyText).toContain('Collaborate for Rabies Eradication India');
 
 		expect(screen.getByText('Who We Are')).toBeInTheDocument();
+		expect(screen.getByRole('link', { name: 'Values & Practice' })).toHaveAttribute(
+			'href',
+			'#principles-and-approach'
+		);
+		expect(screen.getByRole('link', { name: 'People Behind the Work' })).toHaveAttribute(
+			'href',
+			'#team'
+		);
 		expect(screen.getByRole('heading', { name: 'Mission' })).toBeInTheDocument();
 		expect(screen.getByRole('heading', { name: 'Vision' })).toBeInTheDocument();
 		expect(screen.getByRole('heading', { name: 'What Drives Us' })).toBeInTheDocument();
@@ -102,10 +110,10 @@ describe('/about route & TeamDirectory', () => {
 
 		// Transparency contact metadata
 		expect(bodyText).toContain('IIT Guwahati, Guwahati, Assam, India');
-		const emailLinks = screen.getAllByRole('link', { name: 'info@creindia.org' });
+		const emailLinks = screen.getAllByRole('link', { name: 'info@CREIndia.org' });
 		expect(emailLinks.length).toBeGreaterThanOrEqual(1);
 		for (const link of emailLinks) {
-			expect(link).toHaveAttribute('href', 'mailto:info@creindia.org');
+			expect(link).toHaveAttribute('href', 'mailto:info@CREIndia.org');
 		}
 		expect(screen.getByRole('link', { name: '(+91) 9181936406' })).toHaveAttribute(
 			'href',
@@ -252,7 +260,7 @@ describe('/about route & TeamDirectory', () => {
 			within(hridiCard).getByRole('button', { name: /View full profile/i })
 		);
 		const dialog = screen.getByRole('dialog');
-		expect(dialog.textContent ?? '').not.toContain('parimala@creindia.org');
+		expect(dialog.textContent ?? '').not.toContain('parimala@CREIndia.org');
 		await fireEvent.keyDown(window, { key: 'Escape' });
 
 		// Anti-slop & semantic DOM invariants
@@ -290,7 +298,7 @@ describe('/about route & TeamDirectory', () => {
 				bio: 'Bio text.',
 				highlights: ['Editor of Views & Voices Issue 01'],
 				photoUrl: '/media/people/Team/No Photo.jpeg',
-				email: 'parimala@creindia.org',
+				email: 'parimala@CREIndia.org',
 				isCurrent: true
 			},
 			{
@@ -314,6 +322,6 @@ describe('/about route & TeamDirectory', () => {
 			screen.getByRole('button', { name: 'View full profile of Hridinayana (Hridi) Dutta' })
 		);
 		const dialog = screen.getByRole('dialog');
-		expect(dialog.textContent ?? '').not.toContain('parimala@creindia.org');
+		expect(dialog.textContent ?? '').not.toContain('parimala@CREIndia.org');
 	});
 });

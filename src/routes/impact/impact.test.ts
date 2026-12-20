@@ -17,7 +17,7 @@ describe('/impact (+page.svelte)', () => {
 		expect(document.title).toBe('Impact & Evidence — Verified One Health Outputs | CRE India');
 
 		const canonical = document.head.querySelector('link[rel="canonical"]');
-		expect(canonical).toHaveAttribute('href', 'https://creindia.org/impact');
+		expect(canonical).toHaveAttribute('href', 'https://CREIndia.org/impact');
 
 		const description = document.head.querySelector('meta[name="description"]');
 		expect(description?.getAttribute('content')).toContain('1,325');

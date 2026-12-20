@@ -129,40 +129,40 @@
 </script>
 
 <svelte:head>
-	<title>Donate to JH CreIndia Foundation — CreIndia</title>
+	<title>Donate to JH CREIndia Foundation — CREIndia</title>
 	<meta
 		name="description"
-		content="Support dog-mediated rabies elimination and One Health fieldwork in India via JH CreIndia Foundation's official UPI handle creindia@sbi and request formal donor receipt acknowledgement."
+		content="Support dog-mediated rabies elimination and One Health fieldwork in India via JH CREIndia Foundation's official UPI handle CREIndia@sbi and request formal donor receipt acknowledgement."
 	/>
-	<meta property="og:title" content="Donate to JH CreIndia Foundation — CreIndia" />
+	<meta property="og:title" content="Donate to JH CREIndia Foundation — CREIndia" />
 	<meta
 		property="og:description"
-		content="Direct UPI giving (creindia@sbi), Section 8 disclosure, verified field priorities, CSR partnership brief, and tax-exemption receipt acknowledgement requests."
+		content="Direct UPI giving (CREIndia@sbi), Section 8 disclosure, verified field priorities, CSR partnership brief, and tax-exemption receipt acknowledgement requests."
 	/>
 	<meta property="og:type" content="website" />
-	<meta property="og:url" content="https://creindia.org/donate" />
-	<link rel="canonical" href="https://creindia.org/donate" />
+	<meta property="og:url" content="https://CREIndia.org/donate" />
+	<link rel="canonical" href="https://CREIndia.org/donate" />
 </svelte:head>
 
-<Section ground="navy" ariaLabelledby="donate-hero-heading" padded={false} class="py-14 md:py-20">
+<Section ground="mist" ariaLabelledby="donate-hero-heading" padded={false} class="py-14 md:py-20">
 	<div class="max-w-3xl" data-enter>
-		<p class="text-xs font-bold uppercase tracking-[0.12em] text-[#DBE9F8] sm:text-sm">
+		<p class="text-xs font-bold uppercase tracking-[0.12em] text-[var(--cre-text-brand)] sm:text-sm">
 			{SITE_INFO.legalName} · Section 8 Non-Profit
 		</p>
 		<h1
 			id="donate-hero-heading"
-			class="mt-4 text-3xl font-bold leading-[1.1] tracking-[-0.025em] text-white sm:text-5xl"
+			class="mt-4 text-3xl font-bold leading-[1.1] text-[var(--cre-text-brand)] sm:text-5xl"
 		>
 			Support rabies elimination and One Health in India
 		</h1>
-		<p class="mt-5 max-w-[65ch] text-base leading-relaxed text-[#EFF5FC] sm:text-lg">
+		<p class="mt-5 max-w-[65ch] text-base leading-relaxed text-[var(--cre-text-secondary)] sm:text-lg">
 			{SECTION_8_DISCLOSURE}
 		</p>
 		<div class="mt-8 flex flex-wrap gap-3">
 			<Button href="#upi-giving" variant="accent" size="md">Scan UPI QR to donate</Button>
 			<a
 				href="/get-involved#partner"
-				class="cre-btn inline-flex min-h-[var(--cre-touch-min)] items-center justify-center gap-2 rounded-[var(--cre-radius-md)] border-[1.5px] border-white/80 bg-transparent px-5 py-2.5 text-base font-bold leading-[1.2] text-white no-underline hover:bg-white/10"
+				class="cre-btn inline-flex min-h-[var(--cre-touch-min)] items-center justify-center gap-2 rounded-[var(--cre-radius-md)] border-[1.5px] border-[var(--cre-border-strong)] bg-white px-5 py-2.5 text-base font-bold leading-[1.2] text-[var(--cre-text-brand)] no-underline hover:bg-[var(--cre-bg-muted)]"
 			>
 				Explore CSR partnerships
 			</a>
@@ -179,7 +179,7 @@
 				</p>
 				<h2
 					id="upi-giving-heading"
-					class="text-2xl font-bold leading-tight tracking-tight text-[var(--cre-text-primary)] sm:text-3xl"
+					class="text-2xl font-bold leading-tight text-[var(--cre-text-primary)] sm:text-3xl"
 				>
 					Give directly to {UPI_DETAILS.accountName}
 				</h2>
@@ -212,7 +212,7 @@
 			<p
 				class="rounded-[var(--cre-radius-md)] border border-[var(--cre-border-subtle)] bg-[var(--cre-bg-subtle)] p-4 text-sm leading-relaxed text-[var(--cre-text-secondary)]"
 			>
-				JH CreIndia Foundation never asks for UPI PINs, card details, or passwords on this website.
+				JH CREIndia Foundation never asks for UPI PINs, card details, or passwords on this website.
 				After completing your transfer,
 				<a
 					href="#receipt-request"
@@ -228,7 +228,7 @@
 				Where Contributions Go
 			</p>
 			<h2
-				class="mt-2 text-2xl font-bold leading-tight tracking-tight text-[var(--cre-text-primary)] sm:text-3xl"
+				class="mt-2 text-2xl font-bold leading-tight text-[var(--cre-text-primary)] sm:text-3xl"
 			>
 				Practical public-health priorities anchored to field records
 			</h2>
@@ -273,7 +273,7 @@
 			</p>
 			<h2
 				id="csr-brief-heading"
-				class="mt-2 text-2xl font-bold leading-tight tracking-tight text-[var(--cre-text-primary)] sm:text-3xl"
+				class="mt-2 text-2xl font-bold leading-tight text-[var(--cre-text-primary)] sm:text-3xl"
 			>
 				{CSR_PARTNERSHIP_BRIEF.heading}
 			</h2>
@@ -309,7 +309,7 @@
 				>
 					{SITE_INFO.email}
 				</a>
-				to request JH CreIndia Foundation compliance records directly.
+				to request JH CREIndia Foundation compliance records directly.
 			</p>
 		</div>
 	</div>
@@ -322,7 +322,7 @@
 		</p>
 		<h2
 			id="receipt-request-heading"
-			class="mt-2 text-2xl font-bold leading-tight tracking-tight text-[var(--cre-text-primary)] sm:text-3xl"
+			class="mt-2 text-2xl font-bold leading-tight text-[var(--cre-text-primary)] sm:text-3xl"
 		>
 			Request a tax-exemption receipt
 		</h2>

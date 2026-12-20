@@ -5,40 +5,40 @@
 </script>
 
 <svelte:head>
-	<title>Privacy, Data Ethics &amp; Donor Transparency — CreIndia</title>
+	<title>Privacy, Data Ethics &amp; Donor Transparency — CREIndia</title>
 	<meta
 		name="description"
-		content="Plain-English Privacy, Data Ethics & Donor Transparency Policy for JH CreIndia Foundation covering website enquiries, UPI donor privacy, and One Health field research ethics."
+		content="Plain-English Privacy, Data Ethics & Donor Transparency Policy for JH CREIndia Foundation covering website enquiries, UPI donor privacy, and One Health field research ethics."
 	/>
 	<meta
 		property="og:title"
-		content="Privacy, Data Ethics &amp; Donor Transparency — CreIndia"
+		content="Privacy, Data Ethics &amp; Donor Transparency — CREIndia"
 	/>
 	<meta
 		property="og:description"
-		content="How JH CreIndia Foundation collects, safeguards, and handles enquiry data, UPI donation acknowledgements, and One Health field records."
+		content="How JH CREIndia Foundation collects, safeguards, and handles enquiry data, UPI donation acknowledgements, and One Health field records."
 	/>
 	<meta property="og:type" content="website" />
-	<meta property="og:url" content="https://creindia.org/privacy" />
-	<link rel="canonical" href="https://creindia.org/privacy" />
+	<meta property="og:url" content="https://CREIndia.org/privacy" />
+	<link rel="canonical" href="https://CREIndia.org/privacy" />
 </svelte:head>
 
-<Section ground="navy" ariaLabelledby="privacy-hero-heading" padded={false} class="py-14 md:py-20">
+<Section ground="mist" ariaLabelledby="privacy-hero-heading" padded={false} class="py-14 md:py-20">
 	<div class="max-w-3xl" data-enter>
-		<p class="text-xs font-bold uppercase tracking-[0.12em] text-[#DBE9F8] sm:text-sm">
+		<p class="text-xs font-bold uppercase tracking-[0.12em] text-[var(--cre-text-brand)] sm:text-sm">
 			{SITE_INFO.legalName} · Section 8 Non-Profit
 		</p>
 		<h1
 			id="privacy-hero-heading"
-			class="mt-4 text-3xl font-bold leading-[1.1] tracking-[-0.025em] text-white sm:text-5xl"
+			class="mt-4 text-3xl font-bold leading-[1.1] text-[var(--cre-text-brand)] sm:text-5xl"
 		>
 			Privacy, data ethics and donor transparency
 		</h1>
-		<p class="mt-5 max-w-[62ch] text-base leading-relaxed text-[#EFF5FC] sm:text-lg">
+		<p class="mt-5 max-w-[62ch] text-base leading-relaxed text-[var(--cre-text-secondary)] sm:text-lg">
 			How <strong>{SITE_INFO.legalName}</strong> handles website enquiries, donor acknowledgements,
 			and One Health field research data with openness and respect.
 		</p>
-		<p class="mt-4 text-sm font-semibold text-[#DBE9F8]">
+		<p class="mt-4 text-sm font-semibold text-[var(--cre-text-secondary)]">
 			Effective date: {PRIVACY_EFFECTIVE_DATE}
 		</p>
 	</div>
@@ -126,7 +126,7 @@
 		</div>
 
 		<div class="flex flex-wrap gap-3">
-			<Button href="/contact" variant="primary">Contact CreIndia</Button>
+			<Button href="/contact" variant="primary">Contact CREIndia</Button>
 			<Button href="/donate" variant="accent">Donate to the mission</Button>
 		</div>
 	</div>

@@ -23,7 +23,7 @@
 		</p>
 		<h2
 			id="programmes-heading"
-			class="mt-3 text-3xl leading-[1.15] font-bold tracking-[-0.02em] text-[var(--cre-text-brand)] sm:text-4xl"
+			class="mt-3 text-3xl leading-[1.15] font-bold text-[var(--cre-text-brand)] sm:text-4xl"
 		>
 			Six connected programmes under one health mandate.
 		</h2>

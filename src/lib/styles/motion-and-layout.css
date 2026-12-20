@@ -31,6 +31,15 @@
 		-webkit-font-smoothing: antialiased;
 	}
 
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6 {
+		text-wrap: pretty;
+	}
+
 	:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
 		outline: 2px solid var(--cre-saffron-500);
 		outline-offset: 2px;

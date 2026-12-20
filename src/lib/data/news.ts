@@ -107,7 +107,7 @@ export const NEWS_EVENTS: readonly NewsEvent[] = [
 		categoryLabel: 'Tech Conclave',
 		headline: 'OCTAVATE — NEST Cluster Tech Conclave at IIT Guwahati',
 		summary:
-			'The JH CreIndia Foundation team showcased One Health field technology, digital monitoring workflows, and district research outcomes at OCTAVATE at IIT Guwahati.',
+			'The JH CREIndia Foundation team showcased One Health field technology, digital monitoring workflows, and district research outcomes at OCTAVATE at IIT Guwahati.',
 		location: 'IIT Guwahati, Assam',
 		imageUrl: '/media/latest News/OCTAVATE.jpeg',
 		imageAlt: 'CRE India team at the OCTAVATE NEST Cluster Tech Conclave at IIT Guwahati'
@@ -120,7 +120,7 @@ export const NEWS_EVENTS: readonly NewsEvent[] = [
 		categoryLabel: 'State Partnership',
 		headline: 'Meghalaya Rabies Elimination Partnership & ₹1 Lakh Contribution',
 		summary:
-			'JH CreIndia Foundation partnered with Meghalaya to strengthen state rabies-elimination efforts and contributed Rs. 1,00,000 toward field capacity and programme support.',
+			'JH CREIndia Foundation partnered with Meghalaya to strengthen state rabies-elimination efforts and contributed Rs. 1,00,000 toward field capacity and programme support.',
 		location: 'Meghalaya',
 		imageUrl:
 			'/media/gallery/inaugural ceremony in Meghalaya/2f640886-c074-4b20-9386-9d7f89568922.jpeg',
@@ -241,7 +241,7 @@ export const NEWS_EVENTS: readonly NewsEvent[] = [
 			'Signed by Dr. Harish Kumar Tiwari and Dr. Probodh Borah (Director of Research, Veterinary, AAU) to advance joint rabies and AMR research and support postgraduate scholars up to ₹1,00,000.',
 		location: 'Khanapara, Guwahati, Assam',
 		imageUrl: '/media/latest News/5 June 2025.jpeg',
-		imageAlt: 'Signing of the MoU between JH CreIndia Foundation and Assam Agricultural University'
+		imageAlt: 'Signing of the MoU between JH CREIndia Foundation and Assam Agricultural University'
 	},
 	{
 		id: 'biihr-global-alt-panel-2025',
@@ -383,7 +383,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
 		],
 		imageUrl: '/media/latest News/1st Newsletter 15 Aug 2025.png',
 		imageAlt: 'Cover of Views & Voices Issue 01 newsletter, August 2025',
-		documentUrl: '/docs/Newsletter/CreIndia_Newsletter_15 Aug 2025.pdf',
+		documentUrl: '/docs/Newsletter/CREIndia_Newsletter_15 Aug 2025.pdf',
 		ctaLabel: 'Download Issue 01 PDF'
 	},
 	{
@@ -401,7 +401,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
 		],
 		imageUrl: '/media/latest News/April 2026.png',
 		imageAlt: 'Cover of Views & Voices Issue 02 newsletter, April 2026',
-		documentUrl: '/docs/Newsletter/Newsletter CreIndia_April-2026.pdf',
+		documentUrl: '/docs/Newsletter/Newsletter CREIndia_April-2026.pdf',
 		ctaLabel: 'Download Issue 02 PDF'
 	},
 	{

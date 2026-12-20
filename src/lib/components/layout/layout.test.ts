@@ -6,7 +6,7 @@ const mockState = vi.hoisted(() => ({ pathname: '/' }));
 vi.mock('$app/state', () => ({
 	page: {
 		get url() {
-			return new URL(`https://creindia.org${mockState.pathname}`);
+			return new URL(`https://CREIndia.org${mockState.pathname}`);
 		}
 	}
 }));
@@ -28,19 +28,23 @@ describe('Header', () => {
 		document.body.style.overflow = '';
 	});
 
-	it('uses the green 400 token for the header bottom border', () => {
+	it('uses the light neutral token for the header bottom border', () => {
 		const { container } = render(Header);
 
-		expect(container.querySelector('header')).toHaveClass('border-[var(--cre-green-400)]');
+		expect(container.querySelector('header')).toHaveClass(
+			'border-[var(--cre-border-subtle)]',
+			'bg-white'
+		);
 	});
 
 	it('renders the v2.0 horizontal logo on a white plate with descriptive alt text', () => {
 		render(Header);
 
-		const logo = screen.getByRole('img', { name: /CreIndia — Public Health and One Health/i });
-		expect(logo).toHaveAttribute('src', '/brand/logos/creindia-logo-horizontal.svg');
+		const logo = screen.getByRole('img', { name: /CREIndia — Public Health and One Health/i });
+		expect(logo).toHaveAttribute('src', '/brand/logos/CREIndia-logo-horizontal.svg');
 		expect(logo.getAttribute('alt')?.trim().length).toBeGreaterThan(0);
 		expect(logo.closest('a')).toHaveClass('bg-white');
+		expect(logo).toHaveClass('h-[3.75rem]', 'min-w-[210px]');
 	});
 
 	it('renders Home and Contact Us with the primary IA links in the desktop header', () => {
@@ -171,11 +175,11 @@ describe('Footer', () => {
 	it('renders v2.0 dark-surface symbol and Section 8 / tax-exemption disclosures', () => {
 		const { container } = render(Footer);
 
-		const symbol = screen.getByRole('img', { name: 'CreIndia symbol' });
-		expect(symbol).toHaveAttribute('src', '/brand/logos/creindia-logo-symbol-on-blue.svg');
+		const symbol = screen.getByRole('img', { name: 'CREIndia symbol' });
+		expect(symbol).toHaveAttribute('src', '/brand/logos/CREIndia-logo-symbol-on-blue.svg');
 
 		const text = container.textContent ?? '';
-		expect(text).toContain('JH CreIndia Foundation');
+		expect(text).toContain('JH CREIndia Foundation');
 		expect(text).toContain('Section 8');
 		expect(text).toMatch(/tax exemption/i);
 	});
@@ -189,18 +193,18 @@ describe('Footer', () => {
 		expect(phoneLink).toHaveAttribute('href', 'tel:+919181936406');
 		expect(container.innerHTML).not.toContain('7738088699');
 
-		const emailLink = screen.getByRole('link', { name: 'info@creindia.org' });
-		expect(emailLink).toHaveAttribute('href', 'mailto:info@creindia.org');
+		const emailLink = screen.getByRole('link', { name: 'info@CREIndia.org' });
+		expect(emailLink).toHaveAttribute('href', 'mailto:info@CREIndia.org');
 	});
 
-	it('links all 4 operational creindia.org portals safely in a new tab', () => {
+	it('links all 4 operational CREIndia.org portals safely in a new tab', () => {
 		const { container } = render(Footer);
 
 		const expectedPortals = [
-			'https://superadmin.creindia.org/login',
-			'https://creadmin.creindia.org/login',
-			'https://orgadmin.creindia.org/login',
-			'https://dataanalysis.creindia.org/login'
+			'https://superadmin.CREIndia.org/login',
+			'https://creadmin.CREIndia.org/login',
+			'https://orgadmin.CREIndia.org/login',
+			'https://dataanalysis.CREIndia.org/login'
 		];
 
 		for (const url of expectedPortals) {

@@ -57,23 +57,23 @@
 		content="Six One Health programmes, verified district case studies, GPS/QR dog enumeration methodology, and operational field portals."
 	/>
 	<meta property="og:type" content="website" />
-	<meta property="og:url" content="https://creindia.org/work" />
+	<meta property="og:url" content="https://CREIndia.org/work" />
 	<meta
 		property="og:image"
-		content="https://creindia.org/media/Find%20Us/Udalguri%20District%2C%20Assam/1.jpeg"
+		content="https://CREIndia.org/media/Find%20Us/Udalguri%20District%2C%20Assam/1.jpeg"
 	/>
-	<link rel="canonical" href="https://creindia.org/work" />
+	<link rel="canonical" href="https://CREIndia.org/work" />
 </svelte:head>
 
 <Section ground="navy" ariaLabelledby="work-page-heading" class={entered ? 'm-enter m-enter-done' : 'm-enter'}>
 	<div class="grid grid-cols-1 items-start gap-10 lg:grid-cols-12" data-enter>
 		<div class="space-y-6 lg:col-span-7">
 			<p class="text-xs font-bold tracking-widest text-[var(--cre-saffron-300)] uppercase">
-				JH CreIndia Foundation · One Health Implementation
+				JH CREIndia Foundation · One Health Implementation
 			</p>
 			<h1
 				id="work-page-heading"
-				class="text-4xl font-bold tracking-tight text-white md:text-5xl"
+				class="text-4xl font-bold text-white md:text-5xl"
 			>
 				Our Work
 			</h1>
@@ -135,7 +135,7 @@
 			<Badge variant="info">Six Core Focus Areas</Badge>
 			<h2
 				id="programmes-heading"
-				class="text-3xl font-bold tracking-tight text-[var(--cre-text-brand)] md:text-4xl"
+				class="text-3xl font-bold text-[var(--cre-text-brand)] md:text-4xl"
 			>
 				One Health Programmes
 			</h2>
@@ -215,7 +215,7 @@
 				<Badge variant="success">4 Indian States · 6 Field Sites</Badge>
 				<h2
 					id="field-sites-heading"
-					class="text-3xl font-bold tracking-tight text-[var(--cre-text-brand)] md:text-4xl"
+					class="text-3xl font-bold text-[var(--cre-text-brand)] md:text-4xl"
 				>
 					Field Implementation Sites
 				</h2>
@@ -339,7 +339,7 @@
 		<div class="max-w-[var(--cre-measure)] space-y-3">
 			<h2
 				id="work-cta-heading"
-				class="text-3xl font-bold tracking-tight text-[var(--cre-text-brand)]"
+				class="text-3xl font-bold text-[var(--cre-text-brand)]"
 			>
 				Explore the evidence or fund frontline field work
 			</h2>

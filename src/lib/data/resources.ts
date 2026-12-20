@@ -87,7 +87,7 @@ export const NEWSLETTERS: readonly NewsletterIssue[] = [
 		],
 		thumbnailUrl: '/media/latest News/1st Newsletter 15 Aug 2025.png',
 		thumbnailAlt: 'Cover page of CRE India Views & Voices Newsletter Issue 01, dated 15 August 2025',
-		pdfUrl: '/docs/Newsletter/CreIndia_Newsletter_15 Aug 2025.pdf',
+		pdfUrl: '/docs/Newsletter/CREIndia_Newsletter_15 Aug 2025.pdf',
 		ctaLabel: 'Download Issue 01 PDF'
 	},
 	{
@@ -106,7 +106,7 @@ export const NEWSLETTERS: readonly NewsletterIssue[] = [
 		],
 		thumbnailUrl: '/media/latest News/April 2026.png',
 		thumbnailAlt: 'Cover page of CRE India Views & Voices Newsletter Issue 02, dated April 2026',
-		pdfUrl: '/docs/Newsletter/Newsletter CreIndia_April-2026.pdf',
+		pdfUrl: '/docs/Newsletter/Newsletter CREIndia_April-2026.pdf',
 		ctaLabel: 'Download Issue 02 PDF'
 	},
 	{
@@ -144,7 +144,7 @@ export const NEWSLETTERS: readonly NewsletterIssue[] = [
 		],
 		thumbnailUrl: '/media/latest News/4 newsletter.png',
 		thumbnailAlt: 'Cover page of CRE India Views & Voices Newsletter Issue 04, dated September 2026',
-		pdfUrl: '/docs/Newsletter/Creindia newsletter sept.pdf',
+		pdfUrl: '/docs/Newsletter/CREIndia newsletter sept.pdf',
 		ctaLabel: 'Download Issue 04 PDF'
 	}
 ];
@@ -861,7 +861,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 ];
 
 export const IEC_REQUEST_NOTE =
-	'Downloadable IEC posters and flyers are currently available in English, Assamese, and Bodo (63 assets). CRE India regional One Health messaging spans 8 languages (English, Assamese, Bodo, Bengali, Marathi, Tamil, Telugu, and Sanskrit). Write to info@creindia.org to request custom language adaptations for your district or school.';
+	'Downloadable IEC posters and flyers are currently available in English, Assamese, and Bodo (63 assets). CRE India regional One Health messaging spans 8 languages (English, Assamese, Bodo, Bengali, Marathi, Tamil, Telugu, and Sanskrit). Write to info@CREIndia.org to request custom language adaptations for your district or school.';
 
 export const OUTREACH_LANGUAGE_NOTES: OutreachLanguageNotes = {
 	downloadableLanguages: IEC_LANGUAGES,
@@ -878,6 +878,6 @@ export const OUTREACH_LANGUAGE_NOTES: OutreachLanguageNotes = {
 		'Sanskrit'
 	],
 	totalOutreachLanguageCount: 8,
-	requestEmail: 'info@creindia.org',
+	requestEmail: 'info@CREIndia.org',
 	requestNote: IEC_REQUEST_NOTE
 };

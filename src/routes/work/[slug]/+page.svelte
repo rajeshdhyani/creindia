@@ -24,7 +24,7 @@
 	const useContainFit = $derived(
 		data.item.slug === 'community-education-iec' || data.item.slug === 'panchkula'
 	);
-	const ogImageUrl = $derived(`https://creindia.org${encodeURI(heroImageUrl)}`);
+	const ogImageUrl = $derived(`https://CREIndia.org${encodeURI(heroImageUrl)}`);
 </script>
 
 <svelte:head>
@@ -33,9 +33,9 @@
 	<meta property="og:title" content="{headingTitle} — Our Work | CRE India" />
 	<meta property="og:description" content={data.item.summary} />
 	<meta property="og:type" content="article" />
-	<meta property="og:url" content="https://creindia.org/work/{data.item.slug}" />
+	<meta property="og:url" content="https://CREIndia.org/work/{data.item.slug}" />
 	<meta property="og:image" content={ogImageUrl} />
-	<link rel="canonical" href="https://creindia.org/work/{data.item.slug}" />
+	<link rel="canonical" href="https://CREIndia.org/work/{data.item.slug}" />
 </svelte:head>
 
 <Section ground="navy" ariaLabelledby="detail-heading">
@@ -83,7 +83,7 @@
 
 				<h1
 					id="detail-heading"
-					class="text-3xl font-bold tracking-tight text-white md:text-4xl lg:text-5xl"
+					class="text-3xl font-bold text-white md:text-4xl lg:text-5xl"
 				>
 					{headingTitle}
 				</h1>
@@ -154,7 +154,7 @@
 			<div class="max-w-[var(--cre-measure)] space-y-2">
 				<h2
 					id="highlights-heading"
-					class="text-2xl font-bold tracking-tight text-[var(--cre-text-brand)] md:text-3xl"
+					class="text-2xl font-bold text-[var(--cre-text-brand)] md:text-3xl"
 				>
 					{data.kind === 'programme'
 						? 'Core Programme Activities'
@@ -187,7 +187,7 @@
 
 		{#if data.kind === 'fieldSite' && data.item.galleryImages.length > 0}
 			<div class="space-y-5">
-				<h2 class="text-2xl font-bold tracking-tight text-[var(--cre-text-brand)]">
+				<h2 class="text-2xl font-bold text-[var(--cre-text-brand)]">
 					Field Documentation Gallery
 				</h2>
 				<div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -242,7 +242,7 @@
 			<div class="space-y-6">
 				<h2
 					id="related-heading"
-					class="text-2xl font-bold tracking-tight text-[var(--cre-text-brand)] md:text-3xl"
+					class="text-2xl font-bold text-[var(--cre-text-brand)] md:text-3xl"
 				>
 					Where This Programme Operates
 				</h2>
@@ -288,7 +288,7 @@
 			<div class="space-y-6">
 				<h2
 					id="related-heading"
-					class="text-2xl font-bold tracking-tight text-[var(--cre-text-brand)] md:text-3xl"
+					class="text-2xl font-bold text-[var(--cre-text-brand)] md:text-3xl"
 				>
 					Programmes Active at This Site
 				</h2>
@@ -337,12 +337,12 @@
 		<div class="max-w-[var(--cre-measure)] space-y-2">
 			<h2
 				id="detail-cta-heading"
-				class="text-2xl font-bold tracking-tight text-[var(--cre-text-brand)] md:text-3xl"
+				class="text-2xl font-bold text-[var(--cre-text-brand)] md:text-3xl"
 			>
 				Support rabies elimination and One Health capacity in India
 			</h2>
 			<p class="text-base leading-relaxed text-[var(--cre-text-secondary)]">
-				Work with JH CreIndia Foundation on district partnerships, institutional grants, or direct
+				Work with JH CREIndia Foundation on district partnerships, institutional grants, or direct
 				community vaccination funding.
 			</p>
 		</div>

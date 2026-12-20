@@ -148,16 +148,16 @@
 	<title>Impact &amp; Evidence — Verified One Health Outputs | CRE India</title>
 	<meta
 		name="description"
-		content="Explore JH CreIndia Foundation's audited One Health field evidence: 1,325 vaccinated dogs with 100% GPS/QR tracking, 9,523 awareness participants, 51 peer-reviewed publications, and state-by-state programmes across 4 Indian states."
+		content="Explore JH CREIndia Foundation's audited One Health field evidence: 1,325 vaccinated dogs with 100% GPS/QR tracking, 9,523 awareness participants, 51 peer-reviewed publications, and state-by-state programmes across 4 Indian states."
 	/>
 	<meta property="og:title" content="Impact &amp; Evidence — Verified One Health Outputs | CRE India" />
 	<meta
 		property="og:description"
-		content="Verified rabies elimination, digital dog vaccination, community outreach, and peer-reviewed research outputs from JH CreIndia Foundation with source attribution and reporting dates."
+		content="Verified rabies elimination, digital dog vaccination, community outreach, and peer-reviewed research outputs from JH CREIndia Foundation with source attribution and reporting dates."
 	/>
 	<meta property="og:type" content="website" />
-	<meta property="og:url" content="https://creindia.org/impact" />
-	<link rel="canonical" href="https://creindia.org/impact" />
+	<meta property="og:url" content="https://CREIndia.org/impact" />
+	<link rel="canonical" href="https://CREIndia.org/impact" />
 </svelte:head>
 
 <Section ground="navy" id="impact-hero" ariaLabelledby="impact-heading">
@@ -167,7 +167,7 @@
 		</p>
 		<h1
 			id="impact-heading"
-			class="mt-3 max-w-3xl text-3xl leading-[1.1] font-bold tracking-[-0.025em] text-white sm:text-5xl"
+			class="mt-3 max-w-3xl text-3xl leading-[1.1] font-bold text-white sm:text-5xl"
 		>
 			Verified Impact &amp; Field Evidence
 		</h1>
@@ -215,7 +215,7 @@
 		</p>
 		<h2
 			id="outreach-capacity-heading"
-			class="mt-2 text-3xl leading-[1.15] font-bold tracking-[-0.02em] text-[var(--cre-text-brand)] sm:text-4xl"
+			class="mt-2 text-3xl leading-[1.15] font-bold text-[var(--cre-text-brand)] sm:text-4xl"
 		>
 			How 9,523 participants and frontline teams were reached
 		</h2>
@@ -305,7 +305,7 @@
 		</p>
 		<h2
 			id="state-footprint-heading"
-			class="mt-2 text-3xl leading-[1.15] font-bold tracking-[-0.02em] text-[var(--cre-text-brand)] sm:text-4xl"
+			class="mt-2 text-3xl leading-[1.15] font-bold text-[var(--cre-text-brand)] sm:text-4xl"
 		>
 			State-by-State Field Footprint
 		</h2>
@@ -328,7 +328,7 @@
 			</p>
 			<h2
 				id="proof-hierarchy-heading"
-				class="mt-2 text-3xl leading-[1.15] font-bold tracking-[-0.02em] text-[var(--cre-text-brand)] sm:text-4xl"
+				class="mt-2 text-3xl leading-[1.15] font-bold text-[var(--cre-text-brand)] sm:text-4xl"
 			>
 				Four-Tier Evidence Standard
 			</h2>
@@ -375,12 +375,12 @@
 			</p>
 			<h2
 				id="faqs-heading"
-				class="mt-2 text-3xl leading-[1.15] font-bold tracking-[-0.02em] text-[var(--cre-text-brand)] sm:text-4xl"
+				class="mt-2 text-3xl leading-[1.15] font-bold text-[var(--cre-text-brand)] sm:text-4xl"
 			>
 				Frequently Asked Questions
 			</h2>
 			<p class="mt-3 text-base leading-relaxed text-[var(--cre-text-secondary)]">
-				Straightforward answers about JH CreIndia Foundation’s mandate, field intervention design,
+				Straightforward answers about JH CREIndia Foundation’s mandate, field intervention design,
 				and institutional partnerships.
 			</p>
 		</div>
@@ -396,7 +396,7 @@
 		<div class="max-w-2xl">
 			<h2
 				id="impact-cta-heading"
-				class="text-3xl leading-[1.15] font-bold tracking-[-0.02em] text-[var(--cre-text-brand)] sm:text-4xl"
+				class="text-3xl leading-[1.15] font-bold text-[var(--cre-text-brand)] sm:text-4xl"
 			>
 				Put verified evidence to work
 			</h2>

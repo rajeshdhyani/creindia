@@ -16,25 +16,14 @@
 
 <section
 	aria-labelledby="hero-heading"
-	class="relative isolate flex min-h-[calc(100svh-4.45rem)] items-center overflow-hidden bg-[var(--cre-navy-950)] text-white"
+	class="bg-[var(--cre-bg-subtle)] text-[var(--cre-text-primary)]"
 >
-	<img
-		src={heroImageUrl}
-		alt={heroImageAlt}
-		fetchpriority="high"
-		decoding="async"
-		class="absolute inset-0 -z-20 h-full w-full object-cover object-[center_68%]"
-	/>
-
 	<div
-		aria-hidden="true"
-		class="absolute inset-0 -z-10 bg-[color-mix(in_srgb,var(--cre-navy-900)_46.75%,transparent)] lg:bg-[linear-gradient(90deg,color-mix(in_srgb,var(--cre-navy-900)_61.2%,transparent)_0%,color-mix(in_srgb,var(--cre-navy-900)_42.5%,transparent)_58%,color-mix(in_srgb,var(--cre-navy-900)_21.25%,transparent)_100%)]"
-	></div>
-
-	<div class="cre-container py-14 sm:py-16 md:py-20">
-		<div class="max-w-2xl" data-enter>
+		class="cre-container grid min-h-[calc(100svh-4.45rem)] grid-cols-1 items-center gap-10 py-12 sm:py-14 lg:grid-cols-12 lg:gap-12 lg:py-16"
+	>
+		<div class="max-w-2xl lg:col-span-7" data-enter>
 			<p
-				class="inline-flex items-center gap-2.5 text-xs font-semibold tracking-[0.12em] text-[#DBE9F8] uppercase sm:text-sm"
+				class="inline-flex items-center gap-2.5 text-xs font-semibold tracking-[0.12em] text-[var(--cre-text-brand)] uppercase sm:text-sm"
 			>
 				<span
 					aria-hidden="true"
@@ -45,18 +34,18 @@
 
 			<h1
 				id="hero-heading"
-				class="mt-4 text-3xl leading-[1.08] font-bold tracking-[-0.025em] text-white sm:text-5xl lg:text-[3.5rem]"
+				class="mt-4 text-3xl leading-[1.08] font-bold text-[var(--cre-text-brand)] sm:text-5xl lg:text-[3.5rem]"
 			>
-				Stopping rabies at the source — where animals, people, and ecosystems meet.
+				Stopping rabies at the source - where animals, people, and ecosystems meet.
 			</h1>
 
-			<p class="mt-5 max-w-[58ch] text-base leading-relaxed text-[#EFF5FC] sm:text-lg">
-				JH CreIndia Foundation turns One Health evidence — the connected health of people, animals,
-				and the environment — into vaccination, surveillance, and community action across India.
+			<p class="mt-5 max-w-[58ch] text-base leading-relaxed text-[var(--cre-text-secondary)] sm:text-lg">
+				CREIndia turns One Health evidence into the connected health of people, animals,
+				and the environment into vaccination, surveillance, and community action across India.
 			</p>
 
 			<p
-				class="mt-6 max-w-[56ch] border-l-2 border-[var(--cre-saffron-500)] pl-4 text-sm leading-relaxed font-medium text-[#DBE9F8] sm:text-base"
+				class="mt-6 max-w-[56ch] border-l-2 border-[var(--cre-saffron-600)] bg-[var(--cre-saffron-50)] py-3 pl-4 text-sm leading-relaxed font-medium text-[var(--cre-text-primary)] sm:text-base"
 			>
 				{primaryFact}
 			</p>
@@ -65,13 +54,22 @@
 				<Button href="/donate" variant="accent" size="lg">Donate to the mission</Button>
 				<Button
 					href="/get-involved#partner"
-					variant="ghost"
+					variant="secondary"
 					size="lg"
-					class="border-white/60! text-white! hover:bg-white/10!"
 				>
 					Partner with us
 				</Button>
 			</div>
+		</div>
+
+		<div class="lg:col-span-5">
+			<img
+				src={heroImageUrl}
+				alt={heroImageAlt}
+				fetchpriority="high"
+				decoding="async"
+				class="aspect-[4/3] w-full rounded-[var(--cre-radius-lg)] border border-[var(--cre-border-subtle)] object-cover object-[center_68%] shadow-[var(--cre-shadow-card)] lg:aspect-[4/5]"
+			/>
 		</div>
 	</div>
 </section>

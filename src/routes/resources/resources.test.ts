@@ -4,7 +4,7 @@ import type { PageData } from './$types';
 import { load } from './+page';
 import Page from './+page.svelte';
 
-function getPageData(urlStr = 'https://creindia.org/resources'): PageData {
+function getPageData(urlStr = 'https://CREIndia.org/resources'): PageData {
 	return load({ url: new URL(urlStr) } as Parameters<typeof load>[0]) as PageData;
 }
 
@@ -48,7 +48,7 @@ describe('/resources Knowledge & Publications Hub', () => {
 		expect(document.title).toContain('CRE India');
 
 		const canonical = document.head.querySelector('link[rel="canonical"]');
-		expect(canonical).toHaveAttribute('href', 'https://creindia.org/resources');
+		expect(canonical).toHaveAttribute('href', 'https://CREIndia.org/resources');
 
 		const headings = screen.getAllByRole('heading', { level: 1 });
 		expect(headings).toHaveLength(1);
@@ -212,13 +212,13 @@ describe('/resources Knowledge & Publications Hub', () => {
 		expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
 
 		const translationLink = panelScope.getByRole('link', { name: 'Request regional translation' });
-		expect(translationLink.getAttribute('href')).toMatch(/^mailto:info@creindia\.org/);
+		expect(translationLink.getAttribute('href')).toMatch(/^mailto:info@CREIndia\.org/);
 
 		assertNoAntiSlopArtifacts(container);
 	});
 
 	it('honors ?tab=iec and ?tab=reports deep links and ArrowRight keyboard switching', async () => {
-		const iecData = getPageData('https://creindia.org/resources?tab=iec');
+		const iecData = getPageData('https://CREIndia.org/resources?tab=iec');
 		expect(iecData.initialTab).toBe('iec');
 
 		const { unmount } = render(Page, { data: iecData });
@@ -227,7 +227,7 @@ describe('/resources Knowledge & Publications Hub', () => {
 		expect(screen.getAllByRole('button', { name: 'Preview asset' })).toHaveLength(63);
 		unmount();
 
-		const reportsData = getPageData('https://creindia.org/resources?tab=reports');
+		const reportsData = getPageData('https://CREIndia.org/resources?tab=reports');
 		expect(reportsData.initialTab).toBe('reports');
 		expect(reportsData.scrollTarget).toBe('reports');
 

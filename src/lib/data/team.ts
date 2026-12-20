@@ -74,7 +74,7 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
 		group: 'leadership',
 		role: 'Founder & Director',
 		specialty: 'Veterinary Epidemiologist & One Health Specialist',
-		bio: 'Veterinary epidemiologist and One Health specialist who served 16 years in the Indian Army Remount Veterinary Corps, retiring as Lieutenant Colonel. Leads JH CreIndia Foundation’s research, district vaccination programmes, and policy collaborations as a DBT Wellcome Trust India Alliance Intermediate Fellow at IIT Guwahati.',
+		bio: 'Veterinary epidemiologist and One Health specialist who served 16 years in the Indian Army Remount Veterinary Corps, retiring as Lieutenant Colonel. Leads JH CREIndia Foundation’s research, district vaccination programmes, and policy collaborations as a DBT Wellcome Trust India Alliance Intermediate Fellow at IIT Guwahati.',
 		highlights: [
 			'PhD, Murdoch University, Australia (International Postgraduate Research Fellowship)',
 			'MVSc, PAU Ludhiana (ICAR JRF); BVSc, Assam Agricultural University',
@@ -82,7 +82,7 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
 		],
 		photoUrl: '/media/people/Director/Harish.webp',
 		photoAlt: 'Portrait of Dr. Harish Kumar Tiwari, Founder and Director of CRE India',
-		email: 'harish@creindia.org',
+		email: 'harish@CREIndia.org',
 		isCurrent: true
 	},
 	{
@@ -118,7 +118,7 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
 		],
 		photoUrl: '/media/people/Team/Dr Parimala Mohanty.jpg',
 		photoAlt: 'Portrait of Dr. Parimala Mohanty, Senior Consultant at CRE India',
-		email: 'parimala@creindia.org',
+		email: 'parimala@CREIndia.org',
 		linkedinUrl: 'https://www.linkedin.com/in/parimala-mohanty-6b7b66151/',
 		isCurrent: true
 	},
@@ -257,7 +257,7 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
 	// 	],
 	// 	photoUrl: '/media/people/Team/Alakesh.jpg',
 	// 	photoAlt: 'Portrait of Alakesh Bezbaruah, IT Consultant at CRE India',
-	// 	email: 'alakesh@creindia.org',
+	// 	email: 'alakesh@CREIndia.org',
 	// 	linkedinUrl: 'https://www.linkedin.com/in/alakesh-bezbaruah/',
 	// 	twitterUrl: 'https://x.com/AlakeshBez',
 	// 	isCurrent: true
@@ -327,7 +327,7 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
 		],
 		photoUrl: '/media/people/Team/Barnali Chakraborty.jpeg',
 		photoAlt: 'Portrait of Barnali Chakraborty, Project Alumni of CRE India',
-		email: 'barnali@creindia.org',
+		email: 'barnali@CREIndia.org',
 		isCurrent: false
 	},
 	{
@@ -345,7 +345,7 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
 		],
 		photoUrl: '/media/people/Team/Achyut Pathak.png',
 		photoAlt: 'Portrait of Dr. Achyut Pathak, Project Alumni of CRE India',
-		email: 'achyut@creindia.org',
+		email: 'achyut@CREIndia.org',
 		isCurrent: false
 	},
 	{

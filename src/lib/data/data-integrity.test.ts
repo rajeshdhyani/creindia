@@ -185,7 +185,7 @@ describe('Metrics & Organization', () => {
 	});
 
 	it('has verified UPI details, valid coordinates, and zero invented CIN/12A/80G IDs', () => {
-		expect(ORGANIZATION.upi.id).toBe('creindia@sbi');
+		expect(ORGANIZATION.upi.id).toBe('CREIndia@sbi');
 		expect(Number.isFinite(ORGANIZATION.coordinates.lat)).toBe(true);
 		expect(Number.isFinite(ORGANIZATION.coordinates.lng)).toBe(true);
 		expect(ORGANIZATION.coordinates.lat).toBeGreaterThan(6);
@@ -282,7 +282,7 @@ describe('Resources, Team, News & FAQs', () => {
 		expect(hridi).toBeDefined();
 		expect(hridi?.photoUrl).toBeNull();
 		expect(hridi?.email).toBeUndefined();
-		expect(JSON.stringify(hridi)).not.toContain('parimala@creindia.org');
+		expect(JSON.stringify(hridi)).not.toContain('parimala@CREIndia.org');
 
 		const geetika = TEAM_MEMBERS.find((member) => member.name.includes('Geetika'));
 		expect(geetika).toBeDefined();

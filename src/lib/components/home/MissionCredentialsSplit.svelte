@@ -21,14 +21,14 @@
 			</p>
 			<h2
 				id="mission-heading"
-				class="mt-3 text-3xl leading-[1.15] font-bold tracking-[-0.02em] text-[var(--cre-text-brand)] sm:text-4xl"
+				class="mt-3 text-3xl leading-[1.15] font-bold text-[var(--cre-text-brand)] sm:text-4xl"
 			>
 				Science rooted in communities. Built to work in India.
 			</h2>
 
 			<p class="mt-5 max-w-[60ch] text-base leading-relaxed text-[var(--cre-text-secondary)]">
 				{ORGANIZATION.mission} Operating as <strong>{ORGANIZATION.legalName}</strong>, a registered
-				Section 8 non-profit organisation, CreIndia bridges academic research, district veterinary
+				Section 8 non-profit organisation, CREIndia bridges academic research, district veterinary
 				and health departments, and local communities to stop preventable harm early.
 			</p>
 

@@ -69,20 +69,22 @@
 </script>
 
 <header
-	class="sticky top-0 z-[var(--cre-z-sticky)] border-b-[3px] border-[var(--cre-green-400)] bg-[var(--cre-header-blue-800)] text-white"
+	class="sticky top-0 z-[var(--cre-z-sticky)] border-b border-[var(--cre-border-subtle)] bg-white text-[var(--cre-text-primary)]"
 >
-	<div class="cre-container flex min-h-[4.25rem] items-center justify-between gap-2 sm:gap-3">
+	<div
+		class="cre-container flex min-h-[4.25rem] items-center justify-between gap-2 sm:gap-3 max-[400px]:gap-1"
+	>
 		<a
 			href="/"
 			aria-label="{SITE_INFO.name} home"
-			class="inline-flex min-h-[var(--cre-touch-min)] shrink-0 items-center rounded-[var(--cre-radius-md)] bg-white px-2.5 py-1 transition-opacity hover:opacity-95"
+			class="inline-flex min-h-[var(--cre-touch-min)] shrink-0 items-center rounded-[var(--cre-radius-md)] bg-white px-2.5 py-1 transition-opacity hover:opacity-95 max-[400px]:px-1"
 		>
 			<img
-				src="/brand/logos/creindia-logo-horizontal.svg"
+				src="/brand/logos/CREIndia-logo-horizontal.svg"
 				alt="{SITE_INFO.name} — Public Health and One Health"
 				width="144"
 				height="41"
-				class="block h-10 w-auto min-w-[140px]"
+				class="block h-[3.75rem] w-auto min-w-[210px] max-[380px]:h-10 max-[380px]:min-w-[140px]"
 			/>
 		</a>
 
@@ -92,7 +94,7 @@
 				<a
 					href={item.href}
 					aria-current={active ? 'page' : undefined}
-					class="nav-link relative inline-flex min-h-[var(--cre-touch-min)] items-center whitespace-nowrap rounded-[var(--cre-radius-md)] px-3 text-sm font-semibold text-white no-underline transition-colors hover:bg-white/10"
+					class="nav-link relative inline-flex min-h-[var(--cre-touch-min)] items-center whitespace-nowrap rounded-[var(--cre-radius-md)] px-3 text-sm font-semibold text-[var(--cre-text-primary)] no-underline transition-colors hover:bg-[var(--cre-bg-muted)]"
 					class:nav-link--active={active}
 				>
 					{item.label}
@@ -100,8 +102,12 @@
 			{/each}
 		</nav>
 
-		<div class="flex shrink-0 items-center gap-2">
-			<Button href={DONATE_CTA.href} variant="accent" class="shrink-0 whitespace-nowrap">
+		<div class="flex shrink-0 items-center gap-2 max-[400px]:gap-1">
+			<Button
+				href={DONATE_CTA.href}
+				variant="accent"
+				class="shrink-0 whitespace-nowrap max-[400px]:px-3 max-[400px]:text-sm"
+			>
 				{DONATE_CTA.label}
 			</Button>
 
@@ -112,7 +118,7 @@
 				aria-controls="mobile-nav-drawer"
 				aria-label={drawerOpen ? 'Close navigation menu' : 'Open navigation menu'}
 				onclick={drawerOpen ? closeDrawer : openDrawer}
-				class="cre-btn inline-flex min-h-[var(--cre-touch-min)] min-w-[var(--cre-touch-min)] shrink-0 cursor-pointer items-center justify-center rounded-[var(--cre-radius-md)] border border-white/25 bg-transparent text-white hover:bg-white/14 lg:hidden"
+				class="cre-btn inline-flex min-h-[var(--cre-touch-min)] min-w-[var(--cre-touch-min)] shrink-0 cursor-pointer items-center justify-center rounded-[var(--cre-radius-md)] border border-[var(--cre-border-default)] bg-white text-[var(--cre-text-brand)] hover:bg-[var(--cre-bg-muted)] lg:hidden"
 			>
 				<svg
 					xmlns="http://www.w3.org/2000/svg"
@@ -146,16 +152,16 @@
 			role="dialog"
 			aria-modal="true"
 			aria-label="Site navigation"
-			class="ml-auto flex h-full w-[min(100%,22rem)] flex-col overflow-y-auto bg-[var(--cre-navy-900)] p-6 text-white shadow-[var(--cre-shadow-lg)]"
+			class="ml-auto flex h-full w-[min(100%,22rem)] flex-col overflow-y-auto bg-white p-6 text-[var(--cre-text-primary)] shadow-[var(--cre-shadow-lg)]"
 		>
-			<div class="flex items-center justify-between border-b border-white/15 pb-4">
+			<div 			class="flex items-center justify-between border-b border-[var(--cre-border-subtle)] pb-4">
 				<a
 					href="/"
 					onclick={closeDrawer}
-					class="inline-flex min-h-[var(--cre-touch-min)] items-center gap-2.5 text-lg font-bold text-white no-underline"
+					class="inline-flex min-h-[var(--cre-touch-min)] items-center gap-2.5 text-lg font-bold text-[var(--cre-text-brand)] no-underline"
 				>
 					<img
-						src="/brand/logos/creindia-logo-symbol-on-blue.svg"
+						src="/brand/logos/CREIndia-logo-symbol.svg"
 						alt=""
 						width="32"
 						height="32"
@@ -169,7 +175,7 @@
 					type="button"
 					aria-label="Close navigation menu"
 					onclick={closeDrawer}
-					class="cre-btn inline-flex min-h-[var(--cre-touch-min)] min-w-[var(--cre-touch-min)] shrink-0 cursor-pointer items-center justify-center rounded-[var(--cre-radius-md)] border border-white/25 bg-transparent text-white hover:bg-white/14"
+					class="cre-btn inline-flex min-h-[var(--cre-touch-min)] min-w-[var(--cre-touch-min)] shrink-0 cursor-pointer items-center justify-center rounded-[var(--cre-radius-md)] border border-[var(--cre-border-default)] bg-white text-[var(--cre-text-brand)] hover:bg-[var(--cre-bg-muted)]"
 				>
 					<svg
 						xmlns="http://www.w3.org/2000/svg"
@@ -196,9 +202,9 @@
 						href={item.href}
 						aria-current={active ? 'page' : undefined}
 						onclick={closeDrawer}
-						class="flex min-h-[var(--cre-touch-min)] items-center rounded-[var(--cre-radius-md)] border-l-[3px] px-3 text-base font-semibold no-underline transition-colors hover:bg-white/10 hover:text-white {active
-							? 'border-[var(--cre-saffron-500)] bg-white/12 text-white'
-							: 'border-transparent text-[var(--cre-navy-100)]'}"
+						class="flex min-h-[var(--cre-touch-min)] items-center rounded-[var(--cre-radius-md)] border-l-[3px] px-3 text-base font-semibold no-underline transition-colors hover:bg-[var(--cre-bg-muted)] {active
+							? 'border-[var(--cre-saffron-600)] bg-[var(--cre-navy-50)] text-[var(--cre-text-brand)]'
+							: 'border-transparent text-[var(--cre-text-secondary)]'}"
 					>
 						{item.label}
 					</a>
@@ -241,6 +247,6 @@
 	}
 
 	.nav-link--active {
-		background-color: rgb(255 255 255 / 12%);
+		background-color: var(--cre-bg-muted);
 	}
 </style>

@@ -69,18 +69,18 @@ export interface PrivacySection {
 }
 
 export const UPI_DETAILS: UpiDetailsConfig = {
-	accountName: 'JH CreIndia Foundation',
-	upiId: 'creindia@sbi',
-	qrImage: '/media/official/QR_Creindia.png',
-	qrAlt: 'Official JH CreIndia Foundation UPI QR code for creindia@sbi',
-	upiBannerImage: '/media/official/Creindia_upi_id.png',
-	upiBannerAlt: 'JH CreIndia Foundation official UPI handle creindia@sbi',
-	receiptEmail: 'info@creindia.org'
+	accountName: 'JH CREIndia Foundation',
+	upiId: 'CREIndia@sbi',
+	qrImage: '/media/official/QR_CREIndia.png',
+	qrAlt: 'Official JH CREIndia Foundation UPI QR code for CREIndia@sbi',
+	upiBannerImage: '/media/official/CREIndia_upi_id.png',
+	upiBannerAlt: 'JH CREIndia Foundation official UPI handle CREIndia@sbi',
+	receiptEmail: 'info@CREIndia.org'
 } as const;
 
 export const CONTACT_EXTENDED: ContactExtendedConfig = {
 	addressLine: 'Indian Institute of Technology Guwahati (IIT Guwahati), Guwahati, Assam, India',
-	email: 'info@creindia.org',
+	email: 'info@CREIndia.org',
 	phoneDisplay: '(+91) 9181936406',
 	phoneHref: 'tel:+919181936406',
 	whatsappDisplay: '(+91) 9181936406',
@@ -93,7 +93,7 @@ export const CONTACT_EXTENDED: ContactExtendedConfig = {
 } as const;
 
 export const SECTION_8_DISCLOSURE =
-	'JH CreIndia Foundation is a registered Section 8 non-profit organisation in India hosted within the IIT Guwahati public-health ecosystem. Eligible donations qualify for tax-exemption documentation under applicable Indian law. Donors and institutional partners may request formal receipts and statutory certificates by emailing info@creindia.org or submitting the receipt acknowledgement form.' as const;
+	'JH CREIndia Foundation is a registered Section 8 non-profit organisation in India hosted within the IIT Guwahati public-health ecosystem. Eligible donations qualify for tax-exemption documentation under applicable Indian law. Donors and institutional partners may request formal receipts and statutory certificates by emailing info@CREIndia.org or submitting the receipt acknowledgement form.' as const;
 
 export const DONATION_IMPACT_AREAS: readonly DonationImpactArea[] = [
 	{
@@ -129,7 +129,7 @@ export const DONATION_IMPACT_AREAS: readonly DonationImpactArea[] = [
 export const CSR_PARTNERSHIP_BRIEF: CsrPartnershipBrief = {
 	heading: 'Institutional & CSR Partnership Brief',
 	summary:
-		'JH CreIndia Foundation partners with CSR foundations, state health and veterinary departments, academic institutions, and civil-society organisations to deliver accountable One Health — the connected health of people, animals, and the environment — programmes across India.',
+		'JH CREIndia Foundation partners with CSR foundations, state health and veterinary departments, academic institutions, and civil-society organisations to deliver accountable One Health — the connected health of people, animals, and the environment — programmes across India.',
 	credentials: [
 		{
 			label: 'Section 8 legal structure',
@@ -242,8 +242,8 @@ export const PRIVACY_SECTIONS: readonly PrivacySection[] = [
 		id: 'who-we-are',
 		title: 'Who We Are & Scope',
 		paragraphs: [
-			'This Privacy and Data Ethics Policy applies to the public website operated by JH CreIndia Foundation (CRE India — Collaborate for Rabies Eradication India), a registered Section 8 non-profit organisation in India hosted within the Indian Institute of Technology Guwahati (IIT Guwahati) public-health ecosystem.',
-			'We collect only the information necessary to respond to enquiries, coordinate volunteering and institutional partnerships, send requested updates, and prepare donor acknowledgement records. For any question about this policy, email info@creindia.org.'
+			'This Privacy and Data Ethics Policy applies to the public website operated by JH CREIndia Foundation (CRE India — Collaborate for Rabies Eradication India), a registered Section 8 non-profit organisation in India hosted within the Indian Institute of Technology Guwahati (IIT Guwahati) public-health ecosystem.',
+			'We collect only the information necessary to respond to enquiries, coordinate volunteering and institutional partnerships, send requested updates, and prepare donor acknowledgement records. For any question about this policy, email info@CREIndia.org.'
 		]
 	},
 	{
@@ -264,7 +264,7 @@ export const PRIVACY_SECTIONS: readonly PrivacySection[] = [
 		id: 'donor-privacy-and-upi',
 		title: 'Donor Transparency, UPI Payments & Tax-Receipt Data',
 		paragraphs: [
-			'All UPI contributions made to creindia@sbi take place directly inside your own UPI or banking application. This website never asks for, transmits, or stores debit or credit card numbers, CVVs, netbanking passwords, or UPI PINs.',
+			'All UPI contributions made to CREIndia@sbi take place directly inside your own UPI or banking application. This website never asks for, transmits, or stores debit or credit card numbers, CVVs, netbanking passwords, or UPI PINs.',
 			'When you voluntarily provide a Permanent Account Number (PAN) to prepare eligible tax-exemption receipts under Indian law, it is formatted for verification only, masked in confirmation displays (for example XXXXX1234X), and never written to application logs.'
 		]
 	},
@@ -272,7 +272,7 @@ export const PRIVACY_SECTIONS: readonly PrivacySection[] = [
 		id: 'research-and-field-ethics',
 		title: 'Field Research, Community Photography & One Health Data Ethics',
 		paragraphs: [
-			'JH CreIndia Foundation operates under formal research ethics and humane public-health standards aligned with One Health — the connected health of people, animals, and the environment.',
+			'JH CREIndia Foundation operates under formal research ethics and humane public-health standards aligned with One Health — the connected health of people, animals, and the environment.',
 			'Human participant studies, interviews, and community stories published on this website are collected with informed consent and respect for community dignity. GPS coordinates and QR dog profiles in our digital surveillance records track vaccinated free-roaming dogs and public vaccination sites — never the private movements of individual citizens.'
 		]
 	},
@@ -285,7 +285,7 @@ export const PRIVACY_SECTIONS: readonly PrivacySection[] = [
 		bullets: [
 			'Google Maps embed on the Contact page displaying the IIT Guwahati campus location.',
 			'External academic publishers and DOI repositories linked from peer-reviewed publications on the Resources page.',
-			'Operational field portals hosted on *.creindia.org subdomains (superadmin, creadmin, orgadmin, and dataanalysis), which are governed by role-based authentication and separate operational access controls.'
+			'Operational field portals hosted on *.CREIndia.org subdomains (superadmin, creadmin, orgadmin, and dataanalysis), which are governed by role-based authentication and separate operational access controls.'
 		]
 	},
 	{
@@ -293,7 +293,7 @@ export const PRIVACY_SECTIONS: readonly PrivacySection[] = [
 		title: 'Data Retention & Your Rights',
 		paragraphs: [
 			'We retain enquiry, volunteering, and newsletter records only for as long as needed to fulfil the stated communication purpose or comply with legal accounting obligations applicable to Section 8 non-profit organisations in India.',
-			'You may request access to, correction of, or deletion of your personal contact details, or opt out of newsletter updates at any time, by emailing info@creindia.org from the address associated with your submission.'
+			'You may request access to, correction of, or deletion of your personal contact details, or opt out of newsletter updates at any time, by emailing info@CREIndia.org from the address associated with your submission.'
 		]
 	},
 	{
@@ -301,7 +301,7 @@ export const PRIVACY_SECTIONS: readonly PrivacySection[] = [
 		title: 'Policy Updates & Grievance Contact',
 		paragraphs: [
 			'We review this policy periodically as our field programmes and digital tools evolve. Any material update will be reflected on this page alongside the revised effective date above.',
-			'Privacy enquiries, data requests, and grievances may be directed to JH CreIndia Foundation, Indian Institute of Technology Guwahati (IIT Guwahati), Guwahati, Assam, India — email info@creindia.org or telephone (+91) 9181936406.'
+			'Privacy enquiries, data requests, and grievances may be directed to JH CREIndia Foundation, Indian Institute of Technology Guwahati (IIT Guwahati), Guwahati, Assam, India — email info@CREIndia.org or telephone (+91) 9181936406.'
 		]
 	}
 ] as const;

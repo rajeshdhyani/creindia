@@ -20,7 +20,7 @@
 		name: data.organization.legalName,
 		alternateName: data.organization.name,
 		url: `https://${SITE_INFO.domain}`,
-		logo: `https://${SITE_INFO.domain}/brand/logos/creindia-logo-primary.svg`,
+		logo: `https://${SITE_INFO.domain}/brand/logos/CREIndia-logo-primary.svg`,
 		description: data.organization.mission,
 		email: SITE_INFO.email,
 		telephone: SITE_INFO.phoneHref.replace(/^tel:/, ''),
@@ -43,19 +43,19 @@
 </script>
 
 <svelte:head>
-	<title>CreIndia — Stopping rabies at the source | JH CreIndia Foundation</title>
+	<title>CREIndia — Stopping rabies at the source | JH CREIndia Foundation</title>
 	<meta
 		name="description"
-		content="JH CreIndia Foundation is a Section 8 public-health and One Health organisation working to eliminate dog-mediated rabies across India through vaccination, surveillance, research, and community outreach."
+		content="JH CREIndia Foundation is a Section 8 public-health and One Health organisation working to eliminate dog-mediated rabies across India through vaccination, surveillance, research, and community outreach."
 	/>
-	<meta property="og:title" content="CreIndia — Stopping rabies at the source" />
+	<meta property="og:title" content="CREIndia — Stopping rabies at the source" />
 	<meta
 		property="og:description"
 		content="Verified One Health rabies elimination, free-roaming dog vaccination, field research, and community programmes across 4 Indian states."
 	/>
 	<meta property="og:type" content="website" />
-	<meta property="og:url" content="https://creindia.org/" />
-	<link rel="canonical" href="https://creindia.org/" />
+	<meta property="og:url" content="https://CREIndia.org/" />
+	<link rel="canonical" href="https://CREIndia.org/" />
 	{@html jsonLdScript}
 </svelte:head>
 

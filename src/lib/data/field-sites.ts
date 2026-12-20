@@ -219,16 +219,16 @@ export const FIELD_SITES: readonly FieldSite[] = [
 		isCoreChapter: false,
 		headlineStat: '4th digital survey location · ₹1,00,000 contribution',
 		summary:
-			'Expansion of CRE India digital dog-enumeration and QR surveillance to Shillong, backed by a state-level rabies elimination partnership and a ₹1,00,000 financial contribution from JH CreIndia Foundation (July 2026).',
+			'Expansion of CRE India digital dog-enumeration and QR surveillance to Shillong, backed by a state-level rabies elimination partnership and a ₹1,00,000 financial contribution from JH CREIndia Foundation (July 2026).',
 		highlights: [
 			'Active as the fourth digital survey location in CRE India field databases alongside Udalguri, Hattigarh Tea Estate, and IIT Guwahati',
 			'Formal state-level partnership launched to strengthen rabies elimination capacity across Meghalaya',
-			'Includes a ₹1,00,000 contribution by JH CreIndia Foundation toward state rabies elimination efforts'
+			'Includes a ₹1,00,000 contribution by JH CREIndia Foundation toward state rabies elimination efforts'
 		],
 		heroImageUrl:
 			'/media/gallery/inaugural ceremony in Meghalaya/2f640886-c074-4b20-9386-9d7f89568922.jpeg',
 		heroImageAlt:
-			'Inaugural ceremony marking JH CreIndia Foundation partnership for rabies elimination in Meghalaya',
+			'Inaugural ceremony marking JH CREIndia Foundation partnership for rabies elimination in Meghalaya',
 		galleryImages: [
 			{
 				url: '/media/gallery/inaugural ceremony in Meghalaya/d74c99c1-ce8a-44bf-87ff-b9a06fa1ea74.jpeg',
@@ -318,10 +318,10 @@ export const ENUMERATION_PLATFORM: EnumerationPlatform = {
 		'AI-assisted image and geolocation deduplication'
 	],
 	dogIdExample: 'ASUD02A15',
-	qrScannerUrl: 'https://qr.scan.creindia.org/',
+	qrScannerUrl: 'https://qr.scan.CREIndia.org/',
 	dataAnalysisPortalUrl:
 		PORTAL_LINKS.find((portal) => portal.href.includes('dataanalysis'))?.href ??
-		'https://dataanalysis.creindia.org/login',
+		'https://dataanalysis.CREIndia.org/login',
 	operationalPortals: PORTAL_LINKS,
 	capabilities: [
 		'Offline sighting capture with automatic server sync when connectivity returns',

@@ -40,7 +40,7 @@ describe('Button', () => {
 	it('renders an anchor with safe rel when href and target="_blank" are set', () => {
 		render(Button, {
 			props: {
-				href: 'https://creindia.org',
+				href: 'https://CREIndia.org',
 				target: '_blank',
 				children: textSnippet('Visit CRE India')
 			}
@@ -48,7 +48,7 @@ describe('Button', () => {
 
 		const link = screen.getByRole('link', { name: 'Visit CRE India' });
 		expect(link.tagName).toBe('A');
-		expect(link).toHaveAttribute('href', 'https://creindia.org');
+		expect(link).toHaveAttribute('href', 'https://CREIndia.org');
 		expect(link).toHaveAttribute('rel', 'noopener noreferrer');
 	});
 
@@ -158,7 +158,7 @@ describe('Design token and motion CSS integrity', () => {
 	it('preserves required v2.0 tokens, dark theme, Tailwind @theme inline, and motion rules', () => {
 		const rootDir = (globalThis as unknown as { process: { cwd: () => string } }).process.cwd();
 		const tokensCss = readFileSync(
-			resolve(rootDir, 'src/lib/styles/creindia-design-tokens.css'),
+			resolve(rootDir, 'src/lib/styles/CREIndia-design-tokens.css'),
 			'utf8'
 		) as string;
 		const motionCss = readFileSync(
@@ -168,13 +168,17 @@ describe('Design token and motion CSS integrity', () => {
 		const appCss = readFileSync(resolve(rootDir, 'src/app.css'), 'utf8') as string;
 
 		const requiredTokens = [
+			'@font-face',
+			'--cre-font-sans: "Prata"',
+			'url("/brand/fonts/prata-regular.woff2")',
 			'#06356f',
 			'#0b4a93',
 			'#087a38',
 			'#f58220',
 			'#0e7490',
 			'#f7f1e6',
-			'#eef5f1',
+			'#f5f7fa',
+			'#dce3eb',
 			'[data-theme="dark"]',
 			'--cre-container-max: 75rem',
 			'--cre-touch-min: 2.75rem'
@@ -184,7 +188,13 @@ describe('Design token and motion CSS integrity', () => {
 			expect(tokensCss.toLowerCase()).toContain(snippet.toLowerCase());
 		}
 
-		for (const snippet of ['prefers-reduced-motion: reduce', '100svh', '1.025', '-2px']) {
+		for (const snippet of [
+			'prefers-reduced-motion: reduce',
+			'100svh',
+			'1.025',
+			'-2px',
+			'text-wrap: pretty'
+		]) {
 			expect(motionCss).toContain(snippet);
 		}
 

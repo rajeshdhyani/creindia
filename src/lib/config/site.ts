@@ -15,17 +15,17 @@ export interface SocialLinkItem extends ExternalLinkItem {
 }
 
 export const SITE_INFO = {
-	name: 'CreIndia',
-	legalName: 'JH CreIndia Foundation',
+	name: 'CREIndia',
+	legalName: 'JH CREIndia Foundation',
 	descriptor: 'A public-health and One Health organisation.',
 	address: 'IIT Guwahati, Guwahati, Assam, India',
 	phoneDisplay: '(+91) 9181936406',
 	phoneHref: 'tel:+919181936406',
-	email: 'info@creindia.org',
-	emailHref: 'mailto:info@creindia.org',
-	// email: 'creindia.org@gmail.com',
-	// emailHref: 'mailto:creindia.org@gmail.com',
-	domain: 'creindia.org',
+	email: 'info@CREIndia.org',
+	emailHref: 'mailto:info@CREIndia.org',
+	// email: 'CREIndia.org@gmail.com',
+	// emailHref: 'mailto:CREIndia.org@gmail.com',
+	domain: 'CREIndia.org',
 	copyrightYear: 2026
 } as const;
 
@@ -50,32 +50,32 @@ export const DONATE_CTA: NavItem = {
 } as const;
 
 export const PORTAL_LINKS: readonly ExternalLinkItem[] = [
-	{ label: 'Superadmin Portal', href: 'https://superadmin.creindia.org/login' },
-	{ label: 'CreIndia Admin', href: 'https://creadmin.creindia.org/login' },
-	{ label: 'Organisation Admin', href: 'https://orgadmin.creindia.org/login' },
-	{ label: 'Data Analysis Portal', href: 'https://dataanalysis.creindia.org/login' }
+	{ label: 'Superadmin Portal', href: 'https://superadmin.CREIndia.org/login' },
+	{ label: 'CREIndia Admin', href: 'https://creadmin.CREIndia.org/login' },
+	{ label: 'Organisation Admin', href: 'https://orgadmin.CREIndia.org/login' },
+	{ label: 'Data Analysis Portal', href: 'https://dataanalysis.CREIndia.org/login' }
 ] as const;
 
 export const SOCIAL_LINKS: readonly SocialLinkItem[] = [
 	{
 		id: 'facebook',
 		label: 'Facebook',
-		href: 'https://www.facebook.com/people/JH-CreIndia/61590331330020/'
+		href: 'https://www.facebook.com/people/JH-CREIndia/61590331330020/'
 	},
 	{
 		id: 'x',
 		label: 'X',
-		href: 'https://x.com/creindia28'
+		href: 'https://x.com/CREIndia28'
 	},
 	{
 		id: 'instagram',
 		label: 'Instagram',
-		href: 'https://www.instagram.com/creindia28/'
+		href: 'https://www.instagram.com/CREIndia28/'
 	},
 	{
 		id: 'linkedin',
 		label: 'LinkedIn',
-		href: 'https://www.linkedin.com/in/creindia-foundation-1507b628b/'
+		href: 'https://www.linkedin.com/in/CREIndia-foundation-1507b628b/'
 	}
 ] as const;
 

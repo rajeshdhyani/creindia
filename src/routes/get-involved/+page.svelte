@@ -247,33 +247,33 @@
 </script>
 
 <svelte:head>
-	<title>Get Involved — Volunteer, Partner &amp; Subscribe | CreIndia</title>
+	<title>Get Involved — Volunteer, Partner &amp; Subscribe | CREIndia</title>
 	<meta
 		name="description"
 		content="Volunteer or intern with CRE India, initiate institutional or CSR partnerships, sponsor community vaccination drives, and subscribe to Views & Voices."
 	/>
-	<meta property="og:title" content="Get Involved — Volunteer, Partner & Subscribe | CreIndia" />
+	<meta property="og:title" content="Get Involved — Volunteer, Partner & Subscribe | CREIndia" />
 	<meta
 		property="og:description"
-		content="Join JH CreIndia Foundation through field volunteering, research internships, government and CSR partnerships, vaccination drive sponsorship, or our quarterly newsletter."
+		content="Join JH CREIndia Foundation through field volunteering, research internships, government and CSR partnerships, vaccination drive sponsorship, or our quarterly newsletter."
 	/>
 	<meta property="og:type" content="website" />
-	<meta property="og:url" content="https://creindia.org/get-involved" />
-	<link rel="canonical" href="https://creindia.org/get-involved" />
+	<meta property="og:url" content="https://CREIndia.org/get-involved" />
+	<link rel="canonical" href="https://CREIndia.org/get-involved" />
 </svelte:head>
 
-<Section ground="navy" ariaLabelledby="get-involved-hero-heading" padded={false} class="py-14 md:py-20">
+<Section ground="mist" ariaLabelledby="get-involved-hero-heading" padded={false} class="py-14 md:py-20">
 	<div class="max-w-3xl" data-enter>
-		<p class="text-xs font-bold uppercase tracking-[0.12em] text-[#DBE9F8] sm:text-sm">
+		<p class="text-xs font-bold uppercase tracking-[0.12em] text-[var(--cre-text-brand)] sm:text-sm">
 			{SITE_INFO.legalName} · Pathways to Participate
 		</p>
 		<h1
 			id="get-involved-hero-heading"
-			class="mt-4 text-3xl font-bold leading-[1.1] tracking-[-0.025em] text-white sm:text-5xl"
+			class="mt-4 text-3xl font-bold leading-[1.1] text-[var(--cre-text-brand)] sm:text-5xl"
 		>
 			Work with us to stop rabies at the source
 		</h1>
-		<p class="mt-5 max-w-[65ch] text-base leading-relaxed text-[#EFF5FC] sm:text-lg">
+		<p class="mt-5 max-w-[65ch] text-base leading-relaxed text-[var(--cre-text-secondary)] sm:text-lg">
 			Whether you are a student seeking a field internship, a veterinarian supporting vaccination
 			camps, a CSR or government partner planning district coverage, or a reader following our
 			quarterly bulletin, choose the pathway below.
@@ -282,19 +282,19 @@
 		<nav aria-label="Get involved sections" class="mt-8 flex flex-wrap gap-3">
 			<a
 				href="#volunteer"
-				class="cre-btn inline-flex min-h-[var(--cre-touch-min)] items-center justify-center rounded-[var(--cre-radius-md)] border-[1.5px] border-white/80 bg-transparent px-4 py-2 text-sm font-bold text-white no-underline hover:bg-white/10"
+				class="cre-btn inline-flex min-h-[var(--cre-touch-min)] items-center justify-center rounded-[var(--cre-radius-md)] border-[1.5px] border-[var(--cre-border-strong)] bg-white px-4 py-2 text-sm font-bold text-[var(--cre-text-brand)] no-underline hover:bg-[var(--cre-bg-muted)]"
 			>
 				Volunteer or intern
 			</a>
 			<a
 				href="#partner"
-				class="cre-btn inline-flex min-h-[var(--cre-touch-min)] items-center justify-center rounded-[var(--cre-radius-md)] border-[1.5px] border-white/80 bg-transparent px-4 py-2 text-sm font-bold text-white no-underline hover:bg-white/10"
+				class="cre-btn inline-flex min-h-[var(--cre-touch-min)] items-center justify-center rounded-[var(--cre-radius-md)] border-[1.5px] border-[var(--cre-border-strong)] bg-white px-4 py-2 text-sm font-bold text-[var(--cre-text-brand)] no-underline hover:bg-[var(--cre-bg-muted)]"
 			>
 				Partner or CSR
 			</a>
 			<a
 				href="#sponsor"
-				class="cre-btn inline-flex min-h-[var(--cre-touch-min)] items-center justify-center rounded-[var(--cre-radius-md)] border-[1.5px] border-white/80 bg-transparent px-4 py-2 text-sm font-bold text-white no-underline hover:bg-white/10"
+				class="cre-btn inline-flex min-h-[var(--cre-touch-min)] items-center justify-center rounded-[var(--cre-radius-md)] border-[1.5px] border-[var(--cre-border-strong)] bg-white px-4 py-2 text-sm font-bold text-[var(--cre-text-brand)] no-underline hover:bg-[var(--cre-bg-muted)]"
 			>
 				Sponsor a drive
 			</a>
@@ -315,7 +315,7 @@
 		</p>
 		<h2
 			id="sponsor-heading"
-			class="mt-2 text-2xl font-bold leading-tight tracking-tight text-[var(--cre-text-primary)] sm:text-3xl"
+			class="mt-2 text-2xl font-bold leading-tight text-[var(--cre-text-primary)] sm:text-3xl"
 		>
 			Sponsor a vaccination drive, school workshop, or training cohort
 		</h2>
@@ -361,7 +361,7 @@
 			</p>
 			<h2
 				id="volunteer-heading"
-				class="mt-2 text-2xl font-bold leading-tight tracking-tight text-[var(--cre-text-primary)] sm:text-3xl"
+				class="mt-2 text-2xl font-bold leading-tight text-[var(--cre-text-primary)] sm:text-3xl"
 			>
 				Contribute in the field, clinic, or research desk
 			</h2>
@@ -632,7 +632,7 @@
 								class="mt-1 h-5 w-5 shrink-0 cursor-pointer accent-[var(--cre-navy-900)]"
 							/>
 							<span>
-								I consent to JH CreIndia Foundation reviewing these details to coordinate my
+								I consent to JH CREIndia Foundation reviewing these details to coordinate my
 								volunteer or internship enquiry, in line with the
 								<a
 									href="/privacy"
@@ -691,7 +691,7 @@
 			</p>
 			<h2
 				id="partner-heading"
-				class="mt-2 text-2xl font-bold leading-tight tracking-tight text-[var(--cre-text-primary)] sm:text-3xl"
+				class="mt-2 text-2xl font-bold leading-tight text-[var(--cre-text-primary)] sm:text-3xl"
 			>
 				{CSR_PARTNERSHIP_BRIEF.heading}
 			</h2>
@@ -964,7 +964,7 @@
 								class="mt-1 h-5 w-5 shrink-0 cursor-pointer accent-[var(--cre-navy-900)]"
 							/>
 							<span>
-								I consent to JH CreIndia Foundation contacting me regarding this partnership
+								I consent to JH CREIndia Foundation contacting me regarding this partnership
 								enquiry, in line with the
 								<a
 									href="/privacy"
@@ -1023,7 +1023,7 @@
 			</p>
 			<h2
 				id="newsletter-heading"
-				class="mt-3 text-2xl font-bold leading-tight tracking-tight text-white sm:text-3xl"
+				class="mt-3 text-2xl font-bold leading-tight text-white sm:text-3xl"
 			>
 				Subscribe to Views &amp; Voices
 			</h2>

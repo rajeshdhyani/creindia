@@ -126,7 +126,7 @@
 		<Badge variant="teal">Standard Operating Procedure</Badge>
 		<h2
 			id={headingId}
-			class="text-3xl font-bold tracking-tight text-[var(--cre-text-brand)] md:text-4xl"
+			class="text-3xl font-bold text-[var(--cre-text-brand)] md:text-4xl"
 		>
 			9-Step Free-Roaming Dog Enumeration Workflow
 		</h2>

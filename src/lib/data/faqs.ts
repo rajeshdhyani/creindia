@@ -12,7 +12,7 @@ export const FAQS: readonly FaqItem[] = [
 		id: 'what-is-cre-india',
 		question: 'What is CRE India and what does it stand for?',
 		answer:
-			'CRE India (Collaborate for Rabies Eradication India), legally registered as JH CreIndia Foundation (a Section 8 non-profit organisation), is a multidisciplinary public-health organisation dedicated to improving human, animal, and environmental health through collaborative research, field implementation, workforce training, and community engagement under the One Health framework.',
+			'CRE India (Collaborate for Rabies Eradication India), legally registered as JH CREIndia Foundation (a Section 8 non-profit organisation), is a multidisciplinary public-health organisation dedicated to improving human, animal, and environmental health through collaborative research, field implementation, workforce training, and community engagement under the One Health framework.',
 		category: 'identity'
 	},
 	{
@@ -40,7 +40,7 @@ export const FAQS: readonly FaqItem[] = [
 		id: 'collaborate-and-support',
 		question: 'How can researchers, students, institutions, or donors collaborate with and support CRE India?',
 		answer:
-			'We partner with state governments, municipal bodies, academic institutions, CSR programmes, NGOs, students, and field volunteers. Individual and institutional supporters can also contribute directly to JH CreIndia Foundation (a Section 8 non-profit eligible for tax exemption) via our Donate or Get Involved pages, or write to info@creindia.org.',
+			'We partner with state governments, municipal bodies, academic institutions, CSR programmes, NGOs, students, and field volunteers. Individual and institutional supporters can also contribute directly to JH CREIndia Foundation (a Section 8 non-profit eligible for tax exemption) via our Donate or Get Involved pages, or write to info@CREIndia.org.',
 		category: 'collaboration'
 	}
 ] as const;

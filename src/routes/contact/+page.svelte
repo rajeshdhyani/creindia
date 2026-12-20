@@ -63,33 +63,33 @@
 </script>
 
 <svelte:head>
-	<title>Contact CreIndia — IIT Guwahati | JH CreIndia Foundation</title>
+	<title>Contact CREIndia — IIT Guwahati | JH CREIndia Foundation</title>
 	<meta
 		name="description"
-		content="Contact JH CreIndia Foundation at IIT Guwahati for One Health research collaborations, district rabies elimination enquiries, media requests, and donor support."
+		content="Contact JH CREIndia Foundation at IIT Guwahati for One Health research collaborations, district rabies elimination enquiries, media requests, and donor support."
 	/>
-	<meta property="og:title" content="Contact CreIndia — IIT Guwahati | JH CreIndia Foundation" />
+	<meta property="og:title" content="Contact CREIndia — IIT Guwahati | JH CREIndia Foundation" />
 	<meta
 		property="og:description"
-		content="Reach JH CreIndia Foundation by email, telephone, WhatsApp, or validated enquiry form. Hosted within the IIT Guwahati public-health ecosystem."
+		content="Reach JH CREIndia Foundation by email, telephone, WhatsApp, or validated enquiry form. Hosted within the IIT Guwahati public-health ecosystem."
 	/>
 	<meta property="og:type" content="website" />
-	<meta property="og:url" content="https://creindia.org/contact" />
-	<link rel="canonical" href="https://creindia.org/contact" />
+	<meta property="og:url" content="https://CREIndia.org/contact" />
+	<link rel="canonical" href="https://CREIndia.org/contact" />
 </svelte:head>
 
-<Section ground="navy" ariaLabelledby="contact-hero-heading" padded={false} class="py-14 md:py-20">
+<Section ground="mist" ariaLabelledby="contact-hero-heading" padded={false} class="py-14 md:py-20">
 	<div class="max-w-3xl" data-enter>
-		<p class="text-xs font-bold uppercase tracking-[0.12em] text-[#DBE9F8] sm:text-sm">
+		<p class="text-xs font-bold uppercase tracking-[0.12em] text-[var(--cre-text-brand)] sm:text-sm">
 			{SITE_INFO.legalName} · Section 8 Non-Profit
 		</p>
 		<h1
 			id="contact-hero-heading"
-			class="mt-4 text-3xl font-bold leading-[1.1] tracking-[-0.025em] text-white sm:text-5xl"
+			class="mt-4 text-3xl font-bold leading-[1.1] text-[var(--cre-text-brand)] sm:text-5xl"
 		>
-			Contact CreIndia
+			Contact CREIndia
 		</h1>
-		<p class="mt-5 max-w-[62ch] text-base leading-relaxed text-[#EFF5FC] sm:text-lg">
+		<p class="mt-5 max-w-[62ch] text-base leading-relaxed text-[var(--cre-text-secondary)] sm:text-lg">
 			Reach our team at IIT Guwahati for One Health research collaborations, district rabies
 			elimination enquiries, media requests, and donor support. {CONTACT_EXTENDED.responseExpectation}
 		</p>
@@ -423,7 +423,7 @@
 
 						<div class="pt-2">
 							<Button type="submit" variant="primary" disabled={submitting}>
-								{submitting ? 'Sending message...' : 'Send message to CreIndia'}
+								{submitting ? 'Sending message...' : 'Send message to CREIndia'}
 							</Button>
 						</div>
 					</form>

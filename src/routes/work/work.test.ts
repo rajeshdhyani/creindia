@@ -57,7 +57,7 @@ describe('/work hub page', () => {
 		expect(document.title).toContain('Our Work');
 		expect(document.head.querySelector('link[rel="canonical"]')).toHaveAttribute(
 			'href',
-			'https://creindia.org/work'
+			'https://CREIndia.org/work'
 		);
 		expect(document.head.querySelector('meta[property="og:title"]')).toBeTruthy();
 
@@ -121,11 +121,11 @@ describe('/work hub page', () => {
 		expect(portalsSection).toBeTruthy();
 
 		const expectedExternalUrls = [
-			'https://superadmin.creindia.org/login',
-			'https://creadmin.creindia.org/login',
-			'https://orgadmin.creindia.org/login',
-			'https://dataanalysis.creindia.org/login',
-			'https://qr.scan.creindia.org/'
+			'https://superadmin.CREIndia.org/login',
+			'https://creadmin.CREIndia.org/login',
+			'https://orgadmin.CREIndia.org/login',
+			'https://dataanalysis.CREIndia.org/login',
+			'https://qr.scan.CREIndia.org/'
 		];
 
 		for (const url of expectedExternalUrls) {
@@ -212,7 +212,7 @@ describe('/work/[slug] load and detail page', () => {
 
 			expect(document.head.querySelector('link[rel="canonical"]')).toHaveAttribute(
 				'href',
-				`https://creindia.org/work/${slug}`
+				`https://CREIndia.org/work/${slug}`
 			);
 
 			assertCleanMarkup(container);

@@ -1,7 +1,17 @@
+@font-face {
+  font-family: "Prata";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src:
+    url("/brand/fonts/prata-regular.woff2") format("woff2"),
+    url("/brand/fonts/Prata-Regular.ttf") format("truetype");
+}
+
 /**
  * CRE India — Design System Tokens (v2.0)
  * Applies to: Web applications, mobile apps, and digital properties
- * Sources of truth: brand/CREINDIA_BRAND_GUIDELINES.md, brand/CREINDIA_ONLINE_GUIDELINES.md
+ * Sources of truth: brand/CREIndia_BRAND_GUIDELINES.md, brand/CREIndia_ONLINE_GUIDELINES.md
  * WCAG 2.2 AA compliant pairings; 4 px base spacing grid; 44 px minimum touch targets.
  */
 :root {
@@ -13,8 +23,8 @@
   --cre-green-700: #087a38;
   --cre-saffron-500: #f58220;
   --cre-ink-900: #1e293b;
-  --cre-slate-700: #46566b;
-  --cre-mist-100: #eef5f1;
+  --cre-slate-700: #344256;
+  --cre-mist-100: #f5f7fa;
   --cre-white: #ffffff;
   --cre-error-700: #b42318;
 
@@ -86,7 +96,7 @@
   --cre-neutral-800: #334155;
   --cre-neutral-900: #1e293b;
   --cre-neutral-950: #0f172a;
-  --cre-mist-200: #d6e3dc;
+  --cre-mist-200: #dce3eb;
 
   /* Semantic Status Palettes */
   --cre-success-50: #eef8f2;
@@ -141,8 +151,8 @@
   /* ==========================================================================
      4. Typography Scale
      ========================================================================== */
-  --cre-font-sans: "Google Sans Flex", Arial, sans-serif;
-  --cre-font-display: "Google Sans Flex", Arial, sans-serif;
+  --cre-font-sans: "Prata", Georgia, serif;
+  --cre-font-display: "Prata", Georgia, serif;
   --cre-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
   --cre-text-xs: 0.75rem;      /* 12 px */

@@ -18,10 +18,10 @@ describe('/news route and NewsDispatches', () => {
 		expect(document.title).toContain('CRE India');
 
 		const canonical = document.head.querySelector('link[rel="canonical"]');
-		expect(canonical).toHaveAttribute('href', 'https://creindia.org/news');
+		expect(canonical).toHaveAttribute('href', 'https://CREIndia.org/news');
 
 		const ogUrl = document.head.querySelector('meta[property="og:url"]');
-		expect(ogUrl).toHaveAttribute('content', 'https://creindia.org/news');
+		expect(ogUrl).toHaveAttribute('content', 'https://CREIndia.org/news');
 
 		const h1s = screen.getAllByRole('heading', { level: 1 });
 		expect(h1s).toHaveLength(1);
