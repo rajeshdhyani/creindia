@@ -69,7 +69,7 @@ export const BRIJESH_SOLANKI_ARTICLE: BrijeshSolankiArticle = {
 			paragraphs: [
 				'One of the biggest gaps in rabies control is not only vaccine availability, but community awareness and grassroots health education.',
 				'Following Brijesh’s death, health officials rushed to his village, vaccinated 29 people who might have been exposed, and held awareness drives. Yet this kind of outreach should happen long before tragedy unfolds.',
-				'At CRE India, we believe rabies control does not start with the syringe — it begins with community awareness.'
+				'At CreIndia, we believe rabies control does not start with the syringe — it begins with community awareness.'
 			]
 		},
 		{
@@ -90,7 +90,7 @@ export const BRIJESH_SOLANKI_ARTICLE: BrijeshSolankiArticle = {
 			paragraphs: [
 				'If Brijesh had received the rabies vaccine in time, he would be alive today. If someone had told him what to do right after the bite, he could have been saved. His story should never become just another line in a report or a fleeting headline.',
 				'Instead, let it be a turning point. Let us talk about rabies more openly in schools, in public health campaigns, in veterinary clinics, and in homes. Let us build a nation where rescuing a puppy is never a death sentence.',
-				'At CRE India, we are doing our part — but eliminating rabies requires citizens, professionals, and policymakers alike to care enough to act, because no one should have to die from a disease we already know how to prevent.'
+				'At CreIndia, we are doing our part — but eliminating rabies requires citizens, professionals, and policymakers alike to care enough to act, because no one should have to die from a disease we already know how to prevent.'
 			]
 		}
 	],

@@ -15,7 +15,7 @@ describe('/news route and NewsDispatches', () => {
 		const { container } = render(Page, { data: getPageData() });
 
 		expect(document.title).toContain('News, Conferences & Field Dispatches');
-		expect(document.title).toContain('CRE India');
+		expect(document.title).toContain('CreIndia');
 
 		const canonical = document.head.querySelector('link[rel="canonical"]');
 		expect(canonical).toHaveAttribute('href', 'https://CREIndia.org/news');

@@ -58,7 +58,7 @@
 				{ORGANIZATION.promise}
 			</h1>
 			<p class="mt-5 max-w-[60ch] text-base leading-relaxed text-[var(--cre-text-secondary)] sm:text-lg">
-				CRE India ({ORGANIZATION.acronymExpansion}) is a public-health and One Health organisation
+				CreIndia ({ORGANIZATION.acronymExpansion}) is a public-health and One Health organisation
 				built around {ORGANIZATION.oneHealthDefinition}. We partner with governments, researchers,
 				veterinarians, and communities to prevent dog-mediated rabies and strengthen local health
 				systems across India.
@@ -300,7 +300,7 @@
 				{ORGANIZATION.flagshipGrant.fellowship}
 			</p>
 			<p class="mt-3 text-sm leading-relaxed text-[var(--cre-text-secondary)]">
-				Supports CRE India’s flagship research grant: &ldquo;{ORGANIZATION.flagshipGrant.title}&rdquo;.
+				Supports CreIndia’s flagship research grant: &ldquo;{ORGANIZATION.flagshipGrant.title}&rdquo;.
 			</p>
 		</article>
 
@@ -397,7 +397,7 @@
 			Section 8 Non-Profit Transparency
 		</h3>
 		<p class="mt-3 max-w-[70ch] text-sm leading-relaxed text-[var(--cre-text-secondary)] sm:text-base">
-			JH CREIndia Foundation is a registered Section 8 non-profit organisation in India. Eligible
+			JH CreIndia Foundation is a registered Section 8 non-profit organisation in India. Eligible
 			donations qualify for tax-exemption documentation; contact
 			<a href={SITE_INFO.emailHref} class="cre-link font-semibold text-[var(--cre-text-link)]">
 				{SITE_INFO.email}

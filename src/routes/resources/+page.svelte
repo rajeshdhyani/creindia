@@ -114,12 +114,12 @@
 </script>
 
 <svelte:head>
-	<title>Resources — Publications, Newsletters, Reports &amp; IEC Library | CRE India</title>
+	<title>Resources — Publications, Newsletters, Reports &amp; IEC Library | CreIndia</title>
 	<meta
 		name="description"
-		content="Search and download CRE India's 51 peer-reviewed publications, 4 Views & Voices and News & Views newsletters, 3 technical reports, The Hindu feature PDF, 7 Echoes field stories, and 63 open-access IEC posters and flyers."
+		content="Search and download CreIndia's 51 peer-reviewed publications, 4 Views & Voices and News & Views newsletters, 3 technical reports, The Hindu feature PDF, 7 Echoes field stories, and 63 open-access IEC posters and flyers."
 	/>
-	<meta property="og:title" content="Resources — Knowledge & Publications Hub | CRE India" />
+	<meta property="og:title" content="Resources — Knowledge & Publications Hub | CreIndia" />
 	<meta
 		property="og:description"
 		content="Open-access peer-reviewed rabies and One Health research, newsletters, technical reports, Echoes field photo-stories, and multilingual IEC assets."

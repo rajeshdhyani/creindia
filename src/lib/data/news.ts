@@ -67,7 +67,7 @@ export const NEWS_EVENTS: readonly NewsEvent[] = [
 		categoryLabel: 'International Webinar',
 		headline: 'ENTRVST Scientific Webinar Series Invited Talk',
 		summary:
-			'Founder Dr. Harish Kumar Tiwari spoke on "Advancing Rabies Elimination in Asia: From Evidence to Coordinated Action", sharing lessons from CRE India’s One Health field research and district collaborations.',
+			'Founder Dr. Harish Kumar Tiwari spoke on "Advancing Rabies Elimination in Asia: From Evidence to Coordinated Action", sharing lessons from CreIndia’s One Health field research and district collaborations.',
 		location: 'Online',
 		imageUrl: '/media/latest News/ENTRVST.png',
 		imageAlt: 'Poster for the ENTRVST Scientific Webinar Series talk on rabies elimination in Asia'
@@ -80,7 +80,7 @@ export const NEWS_EVENTS: readonly NewsEvent[] = [
 		categoryLabel: 'Academic Training',
 		headline: 'India One Health School Program — Peer Training at IIT Guwahati',
 		summary:
-			'The CRE India team participated in peer training organised by the Jyoti and Bhupat Mehta School of Health Sciences and Technology (JBMSHST), IIT Guwahati, in collaboration with the Indian Institute of Public Health (IIPH) Gandhinagar.',
+			'The CreIndia team participated in peer training organised by the Jyoti and Bhupat Mehta School of Health Sciences and Technology (JBMSHST), IIT Guwahati, in collaboration with the Indian Institute of Public Health (IIPH) Gandhinagar.',
 		location: 'IIT Guwahati, Assam',
 		imageUrl: '/media/latest News/JBMSHST.jpeg',
 		imageAlt: 'Participants at the India One Health School Program peer training at IIT Guwahati'
@@ -93,10 +93,10 @@ export const NEWS_EVENTS: readonly NewsEvent[] = [
 		categoryLabel: 'Conference',
 		headline: 'Nature Conference 2026 at MAHE, Karnataka',
 		summary:
-			'Presented a research poster on rabies and canine virus seroprevalence among free-roaming dogs in Udalguri, Northeast India. Dr. Harish Kumar Tiwari delivered a short talk on CRE India’s One Health digital platform for dog enumeration, identification, vaccination monitoring, and bite-response support.',
+			'Presented a research poster on rabies and canine virus seroprevalence among free-roaming dogs in Udalguri, Northeast India. Dr. Harish Kumar Tiwari delivered a short talk on CreIndia’s One Health digital platform for dog enumeration, identification, vaccination monitoring, and bite-response support.',
 		location: 'Manipal Academy of Higher Education, Karnataka',
 		imageUrl: '/media/gallery/DSC_0197.webp',
-		imageAlt: 'CRE India conference presentation at Nature Conference 2026',
+		imageAlt: 'CreIndia conference presentation at Nature Conference 2026',
 		featured: true
 	},
 	{
@@ -107,10 +107,10 @@ export const NEWS_EVENTS: readonly NewsEvent[] = [
 		categoryLabel: 'Tech Conclave',
 		headline: 'OCTAVATE — NEST Cluster Tech Conclave at IIT Guwahati',
 		summary:
-			'The JH CREIndia Foundation team showcased One Health field technology, digital monitoring workflows, and district research outcomes at OCTAVATE at IIT Guwahati.',
+			'The JH CreIndia Foundation team showcased One Health field technology, digital monitoring workflows, and district research outcomes at OCTAVATE at IIT Guwahati.',
 		location: 'IIT Guwahati, Assam',
 		imageUrl: '/media/latest News/OCTAVATE.jpeg',
-		imageAlt: 'CRE India team at the OCTAVATE NEST Cluster Tech Conclave at IIT Guwahati'
+		imageAlt: 'CreIndia team at the OCTAVATE NEST Cluster Tech Conclave at IIT Guwahati'
 	},
 	{
 		id: 'meghalaya-2026',
@@ -120,7 +120,7 @@ export const NEWS_EVENTS: readonly NewsEvent[] = [
 		categoryLabel: 'State Partnership',
 		headline: 'Meghalaya Rabies Elimination Partnership & ₹1 Lakh Contribution',
 		summary:
-			'JH CREIndia Foundation partnered with Meghalaya to strengthen state rabies-elimination efforts and contributed Rs. 1,00,000 toward field capacity and programme support.',
+			'JH CreIndia Foundation partnered with Meghalaya to strengthen state rabies-elimination efforts and contributed Rs. 1,00,000 toward field capacity and programme support.',
 		location: 'Meghalaya',
 		imageUrl:
 			'/media/gallery/inaugural ceremony in Meghalaya/2f640886-c074-4b20-9386-9d7f89568922.jpeg',
@@ -163,7 +163,7 @@ export const NEWS_EVENTS: readonly NewsEvent[] = [
 		categoryLabel: 'Global Consortium',
 		headline: 'Launch of Multinational Tracking Tails Research Project',
 		summary:
-			'CRE India serves as the official India partner in the University of Bern and Swiss National Science Foundation Tracking Tails project, launched with Makerere University across Uganda, Chad, India, Indonesia, and Switzerland.',
+			'CreIndia serves as the official India partner in the University of Bern and Swiss National Science Foundation Tracking Tails project, launched with Makerere University across Uganda, Chad, India, Indonesia, and Switzerland.',
 		location: 'Uganda, Chad, India, Indonesia & Switzerland'
 	},
 	{
@@ -186,7 +186,7 @@ export const NEWS_EVENTS: readonly NewsEvent[] = [
 		headline:
 			'Featured in The Hindu: "Rabies: The cruel and expensive disease of India’s most impoverished"',
 		summary:
-			'National investigative feature by Divya Gandhi and Afshan Yasmeen citing CRE India and IIT Guwahati’s One Health research on rural PEP and RIG access barriers and humane dog management.',
+			'National investigative feature by Divya Gandhi and Afshan Yasmeen citing CreIndia and IIT Guwahati’s One Health research on rural PEP and RIG access barriers and humane dog management.',
 		location: 'The Hindu (National Edition)',
 		documentUrl:
 			'/docs/doc/Rabies_ The cruel and expensive disease of India’s most impoverished - The Hindu.pdf',
@@ -211,7 +211,7 @@ export const NEWS_EVENTS: readonly NewsEvent[] = [
 		categoryLabel: 'Capacity Building',
 		headline: 'In-House Training on Systematic Review and Meta-Analysis (SRMA)',
 		summary:
-			'Facilitated by Dr. Parimala Mohanty (AIIMS Bhubaneswar / CRE India) to build rigorous systematic evidence-synthesis skills across the research team.',
+			'Facilitated by Dr. Parimala Mohanty (AIIMS Bhubaneswar / CreIndia) to build rigorous systematic evidence-synthesis skills across the research team.',
 		location: 'IIT Guwahati, Assam',
 		imageUrl: '/media/latest News/23 June 2025.jpeg',
 		imageAlt: 'Researchers attending the in-house SRMA training session led by Dr. Parimala Mohanty'
@@ -241,7 +241,7 @@ export const NEWS_EVENTS: readonly NewsEvent[] = [
 			'Signed by Dr. Harish Kumar Tiwari and Dr. Probodh Borah (Director of Research, Veterinary, AAU) to advance joint rabies and AMR research and support postgraduate scholars up to ₹1,00,000.',
 		location: 'Khanapara, Guwahati, Assam',
 		imageUrl: '/media/latest News/5 June 2025.jpeg',
-		imageAlt: 'Signing of the MoU between JH CREIndia Foundation and Assam Agricultural University'
+		imageAlt: 'Signing of the MoU between JH CreIndia Foundation and Assam Agricultural University'
 	},
 	{
 		id: 'biihr-global-alt-panel-2025',
@@ -383,7 +383,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
 		],
 		imageUrl: '/media/latest News/1st Newsletter 15 Aug 2025.png',
 		imageAlt: 'Cover of Views & Voices Issue 01 newsletter, August 2025',
-		documentUrl: '/docs/Newsletter/CREIndia_Newsletter_15 Aug 2025.pdf',
+		documentUrl: '/docs/Newsletter/CreIndia_Newsletter_15 Aug 2025.pdf',
 		ctaLabel: 'Download Issue 01 PDF'
 	},
 	{
@@ -401,7 +401,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
 		],
 		imageUrl: '/media/latest News/April 2026.png',
 		imageAlt: 'Cover of Views & Voices Issue 02 newsletter, April 2026',
-		documentUrl: '/docs/Newsletter/Newsletter CREIndia_April-2026.pdf',
+		documentUrl: '/docs/Newsletter/Newsletter CreIndia_April-2026.pdf',
 		ctaLabel: 'Download Issue 02 PDF'
 	},
 	{

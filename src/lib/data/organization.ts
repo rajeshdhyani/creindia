@@ -77,7 +77,7 @@ export const ORGANIZATION: OrganizationProfile = {
 		'To eliminate rabies, mitigate zoonoses and strengthen public-health systems in India through One Health action.',
 	vision: 'Resilient communities, empowered by One Health solutions rooted in Indian realities.',
 	narrative:
-		'Health is shared. A dog bite, a missed vaccination, a weak surveillance link, or a gap in local knowledge can put a family and an entire community at risk. CREIndia connects research, government systems, professionals, and communities to act early, act together, and prevent avoidable harm. Rabies elimination is the immediate priority; stronger One Health systems are the lasting outcome.',
+		'Health is shared. A dog bite, a missed vaccination, a weak surveillance link, or a gap in local knowledge can put a family and an entire community at risk. CreIndia connects research, government systems, professionals, and communities to act early, act together, and prevent avoidable harm. Rabies elimination is the immediate priority; stronger One Health systems are the lasting outcome.',
 	strategicPillars: [
 		{
 			number: '01',
@@ -102,11 +102,11 @@ export const ORGANIZATION: OrganizationProfile = {
 	],
 	legalStatus: 'Section 8 non-profit organisation (Companies Act, India)',
 	legalDisclosure:
-		'JH CREIndia Foundation is a registered Section 8 non-profit organisation in India. Donations are eligible for tax-exemption documentation; contact info@CREIndia.org for institutional receipts and statutory certificates.',
+		'JH CreIndia Foundation is a registered Section 8 non-profit organisation in India. Donations are eligible for tax-exemption documentation; contact info@CREIndia.org for institutional receipts and statutory certificates.',
 	upi: {
 		id: 'CREIndia@sbi',
-		qrImageUrl: '/media/official/QR_CREIndia.png',
-		idImageUrl: '/media/official/CREIndia_upi_id.png'
+		qrImageUrl: '/media/official/QR_CreIndia.png',
+		idImageUrl: '/media/official/CreIndia_upi_id.png'
 	},
 	coordinates: {
 		lat: 26.196772,
@@ -121,7 +121,7 @@ export const ORGANIZATION: OrganizationProfile = {
 		hostInstitution:
 			'Indian Institute of Technology Guwahati (Jyoti and Bhupat Mehta School of Health Sciences and Technology)',
 		partners: [
-			'JH CREIndia Foundation',
+			'JH CreIndia Foundation',
 			'University of Bern',
 			'University of Sydney',
 			'Swiss Tropical and Public Health Institute (Swiss TPH, Basel)',
@@ -135,7 +135,7 @@ export const ORGANIZATION: OrganizationProfile = {
 		funder: 'Swiss National Science Foundation (SNSF)',
 		partnerUniversity: 'Makerere University',
 		countries: ['Uganda', 'Chad', 'India', 'Indonesia', 'Switzerland'],
-		indiaPartner: 'JH CREIndia Foundation'
+		indiaPartner: 'JH CreIndia Foundation'
 	},
 	taglineTranslations: [
 		{
@@ -170,5 +170,5 @@ export const ORGANIZATION: OrganizationProfile = {
 	iecAssetLanguages: ['English', 'Assamese', 'Bodo'],
 	totalLanguagesAcrossOutreachAndIec: 8,
 	iecLanguageNote:
-		"CRE India's One Health tagline is communicated across 7 languages in public outreach (English, Telugu, Tamil, Sanskrit, Marathi, Assamese, and Bengali), while downloadable illustrated IEC posters and flyers are currently published in English, Assamese, and Bodo — 8 Indian and global languages total."
+		"CreIndia's One Health tagline is communicated across 7 languages in public outreach (English, Telugu, Tamil, Sanskrit, Marathi, Assamese, and Bengali), while downloadable illustrated IEC posters and flyers are currently published in English, Assamese, and Bodo — 8 Indian and global languages total."
 } as const;

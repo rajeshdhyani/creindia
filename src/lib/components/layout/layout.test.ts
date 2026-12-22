@@ -40,7 +40,7 @@ describe('Header', () => {
 	it('renders the v2.0 horizontal logo on a white plate with descriptive alt text', () => {
 		render(Header);
 
-		const logo = screen.getByRole('img', { name: /CREIndia — Public Health and One Health/i });
+		const logo = screen.getByRole('img', { name: /CreIndia — Public Health and One Health/i });
 		expect(logo).toHaveAttribute('src', '/brand/logos/CREIndia-logo-horizontal.svg');
 		expect(logo.getAttribute('alt')?.trim().length).toBeGreaterThan(0);
 		expect(logo.closest('a')).toHaveClass('bg-white');
@@ -175,11 +175,11 @@ describe('Footer', () => {
 	it('renders v2.0 dark-surface symbol and Section 8 / tax-exemption disclosures', () => {
 		const { container } = render(Footer);
 
-		const symbol = screen.getByRole('img', { name: 'CREIndia symbol' });
+		const symbol = screen.getByRole('img', { name: 'CreIndia symbol' });
 		expect(symbol).toHaveAttribute('src', '/brand/logos/CREIndia-logo-symbol-on-blue.svg');
 
 		const text = container.textContent ?? '';
-		expect(text).toContain('JH CREIndia Foundation');
+		expect(text).toContain('JH CreIndia Foundation');
 		expect(text).toContain('Section 8');
 		expect(text).toMatch(/tax exemption/i);
 	});

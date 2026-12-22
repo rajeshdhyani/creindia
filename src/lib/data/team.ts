@@ -33,7 +33,7 @@ export const TEAM_GROUPS: readonly TeamGroupMeta[] = [
 	{
 		id: 'leadership',
 		label: 'Leadership',
-		description: 'Founder and executive direction guiding CRE India’s One Health mission.'
+		description: 'Founder and executive direction guiding CreIndia’s One Health mission.'
 	},
 	{
 		id: 'advisory',
@@ -56,7 +56,7 @@ export const TEAM_GROUPS: readonly TeamGroupMeta[] = [
 		id: 'digital-editorial',
 		label: 'Digital & Editorial',
 		description:
-			'Engineers and editors supporting CRE India’s data platforms, website, and quarterly publications.'
+			'Engineers and editors supporting CreIndia’s data platforms, website, and quarterly publications.'
 	},
 	{
 		id: 'alumni',
@@ -74,14 +74,14 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
 		group: 'leadership',
 		role: 'Founder & Director',
 		specialty: 'Veterinary Epidemiologist & One Health Specialist',
-		bio: 'Veterinary epidemiologist and One Health specialist who served 16 years in the Indian Army Remount Veterinary Corps, retiring as Lieutenant Colonel. Leads JH CREIndia Foundation’s research, district vaccination programmes, and policy collaborations as a DBT Wellcome Trust India Alliance Intermediate Fellow at IIT Guwahati.',
+		bio: 'Veterinary epidemiologist and One Health specialist who served 16 years in the Indian Army Remount Veterinary Corps, retiring as Lieutenant Colonel. Leads JH CreIndia Foundation’s research, district vaccination programmes, and policy collaborations as a DBT Wellcome Trust India Alliance Intermediate Fellow at IIT Guwahati.',
 		highlights: [
 			'PhD, Murdoch University, Australia (International Postgraduate Research Fellowship)',
 			'MVSc, PAU Ludhiana (ICAR JRF); BVSc, Assam Agricultural University',
 			'Former Research Fellow with APCOVE (University of Sydney); consultant to Ausvet, FAO, WOAH, and CHAI'
 		],
 		photoUrl: '/media/people/Director/Harish.webp',
-		photoAlt: 'Portrait of Dr. Harish Kumar Tiwari, Founder and Director of CRE India',
+		photoAlt: 'Portrait of Dr. Harish Kumar Tiwari, Founder and Director of CreIndia',
 		email: 'harish@CREIndia.org',
 		isCurrent: true
 	},
@@ -92,14 +92,14 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
 		group: 'advisory',
 		role: 'Advisor',
 		specialty: 'Senior Lecturer in One Health',
-		bio: 'Senior Lecturer in One Health at the School of Veterinary Medicine, Murdoch University, Australia, bringing more than 20 years of experience across academia, policy, and animal-health preparedness. Advises CRE India on research rigor, veterinary public health, and international One Health partnerships.',
+		bio: 'Senior Lecturer in One Health at the School of Veterinary Medicine, Murdoch University, Australia, bringing more than 20 years of experience across academia, policy, and animal-health preparedness. Advises CreIndia on research rigor, veterinary public health, and international One Health partnerships.',
 		highlights: [
 			'Former Senior Policy Officer for Emergency Animal Disease Preparedness, DPIRD Western Australia',
 			'Former Research Fellow at Curtin Medical School and Assistant Professor at Central Agricultural University, Mizoram',
 			'Author of 51 international research papers including work on mastitis biosensor diagnostics'
 		],
 		photoUrl: '/media/people/Advisor/Dr. Jully Gogoi Tiwari1.jpg',
-		photoAlt: 'Portrait of Dr. Jully Gogoi Tiwari, Advisory Board member at CRE India',
+		photoAlt: 'Portrait of Dr. Jully Gogoi Tiwari, Advisory Board member at CreIndia',
 		email: 'Jully.GogoiTiwari@murdoch.edu.au',
 		isCurrent: true
 	},
@@ -110,14 +110,14 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
 		group: 'core-research',
 		role: 'Senior Consultant',
 		specialty: 'Public Health Specialist & Epidemiologist',
-		bio: 'Community-medicine specialist and epidemiologist modelling One Health rabies economics and leading systematic evidence synthesis at CRE India. Brings extensive experience across academic medical research, WHO SEARO advisory work, and multidisciplinary project management.',
+		bio: 'Community-medicine specialist and epidemiologist modelling One Health rabies economics and leading systematic evidence synthesis at CreIndia. Brings extensive experience across academic medical research, WHO SEARO advisory work, and multidisciplinary project management.',
 		highlights: [
 			'PhD in Community Medicine; Swiss Government Excellence Postdoctoral Scholar, University of Bern',
 			'Former Senior Research Officer at AIIMS Bhubaneswar and Project Manager at JBMSHST, IIT Guwahati',
 			'Consultant for ICAM and WHO SEARO; 20+ peer-reviewed publications (210+ citations, H-index 8); proficient in R, STATA, and SPSS'
 		],
 		photoUrl: '/media/people/Team/Dr Parimala Mohanty.jpg',
-		photoAlt: 'Portrait of Dr. Parimala Mohanty, Senior Consultant at CRE India',
+		photoAlt: 'Portrait of Dr. Parimala Mohanty, Senior Consultant at CreIndia',
 		email: 'parimala@CREIndia.org',
 		linkedinUrl: 'https://www.linkedin.com/in/parimala-mohanty-6b7b66151/',
 		isCurrent: true
@@ -129,14 +129,14 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
 		group: 'core-research',
 		role: 'Senior Consultant',
 		specialty: 'Veterinary Public Health & Epidemiology',
-		bio: 'Veterinary public-health researcher, ECVPH resident, and doctoral scholar at the Veterinary Public Health Institute, University of Bern. Advises CRE India on free-roaming dog ecology, sensor-enabled behavioural monitoring, and integrated One Health surveillance.',
+		bio: 'Veterinary public-health researcher, ECVPH resident, and doctoral scholar at the Veterinary Public Health Institute, University of Bern. Advises CreIndia on free-roaming dog ecology, sensor-enabled behavioural monitoring, and integrated One Health surveillance.',
 		highlights: [
 			'Master’s in Veterinary Medicine, University of Lisbon',
 			'Veterinary Medicine Assistant and doctoral scholar at the University of Bern',
 			'Researches free-roaming dog ecology, geolocated contact sensors, AI in animal welfare and biosafety, and antimicrobial resistance'
 		],
 		photoUrl: '/media/people/Team/Laura da Silva,.png',
-		photoAlt: 'Portrait of Laura Cunha Silva, Senior Consultant at CRE India',
+		photoAlt: 'Portrait of Laura Cunha Silva, Senior Consultant at CreIndia',
 		isCurrent: true
 	},
 	{
@@ -153,7 +153,7 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
 			'Bridges infectious-disease research with accessible community health education'
 		],
 		photoUrl: '/media/people/Team/Juana_new.png',
-		photoAlt: 'Portrait of Dr. Juana Hatwik, Associate Project Scientist at CRE India',
+		photoAlt: 'Portrait of Dr. Juana Hatwik, Associate Project Scientist at CreIndia',
 		email: 'h.juana@iitg.ac.in',
 		isCurrent: true
 	},
@@ -164,14 +164,14 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
 		group: 'core-research',
 		role: 'Consultant',
 		specialty: 'Veterinary Biotechnologist',
-		bio: 'Veterinary biotechnologist specialising in molecular virology, immunology, and serodiagnostics. Supports CRE India’s diagnostic research, laboratory capacity insights, and One Health investigations into host–pathogen interactions.',
+		bio: 'Veterinary biotechnologist specialising in molecular virology, immunology, and serodiagnostics. Supports CreIndia’s diagnostic research, laboratory capacity insights, and One Health investigations into host–pathogen interactions.',
 		highlights: [
 			'MVSc in Veterinary Biotechnology',
 			'Expertise in molecular virology, immunology, serodiagnostics, and cell culture',
 			'Research experience across academic and international veterinary-science environments'
 		],
 		photoUrl: '/media/people/Team/Dr. Monika Koul.png',
-		photoAlt: 'Portrait of Dr. Monika Koul, Veterinary Biotechnologist at CRE India',
+		photoAlt: 'Portrait of Dr. Monika Koul, Veterinary Biotechnologist at CreIndia',
 		isCurrent: true
 	},
 	{
@@ -188,7 +188,7 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
 			'Contributes to biostatistical analysis and participatory health-education activities'
 		],
 		photoUrl: '/media/people/Team/Chalasani Satwik.jpg',
-		photoAlt: 'Portrait of Chalasani Satwik, Public Health and Health Economics Researcher at CRE India',
+		photoAlt: 'Portrait of Chalasani Satwik, Public Health and Health Economics Researcher at CreIndia',
 		isCurrent: true
 	},
 	{
@@ -198,14 +198,14 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
 		group: 'core-field',
 		role: 'Field Veterinarian & Veterinary Consultant',
 		specialty: 'Mass Vaccination & Zoonotic Surveillance',
-		bio: 'Field veterinarian leading mass anti-rabies vaccination drives and zoonotic-disease surveillance across Udalguri District, Assam under CRE India’s district One Health framework.',
+		bio: 'Field veterinarian leading mass anti-rabies vaccination drives and zoonotic-disease surveillance across Udalguri District, Assam under CreIndia’s district One Health framework.',
 		highlights: [
 			'BVSc & AH, Assam Agricultural University, Khanapara',
 			'Directs frontline anti-rabies vaccination camps for free-roaming and community-owned dogs',
 			'Coordinates field veterinary monitoring and district surveillance reporting'
 		],
 		photoUrl: '/media/people/Team/Ishani Gogoi.jpeg',
-		photoAlt: 'Portrait of Dr. Ishani Gogoi, Field Veterinarian at CRE India',
+		photoAlt: 'Portrait of Dr. Ishani Gogoi, Field Veterinarian at CreIndia',
 		isCurrent: true
 	},
 	{
@@ -222,7 +222,7 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
 			'Coordinates free-roaming dog enumeration and GPS tracking field data collection'
 		],
 		photoUrl: '/media/people/Team/Ganesh.jpeg',
-		photoAlt: 'Portrait of Ganesh Daimary, Project Assistant and Consultant at CRE India',
+		photoAlt: 'Portrait of Ganesh Daimary, Project Assistant and Consultant at CreIndia',
 		isCurrent: true
 	},
 	{
@@ -232,14 +232,14 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
 		group: 'core-field',
 		role: 'One Health Intern',
 		specialty: 'Community Surveys & Outreach',
-		bio: 'Botany scholar supporting community-survey data collection, analytical reporting, and zoonotic-disease prevention outreach across CRE India’s field sites in Assam.',
+		bio: 'Botany scholar supporting community-survey data collection, analytical reporting, and zoonotic-disease prevention outreach across CreIndia’s field sites in Assam.',
 		highlights: [
 			'Undergraduate Botany scholar, Jagannath Barooah University, Jorhat',
 			'Prior conservation research experience at Titabor Orchid Conservation Centre and Assam Kaziranga University',
 			'Supports field survey logistics, data organisation, and public-health outreach'
 		],
 		photoUrl: '/media/people/Team/Darshana Padmapati.jpeg',
-		photoAlt: 'Portrait of Darshana Padmapati, One Health Intern at CRE India',
+		photoAlt: 'Portrait of Darshana Padmapati, One Health Intern at CreIndia',
 		isCurrent: true
 	},
 	// {
@@ -249,14 +249,14 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
 	// 	group: 'digital-editorial',
 	// 	role: 'IT Consultant',
 	// 	specialty: 'Full-Stack & Cloud Architect',
-	// 	bio: 'Software engineer and cloud architect with more than eight years building full-stack platforms and AWS infrastructure. Supports CRE India’s digital systems, field-data tools, and publication design alongside work with the Program Management Unit at JBMSHST, IIT Guwahati.',
+	// 	bio: 'Software engineer and cloud architect with more than eight years building full-stack platforms and AWS infrastructure. Supports CreIndia’s digital systems, field-data tools, and publication design alongside work with the Program Management Unit at JBMSHST, IIT Guwahati.',
 	// 	highlights: [
 	// 		'8+ years in full-stack software engineering, AWS cloud architecture, and digital platforms',
 	// 		'Associated with the Program Management Unit (PMU) at JBMSHST, IIT Guwahati (Mehta Family Foundation)',
-	// 		'Supports CRE India web engineering and quarterly newsletter publication design'
+	// 		'Supports CreIndia web engineering and quarterly newsletter publication design'
 	// 	],
 	// 	photoUrl: '/media/people/Team/Alakesh.jpg',
-	// 	photoAlt: 'Portrait of Alakesh Bezbaruah, IT Consultant at CRE India',
+	// 	photoAlt: 'Portrait of Alakesh Bezbaruah, IT Consultant at CreIndia',
 	// 	email: 'alakesh@CREIndia.org',
 	// 	linkedinUrl: 'https://www.linkedin.com/in/alakesh-bezbaruah/',
 	// 	twitterUrl: 'https://x.com/AlakeshBez',
@@ -269,7 +269,7 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
 		group: 'digital-editorial',
 		role: 'Consultant',
 		specialty: 'Full-Stack Developer & Newsletter Editor',
-		bio: 'Full-stack web and mobile developer with more than eight years of experience designing, building, and deploying scalable software applications. Served as Editor for Views & Voices Issue 01, shaping CRE India’s inaugural Independence Day newsletter.',
+		bio: 'Full-stack web and mobile developer with more than eight years of experience designing, building, and deploying scalable software applications. Served as Editor for Views & Voices Issue 01, shaping CreIndia’s inaugural Independence Day newsletter.',
 		highlights: [
 			'8+ years designing, developing, and deploying web and mobile applications',
 			'Editor of Views & Voices Issue 01 (August 2025)',
@@ -292,7 +292,7 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
 			'Experienced in NFHS, LASI, and Census analytics using STATA, SPSS, ArcGIS, and GeoDa'
 		],
 		photoUrl: '/media/people/Team/Dilwar_photo.JPG',
-		photoAlt: 'Portrait of Dr. Dilwar Hussain, Project Alumni of CRE India',
+		photoAlt: 'Portrait of Dr. Dilwar Hussain, Project Alumni of CreIndia',
 		isCurrent: false
 	},
 	{
@@ -309,7 +309,7 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
 			'Prior work across COVID-19 vaccine uptake, Kala-azar programme continuity, and malaria diagnostics'
 		],
 		photoUrl: '/media/people/Team/Shanti Priya Kindo.jpg',
-		photoAlt: 'Portrait of Dr. Shanti Priya Kindo, Project Alumni of CRE India',
+		photoAlt: 'Portrait of Dr. Shanti Priya Kindo, Project Alumni of CreIndia',
 		isCurrent: false
 	},
 	{
@@ -326,7 +326,7 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
 			'Contributed indigenous knowledge perspectives and participatory One Health behaviour mapping'
 		],
 		photoUrl: '/media/people/Team/Barnali Chakraborty.jpeg',
-		photoAlt: 'Portrait of Barnali Chakraborty, Project Alumni of CRE India',
+		photoAlt: 'Portrait of Barnali Chakraborty, Project Alumni of CreIndia',
 		email: 'barnali@CREIndia.org',
 		isCurrent: false
 	},
@@ -344,7 +344,7 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
 			'Led Udalguri town free-roaming dog enumeration and semi-owned dog vaccination fieldwork'
 		],
 		photoUrl: '/media/people/Team/Achyut Pathak.png',
-		photoAlt: 'Portrait of Dr. Achyut Pathak, Project Alumni of CRE India',
+		photoAlt: 'Portrait of Dr. Achyut Pathak, Project Alumni of CreIndia',
 		email: 'achyut@CREIndia.org',
 		isCurrent: false
 	},
@@ -355,14 +355,14 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
 		group: 'alumni',
 		role: 'Consultant & Operations Assistant (Alumni)',
 		specialty: 'Field Logistics & Team Coordination',
-		bio: 'Operations and project assistant at IIT Guwahati supporting well-coordinated field logistics, team scheduling, and responsible dog-ownership advocacy across CRE India’s Assam campaigns.',
+		bio: 'Operations and project assistant at IIT Guwahati supporting well-coordinated field logistics, team scheduling, and responsible dog-ownership advocacy across CreIndia’s Assam campaigns.',
 		highlights: [
 			'Operations and multi-tasking project support at IIT Guwahati',
 			'Maintained smooth field logistics and district team coordination',
 			'Advocated responsible dog ownership during community outreach drives'
 		],
 		photoUrl: '/media/people/Team/Dipankar.png',
-		photoAlt: 'Portrait of Dipankar Gogoi, Project Alumni of CRE India',
+		photoAlt: 'Portrait of Dipankar Gogoi, Project Alumni of CreIndia',
 		email: 'dipankar1990@rnd.iitg.ac.in',
 		isCurrent: false
 	},
@@ -380,7 +380,7 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
 			'Supported primary-care mental-health capacity building and Udalguri field data management'
 		],
 		photoUrl: '/media/people/Team/geetika.jpg',
-		photoAlt: 'Portrait of Dr. Geetika Kujur, Project Alumni of CRE India',
+		photoAlt: 'Portrait of Dr. Geetika Kujur, Project Alumni of CreIndia',
 		isCurrent: false
 	},
 	{
@@ -397,7 +397,7 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
 			'Completed a two-month One Health field research internship in Udalguri, Assam'
 		],
 		photoUrl: '/media/people/Team/Dr Aishwarya Shetty .jpeg',
-		photoAlt: 'Portrait of Dr. Aishwarya Shetty, Project Alumni of CRE India',
+		photoAlt: 'Portrait of Dr. Aishwarya Shetty, Project Alumni of CreIndia',
 		isCurrent: false
 	},
 	{
@@ -407,14 +407,14 @@ export const TEAM_MEMBERS: readonly TeamMember[] = [
 		group: 'alumni',
 		role: 'Public Health Consultant (Alumni)',
 		specialty: 'Qualitative Health-Systems Research',
-		bio: 'Public-health researcher specialising in qualitative health-systems methods, project management, and community health promotion, including co-authorship on CRE India’s Assam tea-estate grounded theory study.',
+		bio: 'Public-health researcher specialising in qualitative health-systems methods, project management, and community health promotion, including co-authorship on CreIndia’s Assam tea-estate grounded theory study.',
 		highlights: [
 			'Co-author on BMJ Public Health (2026) qualitative study of tea-estate rabies health systems in Assam',
 			'Focused on qualitative health-systems research and grounded theory analysis',
 			'Experienced in public-health project coordination and community health promotion'
 		],
 		photoUrl: '/media/people/Team/Riya.png',
-		photoAlt: 'Portrait of Riya Rajendra Shigwan, Project Alumni of CRE India',
+		photoAlt: 'Portrait of Riya Rajendra Shigwan, Project Alumni of CreIndia',
 		isCurrent: false
 	}
 ];

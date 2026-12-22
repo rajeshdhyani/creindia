@@ -1,5 +1,5 @@
 /**
- * CRE India — Verified Content Data Barrel Export
+ * CreIndia — Verified Content Data Barrel Export
  *
  * Re-exports all 10 typed content modules and their public interfaces.
  * Explicit named re-exports prevent accidental wildcard symbol collisions.

@@ -51,7 +51,7 @@
 			<h3 class="mt-1.5 text-2xl font-bold leading-snug text-[var(--cre-text-primary)]">Donate</h3>
 			<p class="mt-3 text-sm leading-relaxed text-[var(--cre-text-secondary)]">
 				Fund mass anti-rabies vaccination, school education workshops, and multilingual IEC
-				materials through JH CREIndia Foundation — a Section 8 non-profit eligible for tax
+				materials through JH CreIndia Foundation — a Section 8 non-profit eligible for tax
 				exemption under applicable Indian law.
 			</p>
 			<div class="mt-auto pt-6">

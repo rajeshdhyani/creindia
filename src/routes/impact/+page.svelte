@@ -91,7 +91,7 @@
 			displayValue: iecMetric?.displayValue ?? '63',
 			label: 'Open-access IEC posters & flyers',
 			detail: 'Published in 3 field languages: English (22), Assamese (22), and Bodo (19)',
-			source: 'CRE India IEC visual library (2026)'
+			source: 'CreIndia IEC visual library (2026)'
 		},
 		{
 			id: 'workshops-conducted',
@@ -145,15 +145,15 @@
 </script>
 
 <svelte:head>
-	<title>Impact &amp; Evidence — Verified One Health Outputs | CRE India</title>
+	<title>Impact &amp; Evidence — Verified One Health Outputs | CreIndia</title>
 	<meta
 		name="description"
-		content="Explore JH CREIndia Foundation's audited One Health field evidence: 1,325 vaccinated dogs with 100% GPS/QR tracking, 9,523 awareness participants, 51 peer-reviewed publications, and state-by-state programmes across 4 Indian states."
+		content="Explore JH CreIndia Foundation's audited One Health field evidence: 1,325 vaccinated dogs with 100% GPS/QR tracking, 9,523 awareness participants, 51 peer-reviewed publications, and state-by-state programmes across 4 Indian states."
 	/>
-	<meta property="og:title" content="Impact &amp; Evidence — Verified One Health Outputs | CRE India" />
+	<meta property="og:title" content="Impact &amp; Evidence — Verified One Health Outputs | CreIndia" />
 	<meta
 		property="og:description"
-		content="Verified rabies elimination, digital dog vaccination, community outreach, and peer-reviewed research outputs from JH CREIndia Foundation with source attribution and reporting dates."
+		content="Verified rabies elimination, digital dog vaccination, community outreach, and peer-reviewed research outputs from JH CreIndia Foundation with source attribution and reporting dates."
 	/>
 	<meta property="og:type" content="website" />
 	<meta property="og:url" content="https://CREIndia.org/impact" />
@@ -380,7 +380,7 @@
 				Frequently Asked Questions
 			</h2>
 			<p class="mt-3 text-base leading-relaxed text-[var(--cre-text-secondary)]">
-				Straightforward answers about JH CREIndia Foundation’s mandate, field intervention design,
+				Straightforward answers about JH CreIndia Foundation’s mandate, field intervention design,
 				and institutional partnerships.
 			</p>
 		</div>

@@ -247,15 +247,15 @@
 </script>
 
 <svelte:head>
-	<title>Get Involved — Volunteer, Partner &amp; Subscribe | CREIndia</title>
+	<title>Get Involved — Volunteer, Partner &amp; Subscribe | CreIndia</title>
 	<meta
 		name="description"
-		content="Volunteer or intern with CRE India, initiate institutional or CSR partnerships, sponsor community vaccination drives, and subscribe to Views & Voices."
+		content="Volunteer or intern with CreIndia, initiate institutional or CSR partnerships, sponsor community vaccination drives, and subscribe to Views & Voices."
 	/>
-	<meta property="og:title" content="Get Involved — Volunteer, Partner & Subscribe | CREIndia" />
+	<meta property="og:title" content="Get Involved — Volunteer, Partner & Subscribe | CreIndia" />
 	<meta
 		property="og:description"
-		content="Join JH CREIndia Foundation through field volunteering, research internships, government and CSR partnerships, vaccination drive sponsorship, or our quarterly newsletter."
+		content="Join JH CreIndia Foundation through field volunteering, research internships, government and CSR partnerships, vaccination drive sponsorship, or our quarterly newsletter."
 	/>
 	<meta property="og:type" content="website" />
 	<meta property="og:url" content="https://CREIndia.org/get-involved" />
@@ -632,7 +632,7 @@
 								class="mt-1 h-5 w-5 shrink-0 cursor-pointer accent-[var(--cre-navy-900)]"
 							/>
 							<span>
-								I consent to JH CREIndia Foundation reviewing these details to coordinate my
+								I consent to JH CreIndia Foundation reviewing these details to coordinate my
 								volunteer or internship enquiry, in line with the
 								<a
 									href="/privacy"
@@ -964,7 +964,7 @@
 								class="mt-1 h-5 w-5 shrink-0 cursor-pointer accent-[var(--cre-navy-900)]"
 							/>
 							<span>
-								I consent to JH CREIndia Foundation contacting me regarding this partnership
+								I consent to JH CreIndia Foundation contacting me regarding this partnership
 								enquiry, in line with the
 								<a
 									href="/privacy"

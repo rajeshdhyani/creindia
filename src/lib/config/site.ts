@@ -15,8 +15,8 @@ export interface SocialLinkItem extends ExternalLinkItem {
 }
 
 export const SITE_INFO = {
-	name: 'CREIndia',
-	legalName: 'JH CREIndia Foundation',
+	name: 'CreIndia',
+	legalName: 'JH CreIndia Foundation',
 	descriptor: 'A public-health and One Health organisation.',
 	address: 'IIT Guwahati, Guwahati, Assam, India',
 	phoneDisplay: '(+91) 9181936406',
@@ -51,7 +51,7 @@ export const DONATE_CTA: NavItem = {
 
 export const PORTAL_LINKS: readonly ExternalLinkItem[] = [
 	{ label: 'Superadmin Portal', href: 'https://superadmin.CREIndia.org/login' },
-	{ label: 'CREIndia Admin', href: 'https://creadmin.CREIndia.org/login' },
+	{ label: 'CreIndia Admin', href: 'https://creadmin.CREIndia.org/login' },
 	{ label: 'Organisation Admin', href: 'https://orgadmin.CREIndia.org/login' },
 	{ label: 'Data Analysis Portal', href: 'https://dataanalysis.CREIndia.org/login' }
 ] as const;

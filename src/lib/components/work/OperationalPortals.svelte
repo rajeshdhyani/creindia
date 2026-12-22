@@ -26,8 +26,8 @@
 		},
 		'https://creadmin.CREIndia.org/login': {
 			description:
-				'Manage CRE India organisational field operations, district campaigns, survey tracks, and staff access.',
-			ctaLabel: 'Open CREIndia Admin',
+				'Manage CreIndia organisational field operations, district campaigns, survey tracks, and staff access.',
+			ctaLabel: 'Open CreIndia Admin',
 			badgeLabel: 'Operations',
 			badgeVariant: 'success'
 		},
@@ -56,7 +56,7 @@
 				// Keep raw href if URL parsing fails
 			}
 			const meta = portalMetadata[link.href] ?? {
-				description: 'External operational portal supporting CRE India field programmes.',
+				description: 'External operational portal supporting CreIndia field programmes.',
 				ctaLabel: `Open ${link.label}`,
 				badgeLabel: 'External Portal',
 				badgeVariant: 'neutral' as const

@@ -21,16 +21,13 @@
 	const heroImageAlt = $derived(
 		data.kind === 'programme' ? data.item.imageAlt : data.item.heroImageAlt
 	);
-	const useContainFit = $derived(
-		data.item.slug === 'community-education-iec' || data.item.slug === 'panchkula'
-	);
 	const ogImageUrl = $derived(`https://CREIndia.org${encodeURI(heroImageUrl)}`);
 </script>
 
 <svelte:head>
-	<title>{headingTitle} — Our Work | CRE India</title>
+	<title>{headingTitle} — Our Work | CreIndia</title>
 	<meta name="description" content={data.item.summary} />
-	<meta property="og:title" content="{headingTitle} — Our Work | CRE India" />
+	<meta property="og:title" content="{headingTitle} — Our Work | CreIndia" />
 	<meta property="og:description" content={data.item.summary} />
 	<meta property="og:type" content="article" />
 	<meta property="og:url" content="https://CREIndia.org/work/{data.item.slug}" />
@@ -67,7 +64,7 @@
 		</nav>
 
 		<div class="grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
-			<div class="space-y-5 lg:col-span-6">
+			<div class="space-y-5 lg:col-span-5">
 				<div class="flex flex-wrap items-center gap-2.5">
 					{#if data.kind === 'programme'}
 						<Badge variant="info">Programme {data.item.number}</Badge>
@@ -128,19 +125,15 @@
 				{/if}
 			</div>
 
-			<div class="lg:col-span-6">
+			<div class="lg:col-span-7">
 				<div
-					class="cre-zoom-frame aspect-[16/10] w-full rounded-[var(--cre-radius-lg)] border border-white/20 {useContainFit
-						? 'bg-white p-3'
-						: 'bg-[var(--cre-navy-950)]'}"
+					class="cre-zoom-frame w-full overflow-hidden rounded-[var(--cre-radius-lg)] border border-white/20"
 				>
 					<img
 						src={heroImageUrl}
 						alt={heroImageAlt}
 						decoding="async"
-						class="h-full w-full rounded-[var(--cre-radius-sm)] {useContainFit
-							? 'object-contain object-center'
-							: 'object-cover object-center'}"
+						class="block h-auto w-full rounded-[var(--cre-radius-sm)]"
 					/>
 				</div>
 			</div>
@@ -216,7 +209,7 @@
 					Related Research & Open-Access Resources
 				</h2>
 				<p class="text-sm text-[var(--cre-text-secondary)]">
-					Inspect peer-reviewed publications, multilingual IEC materials, and CRE India’s nine-step
+					Inspect peer-reviewed publications, multilingual IEC materials, and CreIndia’s nine-step
 					field survey protocol.
 				</p>
 			</div>
@@ -342,7 +335,7 @@
 				Support rabies elimination and One Health capacity in India
 			</h2>
 			<p class="text-base leading-relaxed text-[var(--cre-text-secondary)]">
-				Work with JH CREIndia Foundation on district partnerships, institutional grants, or direct
+				Work with JH CreIndia Foundation on district partnerships, institutional grants, or direct
 				community vaccination funding.
 			</p>
 		</div>

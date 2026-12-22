@@ -45,7 +45,7 @@ describe('/resources Knowledge & Publications Hub', () => {
 		const { container } = render(Page, { data: getPageData() });
 
 		expect(document.title).toContain('Resources');
-		expect(document.title).toContain('CRE India');
+		expect(document.title).toContain('CreIndia');
 
 		const canonical = document.head.querySelector('link[rel="canonical"]');
 		expect(canonical).toHaveAttribute('href', 'https://CREIndia.org/resources');
@@ -212,7 +212,7 @@ describe('/resources Knowledge & Publications Hub', () => {
 		expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
 
 		const translationLink = panelScope.getByRole('link', { name: 'Request regional translation' });
-		expect(translationLink.getAttribute('href')).toMatch(/^mailto:info@CREIndia\.org/);
+		expect(translationLink.getAttribute('href')).toMatch(/^mailto:info@CreIndia\.org/);
 
 		assertNoAntiSlopArtifacts(container);
 	});

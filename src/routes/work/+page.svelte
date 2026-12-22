@@ -46,12 +46,12 @@
 </script>
 
 <svelte:head>
-	<title>Our Work — Programmes, Field Sites & Portals | CRE India</title>
+	<title>Our Work — Programmes, Field Sites & Portals | CreIndia</title>
 	<meta
 		name="description"
-		content="Explore CRE India's six One Health programmes, field implementation sites across Assam, Haryana, Maharashtra, and Meghalaya, the 9-step free-roaming dog enumeration workflow, and operational digital portals."
+		content="Explore CreIndia's six One Health programmes, field implementation sites across Assam, Haryana, Maharashtra, and Meghalaya, the 9-step free-roaming dog enumeration workflow, and operational digital portals."
 	/>
-	<meta property="og:title" content="Our Work — Programmes, Field Sites & Portals | CRE India" />
+	<meta property="og:title" content="Our Work — Programmes, Field Sites & Portals | CreIndia" />
 	<meta
 		property="og:description"
 		content="Six One Health programmes, verified district case studies, GPS/QR dog enumeration methodology, and operational field portals."
@@ -69,7 +69,7 @@
 	<div class="grid grid-cols-1 items-start gap-10 lg:grid-cols-12" data-enter>
 		<div class="space-y-6 lg:col-span-7">
 			<p class="text-xs font-bold tracking-widest text-[var(--cre-saffron-300)] uppercase">
-				JH CREIndia Foundation · One Health Implementation
+				JH CreIndia Foundation · One Health Implementation
 			</p>
 			<h1
 				id="work-page-heading"
@@ -108,7 +108,7 @@
 				<h2 class="text-base font-bold text-white">
 					{data.flagshipGrant.funder}
 				</h2>
-				<p class="text-sm leading-relaxed text-white/85">
+				<p class="text-[1.00625rem] leading-relaxed text-white/85">
 					“{data.flagshipGrant.title}” — hosted at IIT Guwahati with partners including University
 					of Bern, University of Sydney, Swiss TPH, University of Glasgow, and GMCH.
 				</p>
@@ -118,7 +118,7 @@
 				<p class="text-xs font-bold tracking-wide text-[var(--cre-teal-200)] uppercase">
 					{data.trackingTailsProject.funder}
 				</p>
-				<p class="mt-1 text-sm leading-relaxed text-white/85">
+				<p class="mt-1 text-[1.00625rem] leading-relaxed text-white/85">
 					<strong class="font-semibold text-white">{data.trackingTailsProject.title}</strong> —
 					led by {data.trackingTailsProject.leadInstitution} across
 					{data.trackingTailsProject.countries.join(', ')}, with {data.trackingTailsProject.indiaPartner}
@@ -147,23 +147,19 @@
 
 		<div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
 			{#each data.programmes as programme (programme.slug)}
-				{@const isPortraitPoster = programme.slug === 'community-education-iec'}
 				<article
 					class="cre-card-link flex flex-col overflow-hidden rounded-[var(--cre-radius-lg)] border border-[var(--cre-border-subtle)] bg-[var(--cre-bg-surface)]"
 				>
 					<div
-						class="cre-zoom-frame aspect-[16/10] w-full border-b border-[var(--cre-border-subtle)] {isPortraitPoster
-							? 'bg-[var(--cre-sand-50)] p-2'
-							: 'bg-[var(--cre-bg-muted)]'}"
+						class="cre-zoom-frame aspect-[16/10] w-full border-b border-[var(--cre-border-subtle)] bg-[var(--cre-bg-muted)]"
 					>
 						<img
 							src={programme.imageUrl}
 							alt={programme.imageAlt}
 							loading="lazy"
 							decoding="async"
-							class="h-full w-full {isPortraitPoster
-								? 'object-contain object-center'
-								: 'object-cover object-center'}"
+							sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+							class="h-full w-full object-cover object-center"
 						/>
 					</div>
 
@@ -175,7 +171,7 @@
 							<h3 class="text-xl font-bold leading-snug text-[var(--cre-text-brand)]">
 								{programme.title}
 							</h3>
-							<p class="text-sm leading-relaxed text-[var(--cre-text-secondary)]">
+							<p class="text-[1.00625rem] leading-relaxed text-[var(--cre-text-secondary)]">
 								{programme.summary}
 							</p>
 						</div>
@@ -253,23 +249,19 @@
 		<div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
 			{#each filteredSites as site (site.slug)}
 				{@const meta = statusMeta[site.status]}
-				{@const isWideChart = site.slug === 'panchkula'}
 				<article
 					class="cre-card-link flex flex-col overflow-hidden rounded-[var(--cre-radius-lg)] border border-[var(--cre-border-subtle)] bg-[var(--cre-bg-surface)]"
 				>
 					<div
-						class="cre-zoom-frame aspect-[16/10] w-full border-b border-[var(--cre-border-subtle)] {isWideChart
-							? 'bg-white p-2'
-							: 'bg-[var(--cre-bg-muted)]'}"
+						class="cre-zoom-frame aspect-[16/10] w-full border-b border-[var(--cre-border-subtle)] bg-[var(--cre-bg-muted)]"
 					>
 						<img
 							src={site.heroImageUrl}
 							alt={site.heroImageAlt}
 							loading="lazy"
 							decoding="async"
-							class="h-full w-full {isWideChart
-								? 'object-contain object-center'
-								: 'object-cover object-center'}"
+							sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+							class="h-full w-full object-cover object-center"
 						/>
 					</div>
 
@@ -289,7 +281,7 @@
 								</p>
 							</div>
 
-							<p class="text-sm leading-relaxed text-[var(--cre-text-secondary)]">
+							<p class="text-[1.00625rem] leading-relaxed text-[var(--cre-text-secondary)]">
 								{site.summary}
 							</p>
 						</div>

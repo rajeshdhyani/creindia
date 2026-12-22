@@ -69,12 +69,12 @@ export interface PrivacySection {
 }
 
 export const UPI_DETAILS: UpiDetailsConfig = {
-	accountName: 'JH CREIndia Foundation',
+	accountName: 'JH CreIndia Foundation',
 	upiId: 'CREIndia@sbi',
-	qrImage: '/media/official/QR_CREIndia.png',
-	qrAlt: 'Official JH CREIndia Foundation UPI QR code for CREIndia@sbi',
-	upiBannerImage: '/media/official/CREIndia_upi_id.png',
-	upiBannerAlt: 'JH CREIndia Foundation official UPI handle CREIndia@sbi',
+	qrImage: '/media/official/QR_CreIndia.png',
+	qrAlt: 'Official JH CreIndia Foundation UPI QR code for CREIndia@sbi',
+	upiBannerImage: '/media/official/CreIndia_upi_id.png',
+	upiBannerAlt: 'JH CreIndia Foundation official UPI handle CREIndia@sbi',
 	receiptEmail: 'info@CREIndia.org'
 } as const;
 
@@ -93,7 +93,7 @@ export const CONTACT_EXTENDED: ContactExtendedConfig = {
 } as const;
 
 export const SECTION_8_DISCLOSURE =
-	'JH CREIndia Foundation is a registered Section 8 non-profit organisation in India hosted within the IIT Guwahati public-health ecosystem. Eligible donations qualify for tax-exemption documentation under applicable Indian law. Donors and institutional partners may request formal receipts and statutory certificates by emailing info@CREIndia.org or submitting the receipt acknowledgement form.' as const;
+	'JH CreIndia Foundation is a registered Section 8 non-profit organisation in India hosted within the IIT Guwahati public-health ecosystem. Eligible donations qualify for tax-exemption documentation under applicable Indian law. Donors and institutional partners may request formal receipts and statutory certificates by emailing info@CREIndia.org or submitting the receipt acknowledgement form.' as const;
 
 export const DONATION_IMPACT_AREAS: readonly DonationImpactArea[] = [
 	{
@@ -129,7 +129,7 @@ export const DONATION_IMPACT_AREAS: readonly DonationImpactArea[] = [
 export const CSR_PARTNERSHIP_BRIEF: CsrPartnershipBrief = {
 	heading: 'Institutional & CSR Partnership Brief',
 	summary:
-		'JH CREIndia Foundation partners with CSR foundations, state health and veterinary departments, academic institutions, and civil-society organisations to deliver accountable One Health — the connected health of people, animals, and the environment — programmes across India.',
+		'JH CreIndia Foundation partners with CSR foundations, state health and veterinary departments, academic institutions, and civil-society organisations to deliver accountable One Health — the connected health of people, animals, and the environment — programmes across India.',
 	credentials: [
 		{
 			label: 'Section 8 legal structure',
@@ -242,7 +242,7 @@ export const PRIVACY_SECTIONS: readonly PrivacySection[] = [
 		id: 'who-we-are',
 		title: 'Who We Are & Scope',
 		paragraphs: [
-			'This Privacy and Data Ethics Policy applies to the public website operated by JH CREIndia Foundation (CRE India — Collaborate for Rabies Eradication India), a registered Section 8 non-profit organisation in India hosted within the Indian Institute of Technology Guwahati (IIT Guwahati) public-health ecosystem.',
+			'This Privacy and Data Ethics Policy applies to the public website operated by JH CreIndia Foundation (CreIndia — Collaborate for Rabies Eradication India), a registered Section 8 non-profit organisation in India hosted within the Indian Institute of Technology Guwahati (IIT Guwahati) public-health ecosystem.',
 			'We collect only the information necessary to respond to enquiries, coordinate volunteering and institutional partnerships, send requested updates, and prepare donor acknowledgement records. For any question about this policy, email info@CREIndia.org.'
 		]
 	},
@@ -272,7 +272,7 @@ export const PRIVACY_SECTIONS: readonly PrivacySection[] = [
 		id: 'research-and-field-ethics',
 		title: 'Field Research, Community Photography & One Health Data Ethics',
 		paragraphs: [
-			'JH CREIndia Foundation operates under formal research ethics and humane public-health standards aligned with One Health — the connected health of people, animals, and the environment.',
+			'JH CreIndia Foundation operates under formal research ethics and humane public-health standards aligned with One Health — the connected health of people, animals, and the environment.',
 			'Human participant studies, interviews, and community stories published on this website are collected with informed consent and respect for community dignity. GPS coordinates and QR dog profiles in our digital surveillance records track vaccinated free-roaming dogs and public vaccination sites — never the private movements of individual citizens.'
 		]
 	},
@@ -301,7 +301,7 @@ export const PRIVACY_SECTIONS: readonly PrivacySection[] = [
 		title: 'Policy Updates & Grievance Contact',
 		paragraphs: [
 			'We review this policy periodically as our field programmes and digital tools evolve. Any material update will be reflected on this page alongside the revised effective date above.',
-			'Privacy enquiries, data requests, and grievances may be directed to JH CREIndia Foundation, Indian Institute of Technology Guwahati (IIT Guwahati), Guwahati, Assam, India — email info@CREIndia.org or telephone (+91) 9181936406.'
+			'Privacy enquiries, data requests, and grievances may be directed to JH CreIndia Foundation, Indian Institute of Technology Guwahati (IIT Guwahati), Guwahati, Assam, India — email info@CREIndia.org or telephone (+91) 9181936406.'
 		]
 	}
 ] as const;

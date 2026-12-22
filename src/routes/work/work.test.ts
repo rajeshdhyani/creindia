@@ -68,6 +68,14 @@ describe('/work hub page', () => {
 			const link = programmesSection.querySelector(`a[href="/work/${programme.slug}"]`);
 			expect(link).toBeTruthy();
 		}
+		for (const image of programmesSection.querySelectorAll('img')) {
+			expect(image).toHaveClass('h-full', 'w-full', 'object-cover');
+			expect(image.parentElement).toHaveClass('aspect-[16/10]');
+		}
+		const posterFrame = programmesSection
+			.querySelector('img[src*="Compassion.jpg"]')
+			?.parentElement;
+		expect(posterFrame).toHaveClass('aspect-[16/10]');
 
 		const sitesSection = container.querySelector('#field-sites') as HTMLElement;
 		expect(sitesSection).toBeTruthy();
@@ -83,6 +91,12 @@ describe('/work hub page', () => {
 			expect(sitesSection.querySelector(`a[href="/work/${slug}"]`)).toBeTruthy();
 		}
 		expect(FIELD_SITES).toHaveLength(6);
+		for (const image of sitesSection.querySelectorAll('img')) {
+			expect(image).toHaveClass('h-full', 'w-full', 'object-cover');
+			expect(image.parentElement).toHaveClass('aspect-[16/10]');
+		}
+		const chartFrame = sitesSection.querySelector('img[src*="Panchkula"]')?.parentElement;
+		expect(chartFrame).toHaveClass('aspect-[16/10]');
 
 		const filterGroup = within(sitesSection).getByRole('group', {
 			name: /Filter field sites by state/i
@@ -234,6 +248,21 @@ describe('/work/[slug] load and detail page', () => {
 				expect(extLink).toHaveAttribute('rel', 'noopener noreferrer');
 			}
 
+			unmount();
+		}
+	});
+
+	it('renders detail images at their native proportions and uses the wider image column', () => {
+		for (const slug of ['dog-mediated-rabies', 'community-education-iec', 'panchkula']) {
+			const { container, unmount } = render(DetailPage, {
+				data: getDetailData(slug)
+			});
+			const image = container.querySelector('img');
+			expect(image).toHaveClass('h-auto', 'w-full');
+			expect(image?.parentElement?.className).not.toMatch(/aspect-/);
+			expect(container.querySelector('.lg\\:col-span-7')).toContainElement(
+				image as HTMLImageElement
+			);
 			unmount();
 		}
 	});

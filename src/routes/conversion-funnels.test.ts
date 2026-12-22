@@ -167,10 +167,10 @@ describe('/donate server action and page', () => {
 		expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(
 			'Support rabies elimination and One Health in India'
 		);
-		expect(container.textContent).toContain('JH CREIndia Foundation');
+		expect(container.textContent).toContain('JH CreIndia Foundation');
 		expect(container.textContent).toContain('Section 8');
 
-		const qrImg = container.querySelector('img[src="/media/official/QR_CREIndia.png"]');
+		const qrImg = container.querySelector('img[src="/media/official/QR_CreIndia.png"]');
 		expect(qrImg).not.toBeNull();
 
 		expect(container.textContent).toContain('CREIndia@sbi');

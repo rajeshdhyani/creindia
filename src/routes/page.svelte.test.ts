@@ -41,17 +41,17 @@ describe('+page.svelte (Flagship 9-Section Homepage)', () => {
 		document.head.querySelectorAll('script[type="application/ld+json"]').forEach((el) => el.remove());
 	});
 
-	it('renders valid SEO head tags and Organization JSON-LD for JH CREIndia Foundation', () => {
+	it('renders valid SEO head tags and Organization JSON-LD for JH CreIndia Foundation', () => {
 		render(Page, { data: getPageData() });
 
-		expect(document.title).toContain('CREIndia');
-		expect(document.title).toContain('JH CREIndia Foundation');
+		expect(document.title).toContain('CreIndia');
+		expect(document.title).toContain('JH CreIndia Foundation');
 
 		const canonical = document.head.querySelector('link[rel="canonical"]');
 		expect(canonical).toHaveAttribute('href', 'https://CREIndia.org/');
 
 		const description = document.head.querySelector('meta[name="description"]');
-		expect(description?.getAttribute('content')).toContain('JH CREIndia Foundation');
+		expect(description?.getAttribute('content')).toContain('JH CreIndia Foundation');
 
 		const ogTitle = document.head.querySelector('meta[property="og:title"]');
 		expect(ogTitle?.getAttribute('content')).toContain('Stopping rabies at the source');
@@ -67,8 +67,8 @@ describe('+page.svelte (Flagship 9-Section Homepage)', () => {
 		const parsed = JSON.parse(jsonLdEl?.textContent ?? '{}');
 		expect(parsed['@context']).toBe('https://schema.org');
 		expect(parsed['@type']).toEqual(expect.arrayContaining(['NGO', 'Organization']));
-		expect(parsed.name).toBe('JH CREIndia Foundation');
-		expect(parsed.alternateName).toBe('CREIndia');
+		expect(parsed.name).toBe('JH CreIndia Foundation');
+		expect(parsed.alternateName).toBe('CreIndia');
 		expect(parsed.url).toBe('https://CREIndia.org');
 		expect(parsed.email).toBe('info@CREIndia.org');
 		expect(parsed.telephone).toBe('+919181936406');
@@ -130,7 +130,7 @@ describe('+page.svelte (Flagship 9-Section Homepage)', () => {
 		const mission = container.querySelector('#mission') as HTMLElement;
 		expect(mission).not.toBeNull();
 
-		expect(mission.textContent).toContain('JH CREIndia Foundation');
+		expect(mission.textContent).toContain('JH CreIndia Foundation');
 		expect(mission.textContent).toMatch(/Indian Institute of Technology Guwahati|IIT Guwahati/i);
 		expect(mission.textContent).toContain('DBT Wellcome Trust India Alliance');
 		expect(mission.textContent).toContain('Tracking Tails');

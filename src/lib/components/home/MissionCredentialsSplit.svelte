@@ -9,7 +9,7 @@
 
 	let {
 		imageUrl = '/media/Find Us/Udalguri District, Assam/15.jpeg',
-		imageAlt = 'CRE India field researchers and team lead gathered outside the Office of the Joint Director of Health Services in Udalguri, Assam'
+		imageAlt = 'CreIndia field researchers and team lead gathered outside the Office of the Joint Director of Health Services in Udalguri, Assam'
 	}: Props = $props();
 </script>
 
@@ -28,7 +28,7 @@
 
 			<p class="mt-5 max-w-[60ch] text-base leading-relaxed text-[var(--cre-text-secondary)]">
 				{ORGANIZATION.mission} Operating as <strong>{ORGANIZATION.legalName}</strong>, a registered
-				Section 8 non-profit organisation, CREIndia bridges academic research, district veterinary
+				Section 8 non-profit organisation, CreIndia bridges academic research, district veterinary
 				and health departments, and local communities to stop preventable harm early.
 			</p>
 

@@ -7,12 +7,12 @@ export const load: PageLoad = () => {
 		teamMembers: TEAM_MEMBERS,
 		collaborators: ALL_PARTNERS,
 		seo: {
-			title: 'About Us — CRE India | JH CREIndia Foundation',
+			title: 'About Us — CreIndia | JH CreIndia Foundation',
 			description:
-				'Learn about JH CREIndia Foundation (CRE India), our One Health mission to eliminate dog-mediated rabies in India, institutional partners, Section 8 transparency, and 20-member multidisciplinary team.',
-			ogTitle: 'About Us — CRE India | JH CREIndia Foundation',
+				'Learn about JH CreIndia Foundation (CreIndia), our One Health mission to eliminate dog-mediated rabies in India, institutional partners, Section 8 transparency, and 20-member multidisciplinary team.',
+			ogTitle: 'About Us — CreIndia | JH CreIndia Foundation',
 			ogDescription:
-				'Evidence that works where life happens: JH CREIndia Foundation’s mission, strategic pillars, research ecosystem, and team of 20 specialists and alumni.',
+				'Evidence that works where life happens: JH CreIndia Foundation’s mission, strategic pillars, research ecosystem, and team of 20 specialists and alumni.',
 			ogType: 'website',
 			ogImage: '/media/banner/2.jpeg',
 			canonical: 'https://CREIndia.org/about'

@@ -5,18 +5,18 @@
 </script>
 
 <svelte:head>
-	<title>Privacy, Data Ethics &amp; Donor Transparency — CREIndia</title>
+	<title>Privacy, Data Ethics &amp; Donor Transparency — CreIndia</title>
 	<meta
 		name="description"
-		content="Plain-English Privacy, Data Ethics & Donor Transparency Policy for JH CREIndia Foundation covering website enquiries, UPI donor privacy, and One Health field research ethics."
+		content="Plain-English Privacy, Data Ethics & Donor Transparency Policy for JH CreIndia Foundation covering website enquiries, UPI donor privacy, and One Health field research ethics."
 	/>
 	<meta
 		property="og:title"
-		content="Privacy, Data Ethics &amp; Donor Transparency — CREIndia"
+		content="Privacy, Data Ethics &amp; Donor Transparency — CreIndia"
 	/>
 	<meta
 		property="og:description"
-		content="How JH CREIndia Foundation collects, safeguards, and handles enquiry data, UPI donation acknowledgements, and One Health field records."
+		content="How JH CreIndia Foundation collects, safeguards, and handles enquiry data, UPI donation acknowledgements, and One Health field records."
 	/>
 	<meta property="og:type" content="website" />
 	<meta property="og:url" content="https://CREIndia.org/privacy" />
@@ -126,7 +126,7 @@
 		</div>
 
 		<div class="flex flex-wrap gap-3">
-			<Button href="/contact" variant="primary">Contact CREIndia</Button>
+			<Button href="/contact" variant="primary">Contact CreIndia</Button>
 			<Button href="/donate" variant="accent">Donate to the mission</Button>
 		</div>
 	</div>

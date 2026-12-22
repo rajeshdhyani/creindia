@@ -18,12 +18,12 @@
 </script>
 
 <svelte:head>
-	<title>News, Conferences &amp; Field Dispatches | CRE India</title>
+	<title>News, Conferences &amp; Field Dispatches | CreIndia</title>
 	<meta
 		name="description"
-		content="Chronological record of JH CREIndia Foundation's international scientific conferences, frontline veterinary and school workshops, partnerships, The Hindu coverage, and field dispatches across India."
+		content="Chronological record of JH CreIndia Foundation's international scientific conferences, frontline veterinary and school workshops, partnerships, The Hindu coverage, and field dispatches across India."
 	/>
-	<meta property="og:title" content="News, Conferences & Field Dispatches | CRE India" />
+	<meta property="og:title" content="News, Conferences & Field Dispatches | CreIndia" />
 	<meta
 		property="og:description"
 		content="Verified milestones from Nature Conference 2026, IWEC 2026, RIB 2025, World Veterinary Congress 2026, The Hindu national feature, and One Health field essays."
@@ -36,7 +36,7 @@
 <Section ground="mist" ariaLabelledby="news-hero-heading" padded={false} class="py-16 md:py-24">
 	<div class="max-w-3xl" data-enter>
 		<p class="text-xs font-bold tracking-[0.12em] text-[var(--cre-text-brand)] uppercase sm:text-sm">
-			JH CREIndia Foundation · Updates &amp; Media
+			JH CreIndia Foundation · Updates &amp; Media
 		</p>
 		<h1
 			id="news-hero-heading"

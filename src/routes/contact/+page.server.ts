@@ -47,7 +47,7 @@ export const actions = {
 			success: true as const,
 			referenceId,
 			message:
-				'Thank you for reaching out to JH CREIndia Foundation. Your enquiry has been recorded.',
+				'Thank you for reaching out to JH CreIndia Foundation. Your enquiry has been recorded.',
 			subject: result.data.subject,
 			note: 'Save this reference ID. Automated inbox delivery is not enabled in this preview build; for urgent field or media enquiries please email info@CREIndia.org or call (+91) 9181936406.'
 		};

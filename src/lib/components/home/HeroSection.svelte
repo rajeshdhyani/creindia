@@ -40,7 +40,7 @@
 			</h1>
 
 			<p class="mt-5 max-w-[58ch] text-base leading-relaxed text-[var(--cre-text-secondary)] sm:text-lg">
-				CREIndia turns One Health evidence into the connected health of people, animals,
+				CreIndia turns One Health evidence into the connected health of people, animals,
 				and the environment into vaccination, surveillance, and community action across India.
 			</p>
 

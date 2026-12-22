@@ -14,7 +14,7 @@ describe('/impact (+page.svelte)', () => {
 	it('renders SEO head metadata uniquely for /impact', () => {
 		render(Page, { data: getPageData() });
 
-		expect(document.title).toBe('Impact & Evidence — Verified One Health Outputs | CRE India');
+		expect(document.title).toBe('Impact & Evidence — Verified One Health Outputs | CreIndia');
 
 		const canonical = document.head.querySelector('link[rel="canonical"]');
 		expect(canonical).toHaveAttribute('href', 'https://CREIndia.org/impact');

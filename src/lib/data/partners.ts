@@ -88,7 +88,7 @@ export const NAMED_FUNDERS_AND_PARTNERS: readonly Partner[] = [
 		relationship: 'Primary Fellowship Funder',
 		category: 'funder',
 		contextNote:
-			'Funds the Clinical & Public Health Intermediate Fellowship supporting CRE India flagship dog-mediated rabies elimination research hosted at IIT Guwahati.'
+			'Funds the Clinical & Public Health Intermediate Fellowship supporting CreIndia flagship dog-mediated rabies elimination research hosted at IIT Guwahati.'
 	},
 	{
 		id: 'snsf',
@@ -97,7 +97,7 @@ export const NAMED_FUNDERS_AND_PARTNERS: readonly Partner[] = [
 		relationship: 'Tracking Tails Funder',
 		category: 'funder',
 		contextNote:
-			'Funds the multinational Tracking Tails study linking Uganda, Chad, India, Indonesia, and Switzerland with JH CREIndia Foundation as the India partner.'
+			'Funds the multinational Tracking Tails study linking Uganda, Chad, India, Indonesia, and Switzerland with JH CreIndia Foundation as the India partner.'
 	},
 	{
 		id: 'swiss-tph',

@@ -152,7 +152,7 @@ export const PROGRAMMES: readonly Programme[] = [
 		],
 		imageUrl: '/media/IEC/Posters/English/Compassion.jpg',
 		imageAlt:
-			'CRE India English IEC poster promoting compassionate coexistence with free-roaming dogs and rabies prevention',
+			'CreIndia English IEC poster promoting compassionate coexistence with free-roaming dogs and rabies prevention',
 		ctaLabel: 'Explore community education',
 		relatedSiteSlugs: ['udalguri', 'kamrup-metro', 'panchkula', 'baramati'],
 		relatedPublicationIds: [],

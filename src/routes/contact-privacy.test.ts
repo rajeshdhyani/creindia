@@ -182,7 +182,7 @@ describe('/contact page rendering', () => {
 	it('displays verified IIT Guwahati contact details, WhatsApp, quick links, and accessible lazy map', () => {
 		const { container } = render(ContactPage);
 
-		expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Contact CREIndia');
+		expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Contact CreIndia');
 		expect(container.textContent).toContain('IIT Guwahati');
 		expect(container.innerHTML).not.toContain('7738088699');
 
@@ -294,7 +294,7 @@ describe('/contact page rendering', () => {
 				referenceId: 'MSG-20261219-AB12CD',
 				subject: 'Research enquiry',
 				message:
-					'Thank you for reaching out to JH CREIndia Foundation. Your enquiry has been recorded.',
+					'Thank you for reaching out to JH CreIndia Foundation. Your enquiry has been recorded.',
 				note: 'Save this reference ID.'
 			}
 		});
@@ -304,7 +304,7 @@ describe('/contact page rendering', () => {
 		expect(status).toHaveTextContent('Research enquiry');
 
 		await fireEvent.click(screen.getByRole('button', { name: 'Send another message' }));
-		expect(screen.getByRole('button', { name: 'Send message to CREIndia' })).toBeInTheDocument();
+		expect(screen.getByRole('button', { name: 'Send message to CreIndia' })).toBeInTheDocument();
 	});
 });
 
@@ -319,7 +319,7 @@ describe('/privacy page rendering', () => {
 		const text = container.textContent ?? '';
 		expect(text).toContain(PRIVACY_EFFECTIVE_DATE);
 		expect(text).toContain('19 December 2026');
-		expect(text).toContain('JH CREIndia Foundation');
+		expect(text).toContain('JH CreIndia Foundation');
 		expect(text).toContain('Section 8');
 		expect(text).toContain('info@CREIndia.org');
 
@@ -327,7 +327,7 @@ describe('/privacy page rendering', () => {
 			'href',
 			'mailto:info@CREIndia.org'
 		);
-		expect(screen.getByRole('link', { name: 'Contact CREIndia' })).toHaveAttribute(
+		expect(screen.getByRole('link', { name: 'Contact CreIndia' })).toHaveAttribute(
 			'href',
 			'/contact'
 		);

@@ -20,7 +20,7 @@
 			>
 				<img
 					src="/brand/logos/CREIndia-logo-symbol-on-blue.svg"
-					alt="CREIndia symbol"
+					alt="CreIndia symbol"
 					width="48"
 					height="48"
 					class="h-12 w-12 shrink-0"

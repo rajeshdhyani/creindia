@@ -24,12 +24,12 @@ describe('/about route & TeamDirectory', () => {
 	it('renders unique SEO metadata, single h1, rewritten MoSCoW narrative, credentials, Section 8 transparency, and Work With Us CTAs', () => {
 		const { container } = render(AboutPage, { data: getPageData() });
 
-		expect(document.title).toBe('About Us — CRE India | JH CREIndia Foundation');
+		expect(document.title).toBe('About Us — CreIndia | JH CreIndia Foundation');
 		expect(document.head.querySelector('meta[name="description"]')?.getAttribute('content')).toContain(
-			'JH CREIndia Foundation'
+			'JH CreIndia Foundation'
 		);
 		expect(document.head.querySelector('meta[property="og:title"]')?.getAttribute('content')).toBe(
-			'About Us — CRE India | JH CREIndia Foundation'
+			'About Us — CreIndia | JH CreIndia Foundation'
 		);
 		expect(
 			document.head.querySelector('meta[property="og:description"]')?.getAttribute('content')

@@ -129,12 +129,12 @@
 </script>
 
 <svelte:head>
-	<title>Donate to JH CREIndia Foundation — CREIndia</title>
+	<title>Donate to JH CreIndia Foundation — CreIndia</title>
 	<meta
 		name="description"
-		content="Support dog-mediated rabies elimination and One Health fieldwork in India via JH CREIndia Foundation's official UPI handle CREIndia@sbi and request formal donor receipt acknowledgement."
+		content="Support dog-mediated rabies elimination and One Health fieldwork in India via JH CreIndia Foundation's official UPI handle CREIndia@sbi and request formal donor receipt acknowledgement."
 	/>
-	<meta property="og:title" content="Donate to JH CREIndia Foundation — CREIndia" />
+	<meta property="og:title" content="Donate to JH CreIndia Foundation — CreIndia" />
 	<meta
 		property="og:description"
 		content="Direct UPI giving (CREIndia@sbi), Section 8 disclosure, verified field priorities, CSR partnership brief, and tax-exemption receipt acknowledgement requests."
@@ -212,7 +212,7 @@
 			<p
 				class="rounded-[var(--cre-radius-md)] border border-[var(--cre-border-subtle)] bg-[var(--cre-bg-subtle)] p-4 text-sm leading-relaxed text-[var(--cre-text-secondary)]"
 			>
-				JH CREIndia Foundation never asks for UPI PINs, card details, or passwords on this website.
+				JH CreIndia Foundation never asks for UPI PINs, card details, or passwords on this website.
 				After completing your transfer,
 				<a
 					href="#receipt-request"
@@ -309,7 +309,7 @@
 				>
 					{SITE_INFO.email}
 				</a>
-				to request JH CREIndia Foundation compliance records directly.
+				to request JH CreIndia Foundation compliance records directly.
 			</p>
 		</div>
 	</div>

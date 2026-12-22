@@ -24,7 +24,7 @@ export interface ImpactMetric {
 export const METRICS_LAST_UPDATED = 'September 2026';
 
 export const METRICS_SUMMARY_NOTE =
-	'All figures reflect audited CRE India field databases, published newsletters, and archived peer-reviewed records — no estimates or placeholder projections.';
+	'All figures reflect audited CreIndia field databases, published newsletters, and archived peer-reviewed records — no estimates or placeholder projections.';
 
 export const PRIMARY_METRICS: readonly ImpactMetric[] = [
 	{
@@ -33,7 +33,7 @@ export const PRIMARY_METRICS: readonly ImpactMetric[] = [
 		displayValue: '1,325',
 		label: 'Free-roaming & community dogs vaccinated',
 		context: 'Logged with 100% GPS and QR digital tracking across active field survey zones',
-		sourceCitation: 'CRE India field database (dashboard.php)',
+		sourceCitation: 'CreIndia field database (dashboard.php)',
 		asOf: '2025–2026',
 		group: 'primary',
 		category: 'vaccination'
@@ -57,7 +57,7 @@ export const PRIMARY_METRICS: readonly ImpactMetric[] = [
 		label: 'Peer-reviewed publications',
 		context:
 			'Rabies epidemiology, free-roaming dog ecology, One Health economics, and public health (2006–2026)',
-		sourceCitation: 'CRE India publication archive & News & Views Issue 03',
+		sourceCitation: 'CreIndia publication archive & News & Views Issue 03',
 		asOf: 'September 2026',
 		group: 'primary',
 		category: 'research'
@@ -81,7 +81,7 @@ export const PRIMARY_METRICS: readonly ImpactMetric[] = [
 		displayValue: '63',
 		label: 'Open-access IEC posters & flyers',
 		context: '61 illustrated posters and 2 flyers in Assamese (22), English (22), and Bodo (19)',
-		sourceCitation: 'CRE India IEC visual library',
+		sourceCitation: 'CreIndia IEC visual library',
 		asOf: '2026',
 		group: 'primary',
 		category: 'outreach'
@@ -95,7 +95,7 @@ export const SECONDARY_METRICS: readonly ImpactMetric[] = [
 		displayValue: '570+',
 		label: 'Unique QR dog profiles',
 		context: 'Individually identified free-roaming dogs registered with QR codes and photographs',
-		sourceCitation: 'CRE India field database (dashboard.php:51-57)',
+		sourceCitation: 'CreIndia field database (dashboard.php:51-57)',
 		asOf: '2025–2026',
 		group: 'secondary',
 		category: 'vaccination'
@@ -106,7 +106,7 @@ export const SECONDARY_METRICS: readonly ImpactMetric[] = [
 		displayValue: '500+',
 		label: 'Linked dog image records',
 		context: 'Visual capture histories supporting multi-day re-sighting verification',
-		sourceCitation: 'CRE India field database (dashboard.php:63-69)',
+		sourceCitation: 'CreIndia field database (dashboard.php:63-69)',
 		asOf: '2025–2026',
 		group: 'secondary',
 		category: 'vaccination'
@@ -117,7 +117,7 @@ export const SECONDARY_METRICS: readonly ImpactMetric[] = [
 		displayValue: '4',
 		label: 'Digital survey locations',
 		context: 'Udalguri, Hattigarh Tea Estate, IIT Guwahati Campus, and Shillong',
-		sourceCitation: 'CRE India field database (dashboard.php:39-45)',
+		sourceCitation: 'CreIndia field database (dashboard.php:39-45)',
 		asOf: '2025–2026',
 		group: 'secondary',
 		category: 'footprint'
@@ -128,7 +128,7 @@ export const SECONDARY_METRICS: readonly ImpactMetric[] = [
 		displayValue: '100%',
 		label: 'GPS & QR tracking rate',
 		context: 'Full geolocation and QR-tag traceability for dogs enrolled in digital campaigns',
-		sourceCitation: 'CRE India field database (dashboard.php:75-81)',
+		sourceCitation: 'CreIndia field database (dashboard.php:75-81)',
 		asOf: '2025–2026',
 		group: 'secondary',
 		category: 'vaccination'
@@ -140,7 +140,7 @@ export const SECONDARY_METRICS: readonly ImpactMetric[] = [
 		label: 'Multidisciplinary specialists',
 		context:
 			'Leadership, senior advisors, field veterinarians, public-health researchers, and technical specialists',
-		sourceCitation: 'CRE India roster (director.php, advisors.php, team.php)',
+		sourceCitation: 'CreIndia roster (director.php, advisors.php, team.php)',
 		asOf: '2026',
 		group: 'secondary',
 		category: 'capacity'
@@ -304,7 +304,7 @@ export const SECONDARY_METRICS: readonly ImpactMetric[] = [
 		value: 100000,
 		displayValue: '₹1,00,000',
 		label: 'Meghalaya rabies elimination contribution',
-		context: 'Financial contribution by JH CREIndia Foundation supporting state-level efforts',
+		context: 'Financial contribution by JH CreIndia Foundation supporting state-level efforts',
 		sourceCitation: 'index.php:323, 792–794 (July 2026)',
 		asOf: 'July 2026',
 		group: 'secondary',

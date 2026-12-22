@@ -63,15 +63,15 @@
 </script>
 
 <svelte:head>
-	<title>Contact CREIndia — IIT Guwahati | JH CREIndia Foundation</title>
+	<title>Contact CreIndia — IIT Guwahati | JH CreIndia Foundation</title>
 	<meta
 		name="description"
-		content="Contact JH CREIndia Foundation at IIT Guwahati for One Health research collaborations, district rabies elimination enquiries, media requests, and donor support."
+		content="Contact JH CreIndia Foundation at IIT Guwahati for One Health research collaborations, district rabies elimination enquiries, media requests, and donor support."
 	/>
-	<meta property="og:title" content="Contact CREIndia — IIT Guwahati | JH CREIndia Foundation" />
+	<meta property="og:title" content="Contact CreIndia — IIT Guwahati | JH CreIndia Foundation" />
 	<meta
 		property="og:description"
-		content="Reach JH CREIndia Foundation by email, telephone, WhatsApp, or validated enquiry form. Hosted within the IIT Guwahati public-health ecosystem."
+		content="Reach JH CreIndia Foundation by email, telephone, WhatsApp, or validated enquiry form. Hosted within the IIT Guwahati public-health ecosystem."
 	/>
 	<meta property="og:type" content="website" />
 	<meta property="og:url" content="https://CREIndia.org/contact" />
@@ -87,7 +87,7 @@
 			id="contact-hero-heading"
 			class="mt-4 text-3xl font-bold leading-[1.1] text-[var(--cre-text-brand)] sm:text-5xl"
 		>
-			Contact CREIndia
+			Contact CreIndia
 		</h1>
 		<p class="mt-5 max-w-[62ch] text-base leading-relaxed text-[var(--cre-text-secondary)] sm:text-lg">
 			Reach our team at IIT Guwahati for One Health research collaborations, district rabies
@@ -423,7 +423,7 @@
 
 						<div class="pt-2">
 							<Button type="submit" variant="primary" disabled={submitting}>
-								{submitting ? 'Sending message...' : 'Send message to CREIndia'}
+								{submitting ? 'Sending message...' : 'Send message to CreIndia'}
 							</Button>
 						</div>
 					</form>

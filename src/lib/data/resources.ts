@@ -79,15 +79,15 @@ export const NEWSLETTERS: readonly NewsletterIssue[] = [
 		dateDisplay: '15 August 2025',
 		isoDate: '2025-08-15',
 		highlights: [
-			'Inaugural Independence Day edition summarizing CRE India milestones and impact metrics',
+			'Inaugural Independence Day edition summarizing CreIndia milestones and impact metrics',
 			'School outreach across 27 schools reaching 4,953 students in Assam',
 			'Memorandum of Understanding signed with Assam Agricultural University on 5 June 2025',
 			'Grassroots One Health Seminar at Udalguri College (20 February 2025) and ISVEE 17 Sydney special session',
 			'Field reflection by Ganesh Daimary and Dr. Parimala Mohanty Swiss Excellence Postdoctoral Fellowship'
 		],
 		thumbnailUrl: '/media/latest News/1st Newsletter 15 Aug 2025.png',
-		thumbnailAlt: 'Cover page of CRE India Views & Voices Newsletter Issue 01, dated 15 August 2025',
-		pdfUrl: '/docs/Newsletter/CREIndia_Newsletter_15 Aug 2025.pdf',
+		thumbnailAlt: 'Cover page of CreIndia Views & Voices Newsletter Issue 01, dated 15 August 2025',
+		pdfUrl: '/docs/Newsletter/CreIndia_Newsletter_15 Aug 2025.pdf',
 		ctaLabel: 'Download Issue 01 PDF'
 	},
 	{
@@ -101,12 +101,12 @@ export const NEWSLETTERS: readonly NewsletterIssue[] = [
 			'Plenary talk at Rabies in Borneo (RIB 2025) in Kuching, Malaysia, and Annual Veterinary Public Health Conference poster',
 			'Free mass anti-rabies vaccination drive and Khwmabari village engagement in Udalguri District',
 			'WOHI exchange visit to University of Bern and Swiss TPH with Dr. Jakob Zinsstag and Dr. Salome Dürr',
-			'Walkthrough of the CRE India digital dog enumeration application',
+			'Walkthrough of the CreIndia digital dog enumeration application',
 			'The Hindu national media spotlight and field reflection by Dr. Dilwar Hussain'
 		],
 		thumbnailUrl: '/media/latest News/April 2026.png',
-		thumbnailAlt: 'Cover page of CRE India Views & Voices Newsletter Issue 02, dated April 2026',
-		pdfUrl: '/docs/Newsletter/Newsletter CREIndia_April-2026.pdf',
+		thumbnailAlt: 'Cover page of CreIndia Views & Voices Newsletter Issue 02, dated April 2026',
+		pdfUrl: '/docs/Newsletter/Newsletter CreIndia_April-2026.pdf',
 		ctaLabel: 'Download Issue 02 PDF'
 	},
 	{
@@ -124,7 +124,7 @@ export const NEWSLETTERS: readonly NewsletterIssue[] = [
 			'Assam internship reflection by Dr. Aishwarya Shetty and welcome note for Dr. Ishani Gogoi'
 		],
 		thumbnailUrl: '/media/latest News/July 2026.png',
-		thumbnailAlt: 'Cover page of CRE India News & Views Newsletter Issue 03, dated July 2026',
+		thumbnailAlt: 'Cover page of CreIndia News & Views Newsletter Issue 03, dated July 2026',
 		pdfUrl: '/docs/Newsletter/Newsletter_July.pdf',
 		ctaLabel: 'Download Issue 03 PDF'
 	},
@@ -143,8 +143,8 @@ export const NEWSLETTERS: readonly NewsletterIssue[] = [
 			'India One Health School Program peer training with JBMSHST IIT Guwahati and IIPH Gandhinagar, plus reflection by Darshana Padmapati'
 		],
 		thumbnailUrl: '/media/latest News/4 newsletter.png',
-		thumbnailAlt: 'Cover page of CRE India Views & Voices Newsletter Issue 04, dated September 2026',
-		pdfUrl: '/docs/Newsletter/CREIndia newsletter sept.pdf',
+		thumbnailAlt: 'Cover page of CreIndia Views & Voices Newsletter Issue 04, dated September 2026',
+		pdfUrl: '/docs/Newsletter/CreIndia newsletter sept.pdf',
 		ctaLabel: 'Download Issue 04 PDF'
 	}
 ];
@@ -201,7 +201,7 @@ export const PRESS_FEATURES: readonly PressFeature[] = [
 		dateDisplay: '26 December 2025',
 		isoDate: '2025-12-26',
 		summary:
-			'Investigative national feature examining the economic and human toll of dog-mediated rabies across low-income communities in India, citing Dr. Harish Kumar Tiwari of CRE India and IIT Guwahati.',
+			'Investigative national feature examining the economic and human toll of dog-mediated rabies across low-income communities in India, citing Dr. Harish Kumar Tiwari of CreIndia and IIT Guwahati.',
 		pdfUrl:
 			'/docs/doc/Rabies_ The cruel and expensive disease of India’s most impoverished - The Hindu.pdf',
 		ctaLabel: 'Open The Hindu feature PDF'
@@ -292,7 +292,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Rabies Prevention & One Health Flyer (English)',
 		theme: 'One Health',
 		fileUrl: '/media/IEC/Flyers/flyer Eng.jpg',
-		alt: 'CRE India printable rabies prevention and One Health awareness flyer in English'
+		alt: 'CreIndia printable rabies prevention and One Health awareness flyer in English'
 	},
 	{
 		id: 'iec-flyer-as-01',
@@ -301,7 +301,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Rabies Prevention & One Health Flyer (Assamese)',
 		theme: 'One Health',
 		fileUrl: '/media/IEC/Flyers/flyer---Assa.jpg',
-		alt: 'CRE India printable rabies prevention and One Health awareness flyer in Assamese'
+		alt: 'CreIndia printable rabies prevention and One Health awareness flyer in Assamese'
 	},
 
 	// English Posters (21)
@@ -312,7 +312,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Ancestors',
 		theme: 'Humane Coexistence',
 		fileUrl: '/media/IEC/Posters/English/Ancestors.jpg',
-		alt: 'CRE India English poster titled Ancestors promoting respect for indigenous free-roaming dogs'
+		alt: 'CreIndia English poster titled Ancestors promoting respect for indigenous free-roaming dogs'
 	},
 	{
 		id: 'iec-en-02',
@@ -321,7 +321,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Compassion',
 		theme: 'Humane Coexistence',
 		fileUrl: '/media/IEC/Posters/English/Compassion.jpg',
-		alt: 'CRE India English poster on compassion toward free-roaming dogs'
+		alt: 'CreIndia English poster on compassion toward free-roaming dogs'
 	},
 	{
 		id: 'iec-en-03',
@@ -330,7 +330,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Desi Dog',
 		theme: 'Local Adoption',
 		fileUrl: '/media/IEC/Posters/English/Desi dog.jpg',
-		alt: 'CRE India English poster celebrating native Indian desi dogs'
+		alt: 'CreIndia English poster celebrating native Indian desi dogs'
 	},
 	{
 		id: 'iec-en-04',
@@ -339,7 +339,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Did You Know?',
 		theme: 'Myths & Facts',
 		fileUrl: '/media/IEC/Posters/English/Did you know_.jpg',
-		alt: 'CRE India English Did You Know poster sharing key facts about rabies prevention'
+		alt: 'CreIndia English Did You Know poster sharing key facts about rabies prevention'
 	},
 	{
 		id: 'iec-en-05',
@@ -348,7 +348,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Handwashing After a Bite',
 		theme: 'Bite Prevention',
 		fileUrl: '/media/IEC/Posters/English/Handwashing.png',
-		alt: 'CRE India English poster demonstrating immediate wound washing with soap and water after a dog bite'
+		alt: 'CreIndia English poster demonstrating immediate wound washing with soap and water after a dog bite'
 	},
 	{
 		id: 'iec-en-06',
@@ -357,7 +357,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Home',
 		theme: 'Local Adoption',
 		fileUrl: '/media/IEC/Posters/English/Home.jpg',
-		alt: 'CRE India English poster titled Home encouraging safe shelter and local adoption'
+		alt: 'CreIndia English poster titled Home encouraging safe shelter and local adoption'
 	},
 	{
 		id: 'iec-en-07',
@@ -366,7 +366,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: "Let's Fight Rabies",
 		theme: 'One Health',
 		fileUrl: '/media/IEC/Posters/English/Lets fight rabies.jpg',
-		alt: "CRE India English campaign poster titled Let's Fight Rabies"
+		alt: "CreIndia English campaign poster titled Let's Fight Rabies"
 	},
 	{
 		id: 'iec-en-08',
@@ -375,7 +375,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Local Adoption',
 		theme: 'Local Adoption',
 		fileUrl: '/media/IEC/Posters/English/Local adoption.jpg',
-		alt: 'CRE India English poster advocating local adoption of Indian dogs'
+		alt: 'CreIndia English poster advocating local adoption of Indian dogs'
 	},
 	{
 		id: 'iec-en-09',
@@ -384,7 +384,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Myths & Facts 1',
 		theme: 'Myths & Facts',
 		fileUrl: '/media/IEC/Posters/English/Myths & facts 1.jpg',
-		alt: 'CRE India English Myths and Facts Part 1 poster on rabies transmission and care'
+		alt: 'CreIndia English Myths and Facts Part 1 poster on rabies transmission and care'
 	},
 	{
 		id: 'iec-en-10',
@@ -393,7 +393,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Myths & Facts 2',
 		theme: 'Myths & Facts',
 		fileUrl: '/media/IEC/Posters/English/Myths & facts 2.jpg',
-		alt: 'CRE India English Myths and Facts Part 2 poster addressing misconceptions about rabies'
+		alt: 'CreIndia English Myths and Facts Part 2 poster addressing misconceptions about rabies'
 	},
 	{
 		id: 'iec-en-11',
@@ -402,7 +402,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Myths & Facts 3',
 		theme: 'Myths & Facts',
 		fileUrl: '/media/IEC/Posters/English/Myths & facts 3.jpg',
-		alt: 'CRE India English Myths and Facts Part 3 poster on evidence-based rabies prevention'
+		alt: 'CreIndia English Myths and Facts Part 3 poster on evidence-based rabies prevention'
 	},
 	{
 		id: 'iec-en-12',
@@ -411,7 +411,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Rabies Is Preventable',
 		theme: 'Vaccination',
 		fileUrl: '/media/IEC/Posters/English/Rabies is preventable.jpg',
-		alt: 'CRE India English poster explaining that rabies is preventable through vaccination and prompt care'
+		alt: 'CreIndia English poster explaining that rabies is preventable through vaccination and prompt care'
 	},
 	{
 		id: 'iec-en-13',
@@ -420,7 +420,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Responsible Behaviour',
 		theme: 'Bite Prevention',
 		fileUrl: '/media/IEC/Posters/English/Responsible behaviour.jpg',
-		alt: 'CRE India English poster on responsible behaviour around free-roaming dogs'
+		alt: 'CreIndia English poster on responsible behaviour around free-roaming dogs'
 	},
 	{
 		id: 'iec-en-14',
@@ -429,7 +429,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Scared',
 		theme: 'Humane Coexistence',
 		fileUrl: '/media/IEC/Posters/English/Scared.jpg',
-		alt: 'CRE India English poster titled Scared highlighting fear and body language in dogs'
+		alt: 'CreIndia English poster titled Scared highlighting fear and body language in dogs'
 	},
 	{
 		id: 'iec-en-15',
@@ -438,7 +438,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Seeking a Home',
 		theme: 'Local Adoption',
 		fileUrl: '/media/IEC/Posters/English/Seeking for home.jpg',
-		alt: 'CRE India English poster encouraging communities to welcome indigenous dogs into loving homes'
+		alt: 'CreIndia English poster encouraging communities to welcome indigenous dogs into loving homes'
 	},
 	{
 		id: 'iec-en-16',
@@ -447,7 +447,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Shelter',
 		theme: 'Humane Coexistence',
 		fileUrl: '/media/IEC/Posters/English/Shelter.jpg',
-		alt: 'CRE India English poster on humane shelter and shared community space for dogs'
+		alt: 'CreIndia English poster on humane shelter and shared community space for dogs'
 	},
 	{
 		id: 'iec-en-17',
@@ -456,7 +456,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Transmission of Rabies',
 		theme: 'Bite Prevention',
 		fileUrl: '/media/IEC/Posters/English/Transmission of rabies.jpg',
-		alt: 'CRE India English poster illustrating how rabies is transmitted and prevented'
+		alt: 'CreIndia English poster illustrating how rabies is transmitted and prevented'
 	},
 	{
 		id: 'iec-en-18',
@@ -465,7 +465,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Transmission of Virus',
 		theme: 'Bite Prevention',
 		fileUrl: '/media/IEC/Posters/English/Transmission of virus.jpg',
-		alt: 'CRE India English educational poster on pathways of rabies virus transmission'
+		alt: 'CreIndia English educational poster on pathways of rabies virus transmission'
 	},
 	{
 		id: 'iec-en-19',
@@ -474,7 +474,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Vaccination',
 		theme: 'Vaccination',
 		fileUrl: '/media/IEC/Posters/English/Vaccination.jpg',
-		alt: 'CRE India English poster promoting timely anti-rabies vaccination for dogs'
+		alt: 'CreIndia English poster promoting timely anti-rabies vaccination for dogs'
 	},
 	{
 		id: 'iec-en-20',
@@ -483,7 +483,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Victims',
 		theme: 'Bite Prevention',
 		fileUrl: '/media/IEC/Posters/English/Victims.jpg',
-		alt: 'CRE India English awareness poster focused on protecting children and dog-bite victims'
+		alt: 'CreIndia English awareness poster focused on protecting children and dog-bite victims'
 	},
 	{
 		id: 'iec-en-21',
@@ -492,7 +492,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'What Is Rabies?',
 		theme: 'One Health',
 		fileUrl: '/media/IEC/Posters/English/What is rabies.jpg',
-		alt: 'CRE India English introductory poster explaining what rabies is and how to stop it'
+		alt: 'CreIndia English introductory poster explaining what rabies is and how to stop it'
 	},
 
 	// Assamese Posters (21)
@@ -503,7 +503,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Assamese Awareness Poster 01',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Assamese/1.png',
-		alt: 'CRE India Assamese One Health and rabies awareness poster 01'
+		alt: 'CreIndia Assamese One Health and rabies awareness poster 01'
 	},
 	{
 		id: 'iec-as-02',
@@ -512,7 +512,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Assamese Awareness Poster 02',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Assamese/2.jpg',
-		alt: 'CRE India Assamese One Health and rabies awareness poster 02'
+		alt: 'CreIndia Assamese One Health and rabies awareness poster 02'
 	},
 	{
 		id: 'iec-as-03',
@@ -521,7 +521,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Assamese Awareness Poster 03',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Assamese/3.jpg',
-		alt: 'CRE India Assamese One Health and rabies awareness poster 03'
+		alt: 'CreIndia Assamese One Health and rabies awareness poster 03'
 	},
 	{
 		id: 'iec-as-04',
@@ -530,7 +530,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Assamese Awareness Poster 04',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Assamese/4.jpg',
-		alt: 'CRE India Assamese One Health and rabies awareness poster 04'
+		alt: 'CreIndia Assamese One Health and rabies awareness poster 04'
 	},
 	{
 		id: 'iec-as-05',
@@ -539,7 +539,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Assamese Awareness Poster 05',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Assamese/5.jpg',
-		alt: 'CRE India Assamese One Health and rabies awareness poster 05'
+		alt: 'CreIndia Assamese One Health and rabies awareness poster 05'
 	},
 	{
 		id: 'iec-as-06',
@@ -548,7 +548,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Assamese Awareness Poster 06',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Assamese/6.jpg',
-		alt: 'CRE India Assamese One Health and rabies awareness poster 06'
+		alt: 'CreIndia Assamese One Health and rabies awareness poster 06'
 	},
 	{
 		id: 'iec-as-07',
@@ -557,7 +557,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Assamese Awareness Poster 07',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Assamese/7.jpg',
-		alt: 'CRE India Assamese One Health and rabies awareness poster 07'
+		alt: 'CreIndia Assamese One Health and rabies awareness poster 07'
 	},
 	{
 		id: 'iec-as-08',
@@ -566,7 +566,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Assamese Awareness Poster 08',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Assamese/8.jpg',
-		alt: 'CRE India Assamese One Health and rabies awareness poster 08'
+		alt: 'CreIndia Assamese One Health and rabies awareness poster 08'
 	},
 	{
 		id: 'iec-as-09',
@@ -575,7 +575,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Assamese Awareness Poster 09',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Assamese/9.jpg',
-		alt: 'CRE India Assamese One Health and rabies awareness poster 09'
+		alt: 'CreIndia Assamese One Health and rabies awareness poster 09'
 	},
 	{
 		id: 'iec-as-10',
@@ -584,7 +584,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Assamese Awareness Poster 10',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Assamese/10.jpg',
-		alt: 'CRE India Assamese One Health and rabies awareness poster 10'
+		alt: 'CreIndia Assamese One Health and rabies awareness poster 10'
 	},
 	{
 		id: 'iec-as-11',
@@ -593,7 +593,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Assamese Awareness Poster 11',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Assamese/11.jpg',
-		alt: 'CRE India Assamese One Health and rabies awareness poster 11'
+		alt: 'CreIndia Assamese One Health and rabies awareness poster 11'
 	},
 	{
 		id: 'iec-as-12',
@@ -602,7 +602,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Assamese Awareness Poster 12',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Assamese/12.jpg',
-		alt: 'CRE India Assamese One Health and rabies awareness poster 12'
+		alt: 'CreIndia Assamese One Health and rabies awareness poster 12'
 	},
 	{
 		id: 'iec-as-13',
@@ -611,7 +611,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Assamese Awareness Poster 13',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Assamese/13.jpg',
-		alt: 'CRE India Assamese One Health and rabies awareness poster 13'
+		alt: 'CreIndia Assamese One Health and rabies awareness poster 13'
 	},
 	{
 		id: 'iec-as-14',
@@ -620,7 +620,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Assamese Awareness Poster 14',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Assamese/14.jpg',
-		alt: 'CRE India Assamese One Health and rabies awareness poster 14'
+		alt: 'CreIndia Assamese One Health and rabies awareness poster 14'
 	},
 	{
 		id: 'iec-as-15',
@@ -629,7 +629,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Assamese Awareness Poster 15',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Assamese/15.jpg',
-		alt: 'CRE India Assamese One Health and rabies awareness poster 15'
+		alt: 'CreIndia Assamese One Health and rabies awareness poster 15'
 	},
 	{
 		id: 'iec-as-16',
@@ -638,7 +638,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Assamese Awareness Poster 16',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Assamese/16.jpg',
-		alt: 'CRE India Assamese One Health and rabies awareness poster 16'
+		alt: 'CreIndia Assamese One Health and rabies awareness poster 16'
 	},
 	{
 		id: 'iec-as-17',
@@ -647,7 +647,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Assamese Awareness Poster 17',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Assamese/17.jpg',
-		alt: 'CRE India Assamese One Health and rabies awareness poster 17'
+		alt: 'CreIndia Assamese One Health and rabies awareness poster 17'
 	},
 	{
 		id: 'iec-as-18',
@@ -656,7 +656,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Assamese Awareness Poster 18',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Assamese/18.jpg',
-		alt: 'CRE India Assamese One Health and rabies awareness poster 18'
+		alt: 'CreIndia Assamese One Health and rabies awareness poster 18'
 	},
 	{
 		id: 'iec-as-19',
@@ -665,7 +665,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Assamese Awareness Poster 19',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Assamese/19.jpg',
-		alt: 'CRE India Assamese One Health and rabies awareness poster 19'
+		alt: 'CreIndia Assamese One Health and rabies awareness poster 19'
 	},
 	{
 		id: 'iec-as-20',
@@ -674,7 +674,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Assamese Awareness Poster 20',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Assamese/20.jpg',
-		alt: 'CRE India Assamese One Health and rabies awareness poster 20'
+		alt: 'CreIndia Assamese One Health and rabies awareness poster 20'
 	},
 	{
 		id: 'iec-as-21',
@@ -683,7 +683,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Assamese Awareness Poster 21',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Assamese/21.jpg',
-		alt: 'CRE India Assamese One Health and rabies awareness poster 21'
+		alt: 'CreIndia Assamese One Health and rabies awareness poster 21'
 	},
 
 	// Bodo Posters (19 — numbered 1–4 and 6–20; poster #5 does not exist on disk)
@@ -694,7 +694,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Bodo Awareness Poster 01',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Bodo/1-F (1).jpg',
-		alt: 'CRE India Bodo One Health and rabies awareness poster 01'
+		alt: 'CreIndia Bodo One Health and rabies awareness poster 01'
 	},
 	{
 		id: 'iec-brx-02',
@@ -703,7 +703,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Bodo Awareness Poster 02',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Bodo/2-F (1).jpg',
-		alt: 'CRE India Bodo One Health and rabies awareness poster 02'
+		alt: 'CreIndia Bodo One Health and rabies awareness poster 02'
 	},
 	{
 		id: 'iec-brx-03',
@@ -712,7 +712,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Bodo Awareness Poster 03',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Bodo/3-F (1).jpg',
-		alt: 'CRE India Bodo One Health and rabies awareness poster 03'
+		alt: 'CreIndia Bodo One Health and rabies awareness poster 03'
 	},
 	{
 		id: 'iec-brx-04',
@@ -721,7 +721,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Bodo Awareness Poster 04',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Bodo/4-F (1).jpg',
-		alt: 'CRE India Bodo One Health and rabies awareness poster 04'
+		alt: 'CreIndia Bodo One Health and rabies awareness poster 04'
 	},
 	{
 		id: 'iec-brx-06',
@@ -730,7 +730,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Bodo Awareness Poster 06',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Bodo/6-F (1)_page-0001.jpg',
-		alt: 'CRE India Bodo One Health and rabies awareness poster 06'
+		alt: 'CreIndia Bodo One Health and rabies awareness poster 06'
 	},
 	{
 		id: 'iec-brx-07',
@@ -739,7 +739,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Bodo Awareness Poster 07',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Bodo/7-F (1)_page-0001.jpg',
-		alt: 'CRE India Bodo One Health and rabies awareness poster 07'
+		alt: 'CreIndia Bodo One Health and rabies awareness poster 07'
 	},
 	{
 		id: 'iec-brx-08',
@@ -748,7 +748,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Bodo Awareness Poster 08',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Bodo/8-F (1)_page-0001.jpg',
-		alt: 'CRE India Bodo One Health and rabies awareness poster 08'
+		alt: 'CreIndia Bodo One Health and rabies awareness poster 08'
 	},
 	{
 		id: 'iec-brx-09',
@@ -757,7 +757,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Bodo Awareness Poster 09',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Bodo/9-F (1)_page-0001.jpg',
-		alt: 'CRE India Bodo One Health and rabies awareness poster 09'
+		alt: 'CreIndia Bodo One Health and rabies awareness poster 09'
 	},
 	{
 		id: 'iec-brx-10',
@@ -766,7 +766,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Bodo Awareness Poster 10',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Bodo/10-F (1)_page-0001.jpg',
-		alt: 'CRE India Bodo One Health and rabies awareness poster 10'
+		alt: 'CreIndia Bodo One Health and rabies awareness poster 10'
 	},
 	{
 		id: 'iec-brx-11',
@@ -775,7 +775,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Bodo Awareness Poster 11',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Bodo/11-F (1)_page-0001.jpg',
-		alt: 'CRE India Bodo One Health and rabies awareness poster 11'
+		alt: 'CreIndia Bodo One Health and rabies awareness poster 11'
 	},
 	{
 		id: 'iec-brx-12',
@@ -784,7 +784,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Bodo Awareness Poster 12',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Bodo/12-F (1)_page-0001.jpg',
-		alt: 'CRE India Bodo One Health and rabies awareness poster 12'
+		alt: 'CreIndia Bodo One Health and rabies awareness poster 12'
 	},
 	{
 		id: 'iec-brx-13',
@@ -793,7 +793,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Bodo Awareness Poster 13',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Bodo/13-F (1)_page-0001.jpg',
-		alt: 'CRE India Bodo One Health and rabies awareness poster 13'
+		alt: 'CreIndia Bodo One Health and rabies awareness poster 13'
 	},
 	{
 		id: 'iec-brx-14',
@@ -802,7 +802,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Bodo Awareness Poster 14',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Bodo/14-F (1)_page-0001.jpg',
-		alt: 'CRE India Bodo One Health and rabies awareness poster 14'
+		alt: 'CreIndia Bodo One Health and rabies awareness poster 14'
 	},
 	{
 		id: 'iec-brx-15',
@@ -811,7 +811,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Bodo Awareness Poster 15',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Bodo/15-F (1)_page-0001.jpg',
-		alt: 'CRE India Bodo One Health and rabies awareness poster 15'
+		alt: 'CreIndia Bodo One Health and rabies awareness poster 15'
 	},
 	{
 		id: 'iec-brx-16',
@@ -820,7 +820,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Bodo Awareness Poster 16',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Bodo/16-F (1)_page-0001.jpg',
-		alt: 'CRE India Bodo One Health and rabies awareness poster 16'
+		alt: 'CreIndia Bodo One Health and rabies awareness poster 16'
 	},
 	{
 		id: 'iec-brx-17',
@@ -829,7 +829,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Bodo Awareness Poster 17',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Bodo/17-F (1)_page-0001.jpg',
-		alt: 'CRE India Bodo One Health and rabies awareness poster 17'
+		alt: 'CreIndia Bodo One Health and rabies awareness poster 17'
 	},
 	{
 		id: 'iec-brx-18',
@@ -838,7 +838,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Bodo Awareness Poster 18',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Bodo/18-F (1)_page-0001.jpg',
-		alt: 'CRE India Bodo One Health and rabies awareness poster 18'
+		alt: 'CreIndia Bodo One Health and rabies awareness poster 18'
 	},
 	{
 		id: 'iec-brx-19',
@@ -847,7 +847,7 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Bodo Awareness Poster 19',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Bodo/19-F (1)_page-0001.jpg',
-		alt: 'CRE India Bodo One Health and rabies awareness poster 19'
+		alt: 'CreIndia Bodo One Health and rabies awareness poster 19'
 	},
 	{
 		id: 'iec-brx-20',
@@ -856,12 +856,12 @@ export const IEC_ASSETS: readonly IecAsset[] = [
 		title: 'Bodo Awareness Poster 20',
 		theme: 'Community Outreach',
 		fileUrl: '/media/IEC/Posters/Bodo/20-F (1)_page-0001.jpg',
-		alt: 'CRE India Bodo One Health and rabies awareness poster 20'
+		alt: 'CreIndia Bodo One Health and rabies awareness poster 20'
 	}
 ];
 
 export const IEC_REQUEST_NOTE =
-	'Downloadable IEC posters and flyers are currently available in English, Assamese, and Bodo (63 assets). CRE India regional One Health messaging spans 8 languages (English, Assamese, Bodo, Bengali, Marathi, Tamil, Telugu, and Sanskrit). Write to info@CREIndia.org to request custom language adaptations for your district or school.';
+	'Downloadable IEC posters and flyers are currently available in English, Assamese, and Bodo (63 assets). CreIndia regional One Health messaging spans 8 languages (English, Assamese, Bodo, Bengali, Marathi, Tamil, Telugu, and Sanskrit). Write to info@CREIndia.org to request custom language adaptations for your district or school.';
 
 export const OUTREACH_LANGUAGE_NOTES: OutreachLanguageNotes = {
 	downloadableLanguages: IEC_LANGUAGES,

@@ -62,7 +62,7 @@ export const FIELD_SITES: readonly FieldSite[] = [
 		],
 		heroImageUrl: '/media/Find Us/Udalguri District, Assam/1.jpeg',
 		heroImageAlt:
-			'CRE India field team conducting rabies prevention and community engagement activities in Udalguri District, Assam',
+			'CreIndia field team conducting rabies prevention and community engagement activities in Udalguri District, Assam',
 		galleryImages: [
 			{
 				url: '/media/Find Us/Udalguri District, Assam/2.jpeg',
@@ -166,7 +166,7 @@ export const FIELD_SITES: readonly FieldSite[] = [
 		],
 		heroImageUrl: '/media/banner/6.jpeg',
 		heroImageAlt:
-			'CRE India public-health fieldwork representing comparative urban-rural rabies studies in Baramati and Shirsuphal',
+			'CreIndia public-health fieldwork representing comparative urban-rural rabies studies in Baramati and Shirsuphal',
 		galleryImages: [],
 		relatedPublicationIds: [],
 		ctaLabel: 'Explore Baramati case study'
@@ -184,7 +184,7 @@ export const FIELD_SITES: readonly FieldSite[] = [
 		highlights: [
 			'Structured zone surveys spanning hostels, canteens, academic blocks, and residential areas',
 			'Longitudinal ecological baseline comparing campus free-roaming dog demographics against open city wards',
-			'Active digital QR and GPS survey site linked with CRE India epidemiological training and research'
+			'Active digital QR and GPS survey site linked with CreIndia epidemiological training and research'
 		],
 		heroImageUrl: '/media/Find Us/IIT Guwahati/1.jpeg',
 		heroImageAlt:
@@ -219,16 +219,16 @@ export const FIELD_SITES: readonly FieldSite[] = [
 		isCoreChapter: false,
 		headlineStat: '4th digital survey location · ₹1,00,000 contribution',
 		summary:
-			'Expansion of CRE India digital dog-enumeration and QR surveillance to Shillong, backed by a state-level rabies elimination partnership and a ₹1,00,000 financial contribution from JH CREIndia Foundation (July 2026).',
+			'Expansion of CreIndia digital dog-enumeration and QR surveillance to Shillong, backed by a state-level rabies elimination partnership and a ₹1,00,000 financial contribution from JH CreIndia Foundation (July 2026).',
 		highlights: [
-			'Active as the fourth digital survey location in CRE India field databases alongside Udalguri, Hattigarh Tea Estate, and IIT Guwahati',
+			'Active as the fourth digital survey location in CreIndia field databases alongside Udalguri, Hattigarh Tea Estate, and IIT Guwahati',
 			'Formal state-level partnership launched to strengthen rabies elimination capacity across Meghalaya',
-			'Includes a ₹1,00,000 contribution by JH CREIndia Foundation toward state rabies elimination efforts'
+			'Includes a ₹1,00,000 contribution by JH CreIndia Foundation toward state rabies elimination efforts'
 		],
 		heroImageUrl:
 			'/media/gallery/inaugural ceremony in Meghalaya/2f640886-c074-4b20-9386-9d7f89568922.jpeg',
 		heroImageAlt:
-			'Inaugural ceremony marking JH CREIndia Foundation partnership for rabies elimination in Meghalaya',
+			'Inaugural ceremony marking JH CreIndia Foundation partnership for rabies elimination in Meghalaya',
 		galleryImages: [
 			{
 				url: '/media/gallery/inaugural ceremony in Meghalaya/d74c99c1-ce8a-44bf-87ff-b9a06fa1ea74.jpeg',
@@ -257,7 +257,7 @@ export const ENUMERATION_STEPS: readonly EnumerationStep[] = [
 		step: 1,
 		title: 'Design & import survey tracks',
 		description:
-			'Create survey tracks in Google Maps, export as KML/KMZ files, and import them into the CRE India field app through the Data Analysis Portal.'
+			'Create survey tracks in Google Maps, export as KML/KMZ files, and import them into the CreIndia field app through the Data Analysis Portal.'
 	},
 	{
 		step: 2,
@@ -331,7 +331,7 @@ export const ENUMERATION_PLATFORM: EnumerationPlatform = {
 	sampleScreenshots: [
 		{
 			url: '/media/dog-1/Screenshot 2026-05-13 at 2.35.24-PM.png',
-			alt: 'CRE India digital dog profile screenshot showing registered identification details and QR tracking view'
+			alt: 'CreIndia digital dog profile screenshot showing registered identification details and QR tracking view'
 		},
 		{
 			url: '/media/dog-1/Screenshot 2026-05-13 at 2.35.34-PM.png',

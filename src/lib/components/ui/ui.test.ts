@@ -42,11 +42,11 @@ describe('Button', () => {
 			props: {
 				href: 'https://CREIndia.org',
 				target: '_blank',
-				children: textSnippet('Visit CRE India')
+				children: textSnippet('Visit CreIndia')
 			}
 		});
 
-		const link = screen.getByRole('link', { name: 'Visit CRE India' });
+		const link = screen.getByRole('link', { name: 'Visit CreIndia' });
 		expect(link.tagName).toBe('A');
 		expect(link).toHaveAttribute('href', 'https://CREIndia.org');
 		expect(link).toHaveAttribute('rel', 'noopener noreferrer');
@@ -158,7 +158,7 @@ describe('Design token and motion CSS integrity', () => {
 	it('preserves required v2.0 tokens, dark theme, Tailwind @theme inline, and motion rules', () => {
 		const rootDir = (globalThis as unknown as { process: { cwd: () => string } }).process.cwd();
 		const tokensCss = readFileSync(
-			resolve(rootDir, 'src/lib/styles/CREIndia-design-tokens.css'),
+			resolve(rootDir, 'src/lib/styles/CreIndia-design-tokens.css'),
 			'utf8'
 		) as string;
 		const motionCss = readFileSync(

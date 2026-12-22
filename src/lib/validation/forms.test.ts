@@ -65,7 +65,7 @@ describe('conversion.ts integrity', () => {
 	it('exports official UPI metadata pointing to existing /media/official assets', () => {
 		const rootDir = (globalThis as unknown as { process: { cwd: () => string } }).process.cwd();
 
-		expect(UPI_DETAILS.accountName).toBe('JH CREIndia Foundation');
+		expect(UPI_DETAILS.accountName).toBe('JH CreIndia Foundation');
 		expect(UPI_DETAILS.upiId).toBe('CREIndia@sbi');
 		expect(UPI_DETAILS.qrImage).toMatch(/^\/media\/official\/.+\.png$/);
 		expect(UPI_DETAILS.upiBannerImage).toMatch(/^\/media\/official\/.+\.png$/);
@@ -468,7 +468,7 @@ describe('Accessible form components', () => {
 		const onReset = vi.fn();
 		render(FormConfirmation, {
 			title: 'Receipt request received',
-			message: 'Thank you for supporting JH CREIndia Foundation.',
+			message: 'Thank you for supporting JH CreIndia Foundation.',
 			referenceId: 'DON-20261219-ABC123',
 			details: [
 				{ label: 'Donor', value: 'Ananya Das' },
